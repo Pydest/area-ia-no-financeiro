@@ -1,0 +1,1 @@
+# area-ia-no-financeiro
