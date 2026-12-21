@@ -305,7 +305,6 @@ window.DADOS = {"curso": [{"titulo": "Comece aqui", "itens": [{"id": "c:go", "ti
     entrar(v);
   });
   document.getElementById('sair').onclick=function(){ S.set('email', null); location.hash=''; location.reload(); };
-  var em=S.get('email', null); if(em) entrar(em);
 
   // ---- navegação lateral ----
   function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
@@ -417,6 +416,7 @@ window.DADOS = {"curso": [{"titulo": "Comece aqui", "itens": [{"id": "c:go", "ti
   veu.onclick=fecharMenu;
   document.getElementById('inicioBtn').onclick=function(){ location.hash=''; };
   document.getElementById('nav').addEventListener('click', function(e){ if(e.target.closest('a')) fecharMenu(); });
+  var em=S.get('email', null); if(em) entrar(em);
 })();
 </script>
 </body>
