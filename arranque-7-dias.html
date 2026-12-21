@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Arranque em 7 Dias · IA no Financeiro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Onest:wght@400..700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--b:#E7652B;--b2:#F3A37C;--c:#16181D;--l:rgba(255,255,255,.09);--t:#C4C8CF;--m:#8A9099}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;color:#F5F6F8;font-family:Onest,system-ui,sans-serif;line-height:1.6;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(60% 40% at 50% 0%,rgba(255,90,31,.28),transparent 70%);pointer-events:none}
+.w{max-width:820px;margin:0 auto;padding:40px 20px 90px;position:relative}
+.m{display:flex;align-items:center;gap:10px;font-weight:650}.m i{width:24px;height:24px;border-radius:7px;background:var(--b)}
+.k{margin-top:34px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--b);font-weight:600}
+h1{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:clamp(30px,6vw,46px);line-height:1.04;letter-spacing:-.035em;margin:10px 0 12px}
+p.s{color:var(--t);font-size:17px;max-width:62ch}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
+.st{background:var(--c);border:1px solid var(--l);border-radius:16px;padding:14px 16px}
+.st b{font-family:'Bricolage Grotesque',sans-serif;font-size:28px;display:block;line-height:1.1}
+.st small{color:var(--m);font-size:13px}
+.bar{height:8px;background:#22252C;border-radius:9px;margin-top:14px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#F2733C,#E0531B);width:0;transition:width .4s}
+.hoje{margin-top:22px;background:linear-gradient(180deg,rgba(231,101,43,.16),rgba(231,101,43,.05));border:1px solid rgba(231,101,43,.35);border-radius:18px;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.hoje small{color:var(--b2);font-weight:600;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase}
+.hoje b{display:block;font-size:17px}
+.btn{background:linear-gradient(180deg,#F2733C,#E0531B);color:#fff;border:0;text-decoration:none;font:inherit;font-weight:700;font-size:14px;border-radius:100px;padding:10px 18px;white-space:nowrap;cursor:pointer}
+.btn.g{background:transparent;border:1px solid var(--l);color:var(--t)}
+.como{margin-top:26px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.como div{background:var(--c);border:1px solid var(--l);border-radius:14px;padding:12px 14px;font-size:14px;color:var(--t)}
+.como b{color:#fff;display:block;font-size:14.5px}
+.tabs{display:none;gap:8px;margin:34px 0 14px;overflow-x:auto;padding-bottom:4px}
+.tab{background:var(--c);border:1px solid var(--l);color:var(--t);border-radius:100px;padding:8px 14px;font:inherit;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap}
+.tab.on{background:#fff;color:#000;border-color:#fff}
+.sem-h{font-family:'Bricolage Grotesque',sans-serif;font-size:22px;margin:6px 0 4px}
+.sem-p{color:var(--m);font-size:14.5px;margin-bottom:14px}
+.dia{background:var(--c);border:1px solid var(--l);border-radius:16px;margin-bottom:10px;overflow:hidden}
+.dia.ok{border-color:rgba(76,201,120,.35)}
+.dia>button{all:unset;box-sizing:border-box;width:100%;display:flex;align-items:center;gap:14px;padding:14px 16px;cursor:pointer}
+.n{flex:0 0 40px;height:40px;border-radius:12px;background:#22252C;display:grid;place-items:center;font-family:'IBM Plex Mono',monospace;font-size:14px;color:var(--b2)}
+.dia.ok .n{background:rgba(76,201,120,.15);color:#6FDC97}
+.dia .tt{flex:1}.dia .tt b{display:block;font-size:15.5px;line-height:1.35}.dia .tt small{color:var(--m);font-size:13px}
+.chev{color:var(--m);transition:transform .2s}.dia.open .chev{transform:rotate(180deg)}
+.corpo{display:none;padding:0 16px 18px 70px}.dia.open .corpo{display:block}
+.corpo h4{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--b2);margin:14px 0 6px}
+.corpo p,.corpo li{color:var(--t);font-size:15px}.corpo ol{padding-left:18px}
+.pr{position:relative;background:#0B0C0F;border:1px solid var(--l);border-radius:12px;padding:14px 14px 46px;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.55;color:#E9EAEE;white-space:pre-wrap}
+.pr .cp{position:absolute;right:10px;bottom:10px;font-size:12.5px;padding:7px 14px}
+.res{border-left:3px solid var(--b);background:#1B1E24;border-radius:0 12px 12px 0;padding:10px 14px}
+.acoes{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:16px}
+.acoes label{color:var(--m);font-size:13.5px;display:flex;gap:8px;align-items:center}
+.acoes input{width:70px;background:#0B0C0F;border:1px solid var(--l);color:#fff;border-radius:8px;padding:6px 8px;font:inherit}
+.tag{font-size:11.5px;font-weight:700;background:rgba(231,101,43,.15);color:var(--b2);padding:3px 8px;border-radius:6px;margin-left:6px;white-space:nowrap}
+.fim{margin-top:40px;color:var(--m);font-size:14px}
+@media(max-width:620px){.stats,.como{grid-template-columns:1fr 1fr}.st:last-child{grid-column:1/-1}.como div:last-child{grid-column:1/-1}.corpo{padding-left:16px}.hoje{flex-direction:column;align-items:flex-start}}
+</style></head>
+<body><div class="w">
+<div class="m"><i></i>IA no Financeiro</div>
+<p class="k">Arranque guiado</p>
+<h1>7 dias para pôr o Claude a trabalhar no seu departamento</h1>
+<p class="s">Uma tarefa real por dia, 15 a 25 minutos, com o prompt pronto e o resultado que deve esperar. Em 7 dias, monta a base no Claude e faz as tarefas que mais tempo lhe roubam: reconciliação, classificação de despesas e o relatório à administração.</p>
+<div class="stats">
+<div class="st"><b id="sFeitos">0/7</b><small>dias concluídos</small><div class="bar"><i id="sBar"></i></div></div>
+<div class="st"><b id="sHoras">0 h</b><small>poupadas por mês (estimativa sua)</small></div>
+<div class="st"><b id="sSem">Dia 1 de 7</b><small>onde está agora</small></div>
+</div>
+<div class="hoje" id="hoje"><div><small>A sua tarefa de hoje</small><b id="hojeT"></b></div><button class="btn" id="hojeB">Abrir o dia</button></div>
+<div class="como">
+<div><b>1. Abra o dia</b>Leia porque é que a tarefa importa e os passos.</div>
+<div><b>2. Copie o prompt</b>Cole no seu projeto do Claude e troque o que está entre [ ].</div>
+<div><b>3. Marque como feito</b>Registe os minutos poupados para ver o total a crescer.</div>
+</div>
+<div class="tabs" id="tabs"></div>
+<div id="lista"></div>
+<p class="fim">O seu progresso fica guardado neste navegador. Use sempre o mesmo dispositivo, ou anote o dia em que vai. Os números que o Claude devolve devem ser sempre verificados antes de saírem do departamento.</p>
+</div>
+<script>
+var DIAS=[{"s": 1, "t": "Crie o projeto do seu departamento no Claude", "min": 20, "poupa": 0, "mod": "Módulo 05", "porque": "Tudo o que fizer nos próximos dias vai viver aqui. Um projeto bem configurado faz o Claude responder como alguém do seu departamento, e não como um assistente genérico.", "passos": ["No Claude, abra Projetos e crie um projeto chamado «Departamento Financeiro».", "Cole o prompt abaixo numa conversa normal, responda às perguntas e copie o texto final para as Instruções do projeto.", "Teste com uma pergunta simples do seu dia a dia e veja se a resposta já usa os seus termos."], "prompt": "Vou criar um projeto no Claude para o meu trabalho financeiro. Faz-me 10 perguntas, uma de cada vez, sobre: a empresa (setor, dimensão, moeda), a minha função, o software de contabilidade que usamos, o calendário do fecho mensal, os relatórios que entrego e a quem, o tom que a administração prefere e as regras que nunca podem ser quebradas. No fim, escreve as Instruções do projeto em português de Portugal, em tópicos curtos, prontas a colar.", "resultado": "Um texto de instruções com 15 a 25 linhas que descreve a sua empresa, o seu papel e as suas regras. A partir de hoje, todas as conversas dentro do projeto partem daqui."}, {"s": 1, "t": "Escolha as 3 tarefas que mais tempo lhe roubam", "min": 15, "poupa": 0, "mod": "Bónus Mapa de Automação", "porque": "Automatizar tudo ao mesmo tempo é a forma mais rápida de desistir. Hoje decide onde o Claude vai poupar mais horas, para começar por aí.", "passos": ["Liste as tarefas que repete todos os meses e quanto tempo levam.", "Cole a lista no prompt.", "Fique com as 3 primeiras do ranking e escreva-as no topo da ficha do departamento."], "prompt": "Estas são as tarefas que faço todos os meses, com o tempo aproximado de cada uma: [LISTA]. Ordena-as por ganho de tempo com IA e por risco de erro. Para as 3 melhores, diz por que ordem as devo atacar e o que preciso de preparar antes.", "resultado": "Uma tabela ordenada e as suas 3 prioridades. É o mapa que vai seguir nas próximas semanas."}, {"s": 1, "t": "Primeira tarefa real: classificar as despesas de um extrato", "min": 20, "poupa": 45, "mod": "Módulo 08", "porque": "É uma tarefa curta, que todos fazem e que mostra logo o valor do Claude. Ver o resultado no primeiro dia é o que mantém o hábito.", "passos": ["Exporte um extrato bancário recente em Excel ou PDF.", "Envie-o ao projeto com o prompt.", "Confira três linhas à mão antes de usar o resultado."], "prompt": "Em anexo está o extrato bancário de [MÊS]. Classifica cada movimento numa categoria do nosso plano de contas (usa a ficha do departamento). Devolve uma tabela com: data, descrição, valor, conta sugerida e grau de confiança (alto, médio, baixo). No fim, lista os movimentos de confiança baixa para eu rever.", "resultado": "Uma tabela pronta a copiar para o Excel, com os casos duvidosos separados. Registe ao lado quanto tempo isto lhe levava antes."}, {"s": 1, "t": "Monte o seu protocolo de verificação de números", "min": 15, "poupa": 0, "mod": "Bónus Onde a IA erra", "porque": "Nenhum número sai para a administração sem verificação. Um protocolo de 5 passos dá-lhe confiança para usar o Claude em trabalho a sério.", "passos": ["Reveja o bónus «Onde a IA erra com números».", "Use o prompt para criar a sua checklist.", "Cole a checklist nas instruções do projeto, para o Claude a aplicar sozinho."], "prompt": "Cria uma checklist de verificação com 5 passos para qualquer análise numérica que me entregues: totais que têm de bater, valores de controlo, comparação com o mês anterior, sinais de alerta e o que devo confirmar à mão. A partir de agora, aplica esta checklist no fim de cada resposta com números e mostra-me o resultado.", "resultado": "Uma checklist curta que o Claude passa a aplicar e a mostrar no fim de cada análise."}, {"s": 1, "t": "Reconciliação bancária de um mês completo", "min": 25, "poupa": 120, "mod": "Módulo 16", "porque": "É das tarefas mais repetitivas do mês e das que melhor resultado dão com o Claude. Hoje faz a primeira de ponta a ponta.", "passos": ["Exporte o extrato e o razão da conta bancária do mesmo mês.", "Envie os dois ficheiros com o prompt.", "Confira as diferenças apontadas antes de lançar."], "prompt": "Em anexo estão o extrato bancário e o razão da conta [CONTA] de [MÊS]. Reconcilia-os movimento a movimento. Devolve: 1) quantos movimentos batem, 2) tabela das diferenças com a causa provável, 3) os lançamentos de regularização sugeridos (débito, crédito, valor, descrição). Aplica a checklist de verificação no fim.", "resultado": "A reconciliação feita, com as diferenças explicadas e os lançamentos propostos. Anote quanto tempo levava antes."}, {"s": 1, "t": "Orçamentado vs. real, com os desvios explicados", "min": 25, "poupa": 90, "mod": "Módulo 15", "porque": "Os números toda a gente tem. O que a administração quer é saber porquê. O Claude escreve a explicação dos desvios por si.", "passos": ["Junte o orçamento e o real do mês por rubrica.", "Use o prompt.", "Acrescente o contexto que só você conhece."], "prompt": "Em anexo estão o orçamento e o real de [MÊS] por rubrica. Calcula os desvios em valor e em percentagem, destaca os 5 mais relevantes (positivos e negativos) e escreve para cada um uma explicação provável e a pergunta que devo fazer ao responsável da área.", "resultado": "A tabela de desvios e um comentário por desvio, pronto a completar com o que sabe."}, {"s": 1, "t": "Relatório de uma página para a administração", "min": 20, "poupa": 60, "mod": "Trilha Relatórios", "porque": "É o documento que dá visibilidade ao seu trabalho. Uma página, clara, com as decisões que a administração tem de tomar.", "passos": ["Junte os números do mês e a análise de desvios do dia anterior.", "Use o prompt.", "Leia em voz alta: se soar a máquina, peça para simplificar."], "prompt": "Com base nos desvios do orçamento e nos números do mês que te enviei, escreve o relatório mensal à administração em 1 página: 3 mensagens principais, números-chave, riscos e 2 decisões que preciso que tomem. Português de Portugal, frases curtas, sem jargão.", "resultado": "Um relatório de uma página pronto a enviar."}];
+var SEM=[["7 dias","Arranque","As 7 tarefas que mais tempo poupam no primeiro mês, por ordem."]];
+var K='iaf7';function ld(){try{return JSON.parse(localStorage.getItem(K))||{}}catch(e){return {}}}
+var st=ld();st.f=st.f||{};st.p=st.p||{};function sv(){try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}}
+var sem=1,aberto=null;
+function prox(){for(var i=0;i<DIAS.length;i++)if(!st.f[i])return i;return DIAS.length-1}
+function esc(s){return String(s).replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function resumo(){var n=0,m=0;for(var i=0;i<DIAS.length;i++)if(st.f[i]){n++;m+=+(st.p[i]!=null?st.p[i]:DIAS[i].poupa)||0}
+document.getElementById('sFeitos').textContent=n+'/'+DIAS.length;document.getElementById('sBar').style.width=(n/DIAS.length*100)+'%';
+document.getElementById('sHoras').textContent=(Math.round(m/6)/10).toString().replace('.',',')+' h';
+var p=prox();document.getElementById('sSem').textContent='Dia '+(p+1)+' de 7';
+document.getElementById('hojeT').textContent=n==DIAS.length?'Concluiu os 7 dias. Pode repetir as tarefas todos os meses.':'Dia '+(p+1)+' · '+DIAS[p].t}
+function tabs(){var h='';SEM.forEach(function(s,i){h+='<button class="tab'+(sem==i+1?' on':'')+'" data-s="'+(i+1)+'">'+s[0]+' · '+s[1]+'</button>'});
+var t=document.getElementById('tabs');t.innerHTML=h;t.onclick=function(e){var b=e.target.closest('.tab');if(b){sem=+b.dataset.s;aberto=null;render()}}}
+function render(){tabs();var S=SEM[sem-1],h='<p class="sem-h">'+S[1]+'</p><p class="sem-p">'+S[2]+'</p>';
+DIAS.forEach(function(d,i){if(d.s!=sem)return;var ok=!!st.f[i],op=aberto===i;
+h+='<div class="dia'+(ok?' ok':'')+(op?' open':'')+'" id="d'+i+'"><button data-i="'+i+'"><span class="n">'+(ok?'✓':String(i+1).padStart(2,'0'))+'</span><span class="tt"><b>'+esc(d.t)+'</b><small>'+d.min+' min'+(d.mod?' · '+esc(d.mod):'')+'</small></span><span class="chev">▾</span></button>';
+h+='<div class="corpo"><h4>Porque é que importa</h4><p>'+esc(d.porque)+'</p><h4>Passos</h4><ol>'+d.passos.map(function(p){return '<li>'+esc(p)+'</li>'}).join('')+'</ol>';
+h+='<h4>Prompt pronto</h4><div class="pr"><span id="pt'+i+'">'+esc(d.prompt)+'</span><button class="btn cp" data-c="'+i+'">Copiar</button></div>';
+h+='<h4>O que deve receber</h4><div class="res"><p>'+esc(d.resultado)+'</p></div>';
+h+='<div class="acoes"><button class="btn'+(ok?' g':'')+'" data-f="'+i+'">'+(ok?'Desmarcar':'Marcar como feito')+'</button>';
+if(d.poupa)h+='<label>Minutos poupados por mês <input type="number" min="0" data-m="'+i+'" value="'+(st.p[i]!=null?st.p[i]:d.poupa)+'"></label>';
+h+='</div></div></div>'});
+var L=document.getElementById('lista');L.innerHTML=h;resumo()}
+document.getElementById('lista').addEventListener('click',function(e){var b=e.target.closest('[data-i]');if(b){var i=+b.dataset.i;aberto=aberto===i?null:i;render();return}
+var c=e.target.closest('[data-c]');if(c){var t=DIAS[+c.dataset.c].prompt;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){c.textContent='Copiado ✓'},function(){var r=document.createRange();r.selectNodeContents(document.getElementById('pt'+c.dataset.c));var s=getSelection();s.removeAllRanges();s.addRange(r);c.textContent='Selecionado: Ctrl+C'});setTimeout(function(){c.textContent='Copiar'},2200);return}
+var f=e.target.closest('[data-f]');if(f){var j=+f.dataset.f;if(st.f[j])delete st.f[j];else{st.f[j]=1;var nx=prox();if(!st.f[nx]){sem=DIAS[nx].s;aberto=nx}}sv();render();var el=document.getElementById('d'+(aberto!=null?aberto:j));if(el)el.scrollIntoView({behavior:'smooth',block:'start'})}});
+document.getElementById('lista').addEventListener('change',function(e){var m=e.target.closest('[data-m]');if(m){st.p[+m.dataset.m]=Math.max(0,+m.value||0);sv();resumo()}});
+document.getElementById('hojeB').onclick=function(){var p=prox();sem=DIAS[p].s;aberto=p;render();document.getElementById('d'+p).scrollIntoView({behavior:'smooth',block:'start'})};
+sem=DIAS[prox()].s;render();
+</script></body></html>
