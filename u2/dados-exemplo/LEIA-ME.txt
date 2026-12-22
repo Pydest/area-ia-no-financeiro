@@ -1,0 +1,24 @@
+MÊS DE EXEMPLO · NOVEMBRO DE 2026
+Empresa fictícia: Despensa Ficta, Distribuição Alimentar, Lda.
+NIF (fictício): 402914171 · Rua Fictícia do Armazém, 10, 3800-000 Aveiro
+Atividade: distribuição de produtos alimentares a restaurantes, cafés e minimercados da região de Aveiro.
+IVA: regime normal, periodicidade mensal. Taxas do Continente: 6 %, 13 % e 23 %.
+Contabilidade em SNC. 12 trabalhadores (1 gerente). Armazém e escritório arrendados a particulares.
+
+Todos os nomes, moradas, NIF, NISS e valores são fictícios e servem só para treinar as 8 conferências.
+Os NIF portugueses de exemplo começam por 4 (40 a 43, 49): é um prefixo que a AT não atribui, por isso nenhum
+pode pertencer a uma pessoa ou empresa real. Passam na validação do dígito de controlo para o exercício funcionar;
+nos seus ficheiros reais, os NIF começam por 1, 2, 3, 5, 6, 7, 8 ou 9 (o validador indica o tipo de entidade).
+Os ficheiros têm erros de propósito: o objetivo é ver o Claude encontrá-los.
+
+Ficheiros:
+  saft-faturacao-2026-11.xml ........ SAF-T (PT) de faturação do mês
+  terceiros.csv ..................... ficha de clientes e fornecedores
+  processamento-salarial-2026-11.csv  processamento de salários
+  dmr-2026-11.csv ................... DMR (declaração mensal de remunerações, AT)
+  declaracao-ss-2026-11.csv ......... declaração de remunerações da Segurança Social
+  efatura-aquisicoes-2026-11.csv .... faturas de aquisição exportadas do e-Fatura
+  razao-compras-2026-11.csv ......... compras e gastos registados na contabilidade
+  pagamentos-com-retencao-2026-11.csv pagamentos a independentes e rendas
+  razao-iva-2026-11.csv ............. razão das contas 2432 e 2433
+  ativos-fixos-2026.csv ............. ficha de ativos fixos tangíveis e intangíveis

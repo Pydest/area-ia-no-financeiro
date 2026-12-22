@@ -1,0 +1,45 @@
+﻿Tipo;Código;Nome;NIF;País
+Cliente;C001;Restaurante Barco Zarelho, Lda.;419385703;PT
+Cliente;C002;Minimercado Arvelo, Lda.;412952890;PT
+Cliente;C003;Tasca do Largo Fontelim, Unipessoal Lda.;417319169;PT
+Cliente;C004;Café Varandim, Lda.;410336505;PT
+Cliente;C005;Mercearia Costa Lumial, Lda.;419591044;PT
+Cliente;C006;Pastelaria Doce Arnelim, Lda.;417088701;PT
+Cliente;C007;Restaurante Marés de Ovelim, Lda.;413996743;PT
+Cliente;C008;Supermercado Ervim Sul, S.A.;412164639;PT
+Cliente;C009;Snack-Bar Ponte Velarim, Lda.;414377800;PT
+Cliente;C010;Cantina Social Vagarim, IPSS;416936741;PT
+Cliente;C011;Hotel Ria Zamboal, S.A.;413573664;PT
+Cliente;C012;Mercearia Fina Alvarelim, Lda.;417994761;PT
+Cliente;C013;Restaurante Lavrador de Tarelo, Lda.;410407852;PT
+Cliente;C014;Minimercado Castrelim, Lda.;413915395;PT
+Cliente;C015;Churrasqueira Brasa Ovarim, Lda.;414318153;PT
+Cliente;C016;Bar dos Pescadores de Melgarim, Unipessoal Lda.;419840125;PT
+Cliente;C017;Restaurante Solar Arzelim, Lda.;413223623;PT
+Cliente;C018;Frutaria Vilarim, Lda.;412415402;PT
+Cliente;C019;Padaria Forno Tarim, Lda.;414288610;PT
+Cliente;C020;Taberna Cubelim, Lda.;418339716;PT
+Cliente;C021;Minimercado Ervelim, Lda.;414377800;PT
+Cliente;C022;Residencial Dunas de Ovelim, Lda.;418394156;PT
+Cliente;C023;Café Avenida (novo cliente);40918273;PT
+Fornecedor;F001;Arrozal Zarvela, S.A.;421560452;PT
+Fornecedor;F002;Olival Ervedim, Lda.;426763360;PT
+Fornecedor;F003;Lacticínios Monte Arvim, S.A.;421079304;PT
+Fornecedor;F004;Conservas Mar Tarelo, Lda.;426193261;PT
+Fornecedor;F005;Adega Ovarelim, C.R.L.;426718771;PT
+Fornecedor;F006;Bebidas Fontelim, S.A.;420143238;PT
+Fornecedor;F007;Limpeza Arvelim Distribuição, Lda.;428932053;PT
+Fornecedor;F008;Combustíveis Tarvim, Lda.;424830990;PT
+Fornecedor;F009;Comunicações Zelarim, S.A.;428029418;PT
+Fornecedor;F010;Energia Melvarim Comercial, S.A.;426062043;PT
+Fornecedor;F011;Informática Bitarelo, Lda.;429530587;PT
+Fornecedor;F012;Restaurante Cais de Arzim, Lda.;426909046;PT
+Fornecedor;F013;Leguminosas Vale Ervim, Lda.;422634034;PT
+Fornecedor;F014;Frio Técnico Zarelim, Lda.;428564879;PT
+Fornecedor;F015;Pastificio Esempio S.r.l.;IT00000000000;IT
+Fornecedor;F016;Ana Ribeiro (economista);436787393;PT
+Fornecedor;F017;João Pereira (advogado);438886739;PT
+Fornecedor;F018;Rui Costa (manutenção e pequenas reparações);430331991;PT
+Fornecedor;F019;Carla Matos (limpezas);432368701;PT
+Fornecedor;F020;Manuel Teixeira (senhorio do armazém);432996486;PT
+Fornecedor;F021;Isabel Teixeira (senhoria do escritório);436834936;PT

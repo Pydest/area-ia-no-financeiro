@@ -1,0 +1,453 @@
+﻿Data;Diário;Documento;Conta;Descrição;Débito;Crédito
+02-11-2026;Vendas;FR 2026A/81;24332;IVA liquidado 13% Consumidor final;0,00;39,94
+02-11-2026;Vendas;FR 2026A/81;24333;IVA liquidado 23% Consumidor final;0,00;3,45
+02-11-2026;Vendas;FT 2026A/1201;24331;IVA liquidado 6% Hotel Ria Zamboal, S.A.;0,00;22,22
+02-11-2026;Vendas;FT 2026A/1201;24333;IVA liquidado 23% Hotel Ria Zamboal, S.A.;0,00;35,88
+02-11-2026;Vendas;FT 2026A/1202;24333;IVA liquidado 23% Tasca do Largo Fontelim, Unipe;0,00;139,37
+02-11-2026;Vendas;FT 2026A/1202;24331;IVA liquidado 6% Tasca do Largo Fontelim, Unipe;0,00;36,65
+02-11-2026;Vendas;FT 2026A/1203;24331;IVA liquidado 6% Mercearia Costa Lumial, Lda.;0,00;15,77
+02-11-2026;Vendas;FT 2026A/1203;24332;IVA liquidado 13% Mercearia Costa Lumial, Lda.;0,00;15,91
+02-11-2026;Vendas;FT 2026A/1203;24333;IVA liquidado 23% Mercearia Costa Lumial, Lda.;0,00;20,01
+02-11-2026;Vendas;FT 2026A/1204;24332;IVA liquidado 13% Residencial Dunas de Ovelim, L;0,00;4,99
+02-11-2026;Vendas;FT 2026A/1204;24331;IVA liquidado 6% Residencial Dunas de Ovelim, L;0,00;26,78
+02-11-2026;Vendas;FT 2026A/1205;24331;IVA liquidado 6% Minimercado Ervelim, Lda.;0,00;15,62
+02-11-2026;Vendas;FT 2026A/1205;24333;IVA liquidado 23% Minimercado Ervelim, Lda.;0,00;6,07
+02-11-2026;Vendas;FT 2026A/1206;24331;IVA liquidado 6% Restaurante Marés de Ovelim, L;0,00;6,93
+02-11-2026;Vendas;FT 2026A/1206;24333;IVA liquidado 23% Restaurante Marés de Ovelim, L;0,00;15,18
+02-11-2026;Vendas;FT 2026A/1207;24331;IVA liquidado 6% Restaurante Barco Zarelho, Lda;0,00;5,83
+02-11-2026;Vendas;FT 2026A/1207;24333;IVA liquidado 23% Restaurante Barco Zarelho, Lda;0,00;74,80
+02-11-2026;Vendas;FT 2026A/1207;24332;IVA liquidado 13% Restaurante Barco Zarelho, Lda;0,00;91,72
+02-11-2026;Vendas;FT 2026A/1208;24331;IVA liquidado 6% Bar dos Pescadores de Melgarim;0,00;52,20
+02-11-2026;Vendas;FT 2026A/1208;24333;IVA liquidado 23% Bar dos Pescadores de Melgarim;0,00;15,18
+02-11-2026;Vendas;FT 2026A/1208;24332;IVA liquidado 13% Bar dos Pescadores de Melgarim;0,00;31,51
+02-11-2026;Compras;FT EL26/884512;24323;IVA dedutível Energia Melvarim Comercial, S.;318,83;0,00
+03-11-2026;Vendas;FR 2026A/82;24333;IVA liquidado 23% Minimercado Castrelim, Lda.;0,00;30,36
+03-11-2026;Vendas;FT 2026A/1209;24333;IVA liquidado 23% Hotel Ria Zamboal, S.A.;0,00;91,63
+03-11-2026;Vendas;FT 2026A/1209;24332;IVA liquidado 13% Hotel Ria Zamboal, S.A.;0,00;10,61
+03-11-2026;Vendas;FT 2026A/1209;24331;IVA liquidado 6% Hotel Ria Zamboal, S.A.;0,00;6,23
+03-11-2026;Vendas;FT 2026A/1210;24331;IVA liquidado 6% Mercearia Fina Alvarelim, Lda.;0,00;9,36
+03-11-2026;Vendas;FT 2026A/1210;24332;IVA liquidado 13% Mercearia Fina Alvarelim, Lda.;0,00;10,61
+03-11-2026;Vendas;FT 2026A/1210;24333;IVA liquidado 23% Mercearia Fina Alvarelim, Lda.;0,00;12,14
+03-11-2026;Vendas;FT 2026A/1211;24331;IVA liquidado 6% Tasca do Largo Fontelim, Unipe;0,00;9,54
+03-11-2026;Vendas;FT 2026A/1211;24333;IVA liquidado 23% Tasca do Largo Fontelim, Unipe;0,00;22,08
+03-11-2026;Vendas;FT 2026A/1212;24331;IVA liquidado 6% Restaurante Marés de Ovelim, L;0,00;21,43
+03-11-2026;Vendas;FT 2026A/1213;24333;IVA liquidado 23% Minimercado Castrelim, Lda.;0,00;61,83
+03-11-2026;Vendas;FT 2026A/1213;24332;IVA liquidado 13% Minimercado Castrelim, Lda.;0,00;24,96
+03-11-2026;Vendas;FT 2026A/1213;24331;IVA liquidado 6% Minimercado Castrelim, Lda.;0,00;47,55
+03-11-2026;Vendas;FT 2026A/1214;24333;IVA liquidado 23% Frutaria Vilarim, Lda.;0,00;111,50
+03-11-2026;Vendas;FT 2026A/1214;24331;IVA liquidado 6% Frutaria Vilarim, Lda.;0,00;17,97
+03-11-2026;Vendas;FT 2026A/1215;24333;IVA liquidado 23% Pastelaria Doce Arnelim, Lda.;0,00;43,19
+03-11-2026;Vendas;FT 2026A/1215;24331;IVA liquidado 6% Pastelaria Doce Arnelim, Lda.;0,00;4,72
+03-11-2026;Vendas;FT 2026A/1215;24332;IVA liquidado 13% Pastelaria Doce Arnelim, Lda.;0,00;26,52
+03-11-2026;Compras;FT A/3101;243211;IVA dedutível Arrozal Zarvela, S.A.;289,20;0,00
+04-11-2026;Vendas;FR 2026A/83;24331;IVA liquidado 6% Consumidor final;0,00;4,49
+04-11-2026;Vendas;FR 2026A/83;24333;IVA liquidado 23% Consumidor final;0,00;3,45
+04-11-2026;Vendas;FT 2026A/1216;24333;IVA liquidado 23% Bar dos Pescadores de Melgarim;0,00;65,69
+04-11-2026;Vendas;FT 2026A/1216;24332;IVA liquidado 13% Bar dos Pescadores de Melgarim;0,00;42,43
+04-11-2026;Vendas;FT 2026A/1216;24331;IVA liquidado 6% Bar dos Pescadores de Melgarim;0,00;13,24
+04-11-2026;Vendas;FT 2026A/1217;24331;IVA liquidado 6% Mercearia Costa Lumial, Lda.;0,00;12,79
+04-11-2026;Vendas;FT 2026A/1217;24332;IVA liquidado 13% Mercearia Costa Lumial, Lda.;0,00;59,90
+04-11-2026;Vendas;FT 2026A/1217;24333;IVA liquidado 23% Mercearia Costa Lumial, Lda.;0,00;12,14
+04-11-2026;Vendas;FT 2026A/1218;24331;IVA liquidado 6% Tasca do Largo Fontelim, Unipe;0,00;13,54
+04-11-2026;Vendas;FT 2026A/1218;24333;IVA liquidado 23% Tasca do Largo Fontelim, Unipe;0,00;24,01
+04-11-2026;Vendas;FT 2026A/1218;24332;IVA liquidado 13% Tasca do Largo Fontelim, Unipe;0,00;10,61
+04-11-2026;Vendas;FT 2026A/1219;24333;IVA liquidado 23% Minimercado Arvelo, Lda.;0,00;22,08
+04-11-2026;Vendas;FT 2026A/1219;24331;IVA liquidado 6% Minimercado Arvelo, Lda.;0,00;8,02
+04-11-2026;Vendas;FT 2026A/1220;24331;IVA liquidado 6% Mercearia Costa Lumial, Lda.;0,00;50,47
+04-11-2026;Vendas;FT 2026A/1220;24332;IVA liquidado 13% Mercearia Costa Lumial, Lda.;0,00;29,95
+04-11-2026;Vendas;FT 2026A/1221;24331;IVA liquidado 6% Restaurante Barco Zarelho, Lda;0,00;11,20
+04-11-2026;Vendas;FT 2026A/1221;24333;IVA liquidado 23% Restaurante Barco Zarelho, Lda;0,00;56,72
+04-11-2026;Vendas;FT 2026A/1221;24332;IVA liquidado 13% Restaurante Barco Zarelho, Lda;0,00;9,98
+04-11-2026;Vendas;FT 2026A/1222;24332;IVA liquidado 13% Cantina Social Vagarim, IPSS;0,00;63,65
+04-11-2026;Vendas;FT 2026A/1222;24333;IVA liquidado 23% Cantina Social Vagarim, IPSS;0,00;63,34
+04-11-2026;Compras;FT 2026/3108;243211;IVA dedutível Olival Ervedim, Lda.;561,02;0,00
+05-11-2026;Vendas;FR 2026A/84;24333;IVA liquidado 23% Consumidor final;0,00;38,09
+05-11-2026;Vendas;FR 2026A/84;24331;IVA liquidado 6% Consumidor final;0,00;0,56
+05-11-2026;Vendas;FT 2026A/1223;24333;IVA liquidado 23% Minimercado Ervelim, Lda.;0,00;81,70
+05-11-2026;Vendas;FT 2026A/1223;24331;IVA liquidado 6% Minimercado Ervelim, Lda.;0,00;19,39
+05-11-2026;Vendas;FT 2026A/1223;24332;IVA liquidado 13% Minimercado Ervelim, Lda.;0,00;10,61
+05-11-2026;Vendas;FT 2026A/1224;24333;IVA liquidado 23% Minimercado Ervelim, Lda.;0,00;99,36
+05-11-2026;Vendas;FT 2026A/1224;24331;IVA liquidado 6% Minimercado Ervelim, Lda.;0,00;51,73
+05-11-2026;Vendas;FT 2026A/1225;24332;IVA liquidado 13% Minimercado Arvelo, Lda.;0,00;81,12
+05-11-2026;Vendas;FT 2026A/1225;24331;IVA liquidado 6% Minimercado Arvelo, Lda.;0,00;1,37
+05-11-2026;Vendas;FT 2026A/1225;24333;IVA liquidado 23% Minimercado Arvelo, Lda.;0,00;48,85
+05-11-2026;Vendas;FT 2026A/1226;24333;IVA liquidado 23% Hotel Ria Zamboal, S.A.;0,00;52,99
+05-11-2026;Vendas;FT 2026A/1226;24332;IVA liquidado 13% Hotel Ria Zamboal, S.A.;0,00;5,30
+05-11-2026;Vendas;FT 2026A/1226;24331;IVA liquidado 6% Hotel Ria Zamboal, S.A.;0,00;3,99
+05-11-2026;Vendas;FT 2026A/1227;24331;IVA liquidado 6% Restaurante Solar Arzelim, Lda;0,00;10,50
+05-11-2026;Vendas;FT 2026A/1227;24332;IVA liquidado 13% Restaurante Solar Arzelim, Lda;0,00;26,52
+05-11-2026;Vendas;FT 2026A/1228;24331;IVA liquidado 6% Café Varandim, Lda.;0,00;13,24
+05-11-2026;Vendas;FT 2026A/1228;24333;IVA liquidado 23% Café Varandim, Lda.;0,00;49,68
+05-11-2026;Vendas;FT 2026A/1229;24333;IVA liquidado 23% Restaurante Marés de Ovelim, L;0,00;130,00
+05-11-2026;Vendas;FT 2026A/1229;24331;IVA liquidado 6% Restaurante Marés de Ovelim, L;0,00;24,73
+05-11-2026;Vendas;FT 2026A/1229;24332;IVA liquidado 13% Restaurante Marés de Ovelim, L;0,00;45,24
+05-11-2026;Compras;FT LSV26/3115;243211;IVA dedutível Lacticínios Monte Arvim, S.A.;132,77;0,00
+05-11-2026;Compras;FT RT/2026/77120;24323;IVA dedutível Comunicações Zelarim, S.A.;49,36;0,00
+06-11-2026;Vendas;FR 2026A/85;24333;IVA liquidado 23% Pastelaria Doce Arnelim, Lda.;0,00;9,11
+06-11-2026;Vendas;FT 2026A/1230;24333;IVA liquidado 23% Hotel Ria Zamboal, S.A.;0,00;71,63
+06-11-2026;Vendas;FT 2026A/1230;24331;IVA liquidado 6% Hotel Ria Zamboal, S.A.;0,00;27,58
+06-11-2026;Vendas;FT 2026A/1230;24332;IVA liquidado 13% Hotel Ria Zamboal, S.A.;0,00;21,22
+06-11-2026;Vendas;FT 2026A/1231;24331;IVA liquidado 6% Hotel Ria Zamboal, S.A.;0,00;17,98
+06-11-2026;Vendas;FT 2026A/1231;24332;IVA liquidado 13% Hotel Ria Zamboal, S.A.;0,00;24,96
+06-11-2026;Vendas;FT 2026A/1232;24331;IVA liquidado 6% Restaurante Marés de Ovelim, L;0,00;12,09
+06-11-2026;Vendas;FT 2026A/1232;24333;IVA liquidado 23% Restaurante Marés de Ovelim, L;0,00;12,14
+06-11-2026;Vendas;FT 2026A/1233;24333;IVA liquidado 23% Supermercado Ervim Sul, S.A.;0,00;129,72
+06-11-2026;Vendas;FT 2026A/1233;24331;IVA liquidado 6% Supermercado Ervim Sul, S.A.;0,00;8,50
+06-11-2026;Vendas;FT 2026A/1233;24332;IVA liquidado 13% Supermercado Ervim Sul, S.A.;0,00;14,98
+06-11-2026;Vendas;FT 2026A/1234;24331;IVA liquidado 6% Minimercado Ervelim, Lda.;0,00;6,93
+06-11-2026;Vendas;FT 2026A/1234;24333;IVA liquidado 23% Minimercado Ervelim, Lda.;0,00;120,48
+06-11-2026;Vendas;FT 2026A/1234;24332;IVA liquidado 13% Minimercado Ervelim, Lda.;0,00;59,90
+06-11-2026;Vendas;FT 2026A/1235;24331;IVA liquidado 6% Bar dos Pescadores de Melgarim;0,00;6,77
+06-11-2026;Vendas;FT 2026A/1235;24332;IVA liquidado 13% Bar dos Pescadores de Melgarim;0,00;50,55
+06-11-2026;Vendas;FT 2026A/1236;24331;IVA liquidado 6% Minimercado Arvelo, Lda.;0,00;8,96
+06-11-2026;Vendas;FT 2026A/1236;24333;IVA liquidado 23% Minimercado Arvelo, Lda.;0,00;20,01
+06-11-2026;Compras;FT 2026/3122;243211;IVA dedutível Conservas Mar Tarelo, Lda.;186,30;0,00
+07-11-2026;Vendas;NC 2026A/41;24331;IVA liquidado 6% Tasca do Largo Fontelim, Unipe;0,49;0,00
+09-11-2026;Vendas;FR 2026A/86;24332;IVA liquidado 13% Padaria Forno Tarim, Lda.;0,00;21,22
+09-11-2026;Vendas;FR 2026A/86;24331;IVA liquidado 6% Padaria Forno Tarim, Lda.;0,00;53,82
+09-11-2026;Vendas;FT 2026A/1237;24332;IVA liquidado 13% Mercearia Costa Lumial, Lda.;0,00;67,39
+09-11-2026;Vendas;FT 2026A/1237;24331;IVA liquidado 6% Mercearia Costa Lumial, Lda.;0,00;67,34
+09-11-2026;Vendas;FT 2026A/1237;24333;IVA liquidado 23% Mercearia Costa Lumial, Lda.;0,00;39,74
+09-11-2026;Vendas;FT 2026A/1238;24331;IVA liquidado 6% Cantina Social Vagarim, IPSS;0,00;30,92
+09-11-2026;Vendas;FT 2026A/1238;24333;IVA liquidado 23% Cantina Social Vagarim, IPSS;0,00;18,08
+09-11-2026;Vendas;FT 2026A/1238;24332;IVA liquidado 13% Cantina Social Vagarim, IPSS;0,00;19,97
+09-11-2026;Vendas;FT 2026A/1239;24332;IVA liquidado 13% Hotel Ria Zamboal, S.A.;0,00;19,97
+09-11-2026;Vendas;FT 2026A/1239;24331;IVA liquidado 6% Hotel Ria Zamboal, S.A.;0,00;11,73
+09-11-2026;Vendas;FT 2026A/1239;24333;IVA liquidado 23% Hotel Ria Zamboal, S.A.;0,00;48,02
+09-11-2026;Vendas;FT 2026A/1240;24331;IVA liquidado 6% Restaurante Marés de Ovelim, L;0,00;32,30
+09-11-2026;Vendas;FT 2026A/1240;24333;IVA liquidado 23% Restaurante Marés de Ovelim, L;0,00;39,74
+09-11-2026;Vendas;FT 2026A/1241;24332;IVA liquidado 13% Mercearia Fina Alvarelim, Lda.;0,00;10,61
+09-11-2026;Vendas;FT 2026A/1241;24333;IVA liquidado 23% Mercearia Fina Alvarelim, Lda.;0,00;22,08
+09-11-2026;Vendas;FT 2026A/1241;24331;IVA liquidado 6% Mercearia Fina Alvarelim, Lda.;0,00;5,28
+09-11-2026;Vendas;FT 2026A/1242;24331;IVA liquidado 6% Minimercado Castrelim, Lda.;0,00;16,68
+09-11-2026;Vendas;FT 2026A/1242;24333;IVA liquidado 23% Minimercado Castrelim, Lda.;0,00;96,05
+09-11-2026;Vendas;FT 2026A/1242;24332;IVA liquidado 13% Minimercado Castrelim, Lda.;0,00;15,91
+09-11-2026;Vendas;FT 2026A/1243;24331;IVA liquidado 6% Supermercado Ervim Sul, S.A.;0,00;10,52
+09-11-2026;Vendas;FT 2026A/1243;24333;IVA liquidado 23% Supermercado Ervim Sul, S.A.;0,00;34,23
+09-11-2026;Vendas;FT 2026A/1243;24332;IVA liquidado 13% Supermercado Ervim Sul, S.A.;0,00;19,97
+09-11-2026;Compras;FT ABF/3129;243212;IVA dedutível Adega Ovarelim, C.R.L.;842,40;0,00
+09-11-2026;Compras;FT RN26/5521;24323;IVA dedutível Combustíveis Tarvim, Lda.;186,85;0,00
+10-11-2026;Vendas;FT 2026A/1244;24331;IVA liquidado 6% Hotel Ria Zamboal, S.A.;0,00;1,12
+10-11-2026;Vendas;FT 2026A/1244;24332;IVA liquidado 13% Hotel Ria Zamboal, S.A.;0,00;67,39
+10-11-2026;Vendas;FT 2026A/1244;24333;IVA liquidado 23% Hotel Ria Zamboal, S.A.;0,00;51,47
+10-11-2026;Vendas;FT 2026A/1245;24331;IVA liquidado 6% Hotel Ria Zamboal, S.A.;0,00;7,23
+10-11-2026;Vendas;FT 2026A/1245;24332;IVA liquidado 13% Hotel Ria Zamboal, S.A.;0,00;9,98
+10-11-2026;Vendas;FT 2026A/1245;24333;IVA liquidado 23% Hotel Ria Zamboal, S.A.;0,00;83,63
+10-11-2026;Vendas;FT 2026A/1246;24331;IVA liquidado 6% Hotel Ria Zamboal, S.A.;0,00;4,53
+10-11-2026;Vendas;FT 2026A/1246;24333;IVA liquidado 23% Hotel Ria Zamboal, S.A.;0,00;99,36
+10-11-2026;Vendas;FT 2026A/1247;24333;IVA liquidado 23% Padaria Forno Tarim, Lda.;0,00;39,74
+10-11-2026;Vendas;FT 2026A/1247;24331;IVA liquidado 6% Padaria Forno Tarim, Lda.;0,00;51,25
+10-11-2026;Vendas;FT 2026A/1247;24332;IVA liquidado 13% Padaria Forno Tarim, Lda.;0,00;63,65
+10-11-2026;Vendas;FT 2026A/1248;24331;IVA liquidado 6% Restaurante Barco Zarelho, Lda;0,00;15,87
+10-11-2026;Vendas;FT 2026A/1248;24332;IVA liquidado 13% Restaurante Barco Zarelho, Lda;0,00;4,99
+10-11-2026;Vendas;FT 2026A/1248;24333;IVA liquidado 23% Restaurante Barco Zarelho, Lda;0,00;15,59
+10-11-2026;Vendas;FT 2026A/1249;24331;IVA liquidado 6% Restaurante Lavrador de Tarelo;0,00;61,28
+10-11-2026;Vendas;FT 2026A/1249;24333;IVA liquidado 23% Restaurante Lavrador de Tarelo;0,00;10,07
+10-11-2026;Vendas;FT 2026A/1250;24333;IVA liquidado 23% Restaurante Marés de Ovelim, L;0,00;39,74
+10-11-2026;Vendas;FT 2026A/1250;24331;IVA liquidado 6% Restaurante Marés de Ovelim, L;0,00;33,12
+10-11-2026;Vendas;NC 2026A/42;24331;IVA liquidado 6% Restaurante Marés de Ovelim, L;0,55;0,00
+10-11-2026;Compras;FAC 2026/3136;243213;IVA dedutível Bebidas Fontelim, S.A.;890,22;0,00
+11-11-2026;Vendas;FR 2026A/88;24333;IVA liquidado 23% Consumidor final;0,00;59,75
+11-11-2026;Vendas;FT 2026A/1251;24331;IVA liquidado 6% Hotel Ria Zamboal, S.A.;0,00;17,10
+11-11-2026;Vendas;FT 2026A/1251;24333;IVA liquidado 23% Hotel Ria Zamboal, S.A.;0,00;21,67
+11-11-2026;Vendas;FT 2026A/1252;24333;IVA liquidado 23% Taberna Cubelim, Lda.;0,00;4,00
+11-11-2026;Vendas;FT 2026A/1252;24331;IVA liquidado 6% Taberna Cubelim, Lda.;0,00;22,68
+11-11-2026;Vendas;FT 2026A/1253;24333;IVA liquidado 23% Restaurante Marés de Ovelim, L;0,00;51,75
+11-11-2026;Vendas;FT 2026A/1253;24331;IVA liquidado 6% Restaurante Marés de Ovelim, L;0,00;11,81
+11-11-2026;Vendas;FT 2026A/1253;24332;IVA liquidado 13% Restaurante Marés de Ovelim, L;0,00;30,58
+11-11-2026;Vendas;FT 2026A/1254;24333;IVA liquidado 23% Mercearia Fina Alvarelim, Lda.;0,00;45,13
+11-11-2026;Vendas;FT 2026A/1254;24331;IVA liquidado 6% Mercearia Fina Alvarelim, Lda.;0,00;32,46
+11-11-2026;Vendas;FT 2026A/1255;24331;IVA liquidado 6% Snack-Bar Ponte Velarim, Lda.;0,00;23,38
+11-11-2026;Vendas;FT 2026A/1255;24333;IVA liquidado 23% Snack-Bar Ponte Velarim, Lda.;0,00;48,02
+11-11-2026;Vendas;FT 2026A/1255;24332;IVA liquidado 13% Snack-Bar Ponte Velarim, Lda.;0,00;19,97
+11-11-2026;Vendas;FT 2026A/1256;24333;IVA liquidado 23% Churrasqueira Brasa Ovarim, Ld;0,00;12,14
+11-11-2026;Vendas;FT 2026A/1256;24331;IVA liquidado 6% Churrasqueira Brasa Ovarim, Ld;0,00;62,52
+11-11-2026;Vendas;FT 2026A/1256;24332;IVA liquidado 13% Churrasqueira Brasa Ovarim, Ld;0,00;59,90
+11-11-2026;Vendas;FT 2026A/1257;24333;IVA liquidado 23% Minimercado Arvelo, Lda.;0,00;51,75
+11-11-2026;Vendas;FT 2026A/1257;24331;IVA liquidado 6% Minimercado Arvelo, Lda.;0,00;3,60
+11-11-2026;Compras;FT 2026/3143;243213;IVA dedutível Limpeza Arvelim Distribuição, ;285,25;0,00
+11-11-2026;Compras;FAC 2026/3136;243213;IVA dedutível Bebidas Fontelim, S.A.;890,22;0,00
+12-11-2026;Vendas;FR 2026A/89;24332;IVA liquidado 13% Churrasqueira Brasa Ovarim, Ld;0,00;19,97
+12-11-2026;Vendas;FR 2026A/89;24333;IVA liquidado 23% Churrasqueira Brasa Ovarim, Ld;0,00;12,14
+12-11-2026;Vendas;FT 2026A/1258;24333;IVA liquidado 23% Mercearia Costa Lumial, Lda.;0,00;85,56
+12-11-2026;Vendas;FT 2026A/1258;24331;IVA liquidado 6% Mercearia Costa Lumial, Lda.;0,00;69,34
+12-11-2026;Vendas;FT 2026A/1258;24332;IVA liquidado 13% Mercearia Costa Lumial, Lda.;0,00;93,60
+12-11-2026;Vendas;FT 2026A/1259;24331;IVA liquidado 6% Pastelaria Doce Arnelim, Lda.;0,00;14,36
+12-11-2026;Vendas;FT 2026A/1259;24333;IVA liquidado 23% Pastelaria Doce Arnelim, Lda.;0,00;59,62
+12-11-2026;Vendas;FT 2026A/1260;24331;IVA liquidado 6% Padaria Forno Tarim, Lda.;0,00;65,71
+12-11-2026;Vendas;FT 2026A/1260;24333;IVA liquidado 23% Padaria Forno Tarim, Lda.;0,00;40,02
+12-11-2026;Vendas;FT 2026A/1260;24332;IVA liquidado 13% Padaria Forno Tarim, Lda.;0,00;9,98
+12-11-2026;Vendas;FT 2026A/1261;24331;IVA liquidado 6% Minimercado Castrelim, Lda.;0,00;29,50
+12-11-2026;Vendas;FT 2026A/1261;24333;IVA liquidado 23% Minimercado Castrelim, Lda.;0,00;26,22
+12-11-2026;Vendas;FT 2026A/1261;24332;IVA liquidado 13% Minimercado Castrelim, Lda.;0,00;26,52
+12-11-2026;Vendas;FT 2026A/1262;24333;IVA liquidado 23% Hotel Ria Zamboal, S.A.;0,00;48,02
+12-11-2026;Vendas;FT 2026A/1262;24331;IVA liquidado 6% Hotel Ria Zamboal, S.A.;0,00;48,81
+12-11-2026;Vendas;FT 2026A/1262;24332;IVA liquidado 13% Hotel Ria Zamboal, S.A.;0,00;73,63
+12-11-2026;Vendas;FT 2026A/1263;24333;IVA liquidado 23% Tasca do Largo Fontelim, Unipe;0,00;44,99
+12-11-2026;Vendas;FT 2026A/1263;24332;IVA liquidado 13% Tasca do Largo Fontelim, Unipe;0,00;35,57
+12-11-2026;Vendas;FT 2026A/1263;24331;IVA liquidado 6% Tasca do Largo Fontelim, Unipe;0,00;9,94
+12-11-2026;Vendas;FT 2026A/1264;24332;IVA liquidado 13% Minimercado Arvelo, Lda.;0,00;31,20
+12-11-2026;Vendas;FT 2026A/1264;24333;IVA liquidado 23% Minimercado Arvelo, Lda.;0,00;60,16
+12-11-2026;Vendas;FT 2026A/1264;24331;IVA liquidado 6% Minimercado Arvelo, Lda.;0,00;6,38
+12-11-2026;Compras;FT M26/3150;243211;IVA dedutível Leguminosas Vale Ervim, Lda.;91,68;0,00
+13-11-2026;Vendas;FR 2026A/90;24331;IVA liquidado 6% Churrasqueira Brasa Ovarim, Ld;0,00;52,16
+13-11-2026;Vendas;FR 2026A/90;24333;IVA liquidado 23% Churrasqueira Brasa Ovarim, Ld;0,00;3,45
+13-11-2026;Vendas;FT 2026A/1265;24332;IVA liquidado 13% Minimercado Castrelim, Lda.;0,00;25,89
+13-11-2026;Vendas;FT 2026A/1265;24331;IVA liquidado 6% Minimercado Castrelim, Lda.;0,00;9,94
+13-11-2026;Vendas;FT 2026A/1265;24333;IVA liquidado 23% Minimercado Castrelim, Lda.;0,00;127,23
+13-11-2026;Vendas;FT 2026A/1266;24333;IVA liquidado 23% Pastelaria Doce Arnelim, Lda.;0,00;52,30
+13-11-2026;Vendas;FT 2026A/1266;24331;IVA liquidado 6% Pastelaria Doce Arnelim, Lda.;0,00;1,66
+13-11-2026;Vendas;FT 2026A/1267;24331;IVA liquidado 6% Mercearia Costa Lumial, Lda.;0,00;24,91
+13-11-2026;Vendas;FT 2026A/1267;24333;IVA liquidado 23% Mercearia Costa Lumial, Lda.;0,00;18,22
+13-11-2026;Vendas;FT 2026A/1268;24331;IVA liquidado 6% Minimercado Castrelim, Lda.;0,00;26,50
+13-11-2026;Vendas;FT 2026A/1268;24332;IVA liquidado 13% Minimercado Castrelim, Lda.;0,00;15,91
+13-11-2026;Vendas;FT 2026A/1268;24333;IVA liquidado 23% Minimercado Castrelim, Lda.;0,00;19,46
+13-11-2026;Vendas;FT 2026A/1269;24333;IVA liquidado 23% Hotel Ria Zamboal, S.A.;0,00;28,02
+13-11-2026;Vendas;FT 2026A/1269;24331;IVA liquidado 6% Hotel Ria Zamboal, S.A.;0,00;35,17
+13-11-2026;Vendas;FT 2026A/1269;24332;IVA liquidado 13% Hotel Ria Zamboal, S.A.;0,00;19,97
+13-11-2026;Vendas;FT 2026A/1270;24331;IVA liquidado 6% Pastelaria Doce Arnelim, Lda.;0,00;5,66
+13-11-2026;Vendas;FT 2026A/1270;24333;IVA liquidado 23% Pastelaria Doce Arnelim, Lda.;0,00;9,94
+13-11-2026;Vendas;FT 2026A/1270;24332;IVA liquidado 13% Pastelaria Doce Arnelim, Lda.;0,00;19,97
+13-11-2026;Vendas;FT 2026A/1271;24333;IVA liquidado 23% Restaurante Solar Arzelim, Lda;0,00;39,74
+13-11-2026;Vendas;FT 2026A/1271;24332;IVA liquidado 13% Restaurante Solar Arzelim, Lda;0,00;42,43
+13-11-2026;Vendas;FT 2026A/1271;24331;IVA liquidado 6% Restaurante Solar Arzelim, Lda;0,00;11,47
+13-11-2026;Compras;FT RN26/5689;24323;IVA dedutível Combustíveis Tarvim, Lda.;11,13;0,00
+14-11-2026;Compras;FS OC/1402;24323;IVA dedutível Restaurante Cais de Arzim, Lda;10,99;0,00
+15-11-2026;Vendas;NC 2026A/43;24333;IVA liquidado 23% Restaurante Marés de Ovelim, L;2,00;0,00
+16-11-2026;Vendas;FR 2026A/91;24331;IVA liquidado 6% Consumidor final;0,00;9,94
+16-11-2026;Vendas;FT 2026A/1272;24333;IVA liquidado 23% Cantina Social Vagarim, IPSS;0,00;62,93
+16-11-2026;Vendas;FT 2026A/1272;24331;IVA liquidado 6% Cantina Social Vagarim, IPSS;0,00;14,40
+16-11-2026;Vendas;FT 2026A/1272;24332;IVA liquidado 13% Cantina Social Vagarim, IPSS;0,00;42,43
+16-11-2026;Vendas;FT 2026A/1273;24332;IVA liquidado 13% Mercearia Costa Lumial, Lda.;0,00;21,22
+16-11-2026;Vendas;FT 2026A/1273;24331;IVA liquidado 6% Mercearia Costa Lumial, Lda.;0,00;8,34
+16-11-2026;Vendas;FT 2026A/1273;24333;IVA liquidado 23% Mercearia Costa Lumial, Lda.;0,00;139,66
+16-11-2026;Vendas;FT 2026A/1274;24331;IVA liquidado 6% Taberna Cubelim, Lda.;0,00;16,67
+16-11-2026;Vendas;FT 2026A/1274;24332;IVA liquidado 13% Taberna Cubelim, Lda.;0,00;113,57
+16-11-2026;Vendas;FT 2026A/1274;24333;IVA liquidado 23% Taberna Cubelim, Lda.;0,00;60,44
+16-11-2026;Vendas;FT 2026A/1275;24333;IVA liquidado 23% Minimercado Castrelim, Lda.;0,00;7,45
+16-11-2026;Vendas;FT 2026A/1275;24331;IVA liquidado 6% Minimercado Castrelim, Lda.;0,00;16,87
+16-11-2026;Vendas;FT 2026A/1275;24332;IVA liquidado 13% Minimercado Castrelim, Lda.;0,00;53,04
+16-11-2026;Vendas;FT 2026A/1276;24331;IVA liquidado 6% Bar dos Pescadores de Melgarim;0,00;5,55
+16-11-2026;Vendas;FT 2026A/1276;24333;IVA liquidado 23% Bar dos Pescadores de Melgarim;0,00;79,76
+16-11-2026;Vendas;FT 2026A/1277;24333;IVA liquidado 23% Cantina Social Vagarim, IPSS;0,00;44,99
+16-11-2026;Vendas;FT 2026A/1277;24331;IVA liquidado 6% Cantina Social Vagarim, IPSS;0,00;7,02
+16-11-2026;Vendas;FT 2026A/1277;24332;IVA liquidado 13% Cantina Social Vagarim, IPSS;0,00;53,04
+16-11-2026;Vendas;FT 2026A/1278;24332;IVA liquidado 13% Tasca do Largo Fontelim, Unipe;0,00;14,98
+16-11-2026;Vendas;FT 2026A/1278;24333;IVA liquidado 23% Tasca do Largo Fontelim, Unipe;0,00;105,71
+16-11-2026;Vendas;FT 2026A/1278;24331;IVA liquidado 6% Tasca do Largo Fontelim, Unipe;0,00;4,18
+16-11-2026;Vendas;FT 2026A/1279;24333;IVA liquidado 23% Mercearia Costa Lumial, Lda.;0,00;47,20
+16-11-2026;Vendas;FT 2026A/1279;24331;IVA liquidado 6% Mercearia Costa Lumial, Lda.;0,00;5,14
+16-11-2026;Vendas;FT 2026A/1279;24332;IVA liquidado 13% Mercearia Costa Lumial, Lda.;0,00;42,43
+16-11-2026;Compras;FT A/3157;243211;IVA dedutível Arrozal Zarvela, S.A.;307,80;0,00
+16-11-2026;Compras;FT BF/2026/310;24321;IVA dedutível Informática Bitarelo, Lda.;287,50;0,00
+17-11-2026;Vendas;FR 2026A/92;24332;IVA liquidado 13% Consumidor final;0,00;4,99
+17-11-2026;Vendas;FR 2026A/92;24333;IVA liquidado 23% Consumidor final;0,00;12,14
+17-11-2026;Vendas;FT 2026A/1280;24331;IVA liquidado 6% Taberna Cubelim, Lda.;0,00;9,09
+17-11-2026;Vendas;FT 2026A/1280;24332;IVA liquidado 13% Taberna Cubelim, Lda.;0,00;30,58
+17-11-2026;Vendas;FT 2026A/1280;24333;IVA liquidado 23% Taberna Cubelim, Lda.;0,00;21,67
+17-11-2026;Vendas;FT 2026A/1281;24333;IVA liquidado 23% Bar dos Pescadores de Melgarim;0,00;139,24
+17-11-2026;Vendas;FT 2026A/1281;24331;IVA liquidado 6% Bar dos Pescadores de Melgarim;0,00;15,77
+17-11-2026;Vendas;FT 2026A/1281;24332;IVA liquidado 13% Bar dos Pescadores de Melgarim;0,00;4,99
+17-11-2026;Vendas;FT 2026A/1282;24331;IVA liquidado 6% Mercearia Fina Alvarelim, Lda.;0,00;16,56
+17-11-2026;Vendas;FT 2026A/1282;24333;IVA liquidado 23% Mercearia Fina Alvarelim, Lda.;0,00;47,74
+17-11-2026;Vendas;FT 2026A/1282;24332;IVA liquidado 13% Mercearia Fina Alvarelim, Lda.;0,00;31,82
+17-11-2026;Vendas;FT 2026A/1283;24332;IVA liquidado 13% Restaurante Lavrador de Tarelo;0,00;81,12
+17-11-2026;Vendas;FT 2026A/1283;24331;IVA liquidado 6% Restaurante Lavrador de Tarelo;0,00;1,37
+17-11-2026;Vendas;FT 2026A/1283;24333;IVA liquidado 23% Restaurante Lavrador de Tarelo;0,00;24,01
+17-11-2026;Vendas;FT 2026A/1284;24332;IVA liquidado 13% Padaria Forno Tarim, Lda.;0,00;20,90
+17-11-2026;Vendas;FT 2026A/1284;24333;IVA liquidado 23% Padaria Forno Tarim, Lda.;0,00;67,48
+17-11-2026;Vendas;FT 2026A/1284;24331;IVA liquidado 6% Padaria Forno Tarim, Lda.;0,00;2,48
+17-11-2026;Vendas;FT 2026A/1285;24333;IVA liquidado 23% Churrasqueira Brasa Ovarim, Ld;0,00;51,88
+17-11-2026;Vendas;FT 2026A/1285;24331;IVA liquidado 6% Churrasqueira Brasa Ovarim, Ld;0,00;36,26
+17-11-2026;Vendas;FT 2026A/1285;24332;IVA liquidado 13% Churrasqueira Brasa Ovarim, Ld;0,00;63,65
+17-11-2026;Vendas;FT 2026A/1286;24331;IVA liquidado 6% Snack-Bar Ponte Velarim, Lda.;0,00;16,45
+17-11-2026;Vendas;FT 2026A/1286;24333;IVA liquidado 23% Snack-Bar Ponte Velarim, Lda.;0,00;8,00
+17-11-2026;Compras;FT 2026/3164;243211;IVA dedutível Olival Ervedim, Lda.;539,40;0,00
+18-11-2026;Vendas;FR 2026A/93;24331;IVA liquidado 6% Pastelaria Doce Arnelim, Lda.;0,00;0,56
+18-11-2026;Vendas;FT 2026A/1288;24331;IVA liquidado 6% Frutaria Vilarim, Lda.;0,00;21,60
+18-11-2026;Vendas;FT 2026A/1288;24333;IVA liquidado 23% Frutaria Vilarim, Lda.;0,00;50,23
+18-11-2026;Vendas;FT 2026A/1288;24332;IVA liquidado 13% Frutaria Vilarim, Lda.;0,00;59,90
+18-11-2026;Vendas;FT 2026A/1289;24333;IVA liquidado 23% Pastelaria Doce Arnelim, Lda.;0,00;32,01
+18-11-2026;Vendas;FT 2026A/1289;24331;IVA liquidado 6% Pastelaria Doce Arnelim, Lda.;0,00;8,08
+18-11-2026;Vendas;FT 2026A/1290;24332;IVA liquidado 13% Restaurante Solar Arzelim, Lda;0,00;42,43
+18-11-2026;Vendas;FT 2026A/1290;24331;IVA liquidado 6% Restaurante Solar Arzelim, Lda;0,00;5,01
+18-11-2026;Vendas;FT 2026A/1291;24332;IVA liquidado 13% Mercearia Costa Lumial, Lda.;0,00;19,97
+18-11-2026;Vendas;FT 2026A/1291;24331;IVA liquidado 6% Mercearia Costa Lumial, Lda.;0,00;4,72
+18-11-2026;Vendas;FT 2026A/1292;24331;IVA liquidado 6% Hotel Ria Zamboal, S.A.;0,00;3,86
+18-11-2026;Vendas;FT 2026A/1292;24333;IVA liquidado 23% Hotel Ria Zamboal, S.A.;0,00;110,81
+18-11-2026;Vendas;FT 2026A/1292;24332;IVA liquidado 13% Hotel Ria Zamboal, S.A.;0,00;59,90
+18-11-2026;Vendas;FT 2026A/1293;24333;IVA liquidado 23% Minimercado Arvelo, Lda.;0,00;54,93
+18-11-2026;Vendas;FT 2026A/1293;24332;IVA liquidado 13% Minimercado Arvelo, Lda.;0,00;19,97
+18-11-2026;Vendas;FT 2026A/1293;24331;IVA liquidado 6% Minimercado Arvelo, Lda.;0,00;3,60
+18-11-2026;Vendas;FT 2026A/1294;24331;IVA liquidado 6% Minimercado Ervelim, Lda.;0,00;33,80
+18-11-2026;Vendas;FT 2026A/1294;24333;IVA liquidado 23% Minimercado Ervelim, Lda.;0,00;43,75
+18-11-2026;Compras;FT LSV26/3171;243211;IVA dedutível Lacticínios Monte Arvim, S.A.;144,61;0,00
+18-11-2026;Compras;INV 2026/1187;243211;IVA dedutível aquisição intracomunitária (autoliquidação);158,40;0,00
+18-11-2026;Compras;INV 2026/1187;24334;IVA liquidado autoliquidação (aquisição intracomunitária);0,00;158,40
+19-11-2026;Vendas;FR 2026A/94;24331;IVA liquidado 6% Consumidor final;0,00;1,66
+19-11-2026;Vendas;FT 2026A/1295;24333;IVA liquidado 23% Tasca do Largo Fontelim, Unipe;0,00;126,13
+19-11-2026;Vendas;FT 2026A/1295;24332;IVA liquidado 13% Tasca do Largo Fontelim, Unipe;0,00;4,99
+19-11-2026;Vendas;FT 2026A/1295;24331;IVA liquidado 6% Tasca do Largo Fontelim, Unipe;0,00;5,26
+19-11-2026;Vendas;FT 2026A/1296;24331;IVA liquidado 6% Mercearia Fina Alvarelim, Lda.;0,00;12,71
+19-11-2026;Vendas;FT 2026A/1296;24332;IVA liquidado 13% Mercearia Fina Alvarelim, Lda.;0,00;19,97
+19-11-2026;Vendas;FT 2026A/1296;24333;IVA liquidado 23% Mercearia Fina Alvarelim, Lda.;0,00;19,87
+19-11-2026;Vendas;FT 2026A/1297;24332;IVA liquidado 13% Mercearia Costa Lumial, Lda.;0,00;42,43
+19-11-2026;Vendas;FT 2026A/1297;24333;IVA liquidado 23% Mercearia Costa Lumial, Lda.;0,00;36,15
+19-11-2026;Vendas;FT 2026A/1297;24331;IVA liquidado 6% Mercearia Costa Lumial, Lda.;0,00;11,66
+19-11-2026;Vendas;FT 2026A/1298;24331;IVA liquidado 6% Minimercado Castrelim, Lda.;0,00;36,52
+19-11-2026;Vendas;FT 2026A/1298;24332;IVA liquidado 13% Minimercado Castrelim, Lda.;0,00;59,90
+19-11-2026;Vendas;FT 2026A/1298;24333;IVA liquidado 23% Minimercado Castrelim, Lda.;0,00;30,36
+19-11-2026;Vendas;FT 2026A/1299;24333;IVA liquidado 23% Restaurante Lavrador de Tarelo;0,00;86,25
+19-11-2026;Vendas;FT 2026A/1299;24331;IVA liquidado 6% Restaurante Lavrador de Tarelo;0,00;17,74
+19-11-2026;Vendas;FT 2026A/1300;24333;IVA liquidado 23% Café Varandim, Lda.;0,00;149,73
+19-11-2026;Vendas;FT 2026A/1300;24332;IVA liquidado 13% Café Varandim, Lda.;0,00;4,99
+19-11-2026;Vendas;FT 2026A/1301;24331;IVA liquidado 6% Residencial Dunas de Ovelim, L;0,00;59,62
+19-11-2026;Vendas;FT 2026A/1301;24333;IVA liquidado 23% Residencial Dunas de Ovelim, L;0,00;8,00
+19-11-2026;Vendas;FT 2026A/1301;24332;IVA liquidado 13% Residencial Dunas de Ovelim, L;0,00;29,95
+19-11-2026;Compras;FT 2026/3178;243211;IVA dedutível Conservas Mar Tarelo, Lda.;172,53;0,00
+20-11-2026;Vendas;FR 2026A/95;24331;IVA liquidado 6% Consumidor final;0,00;6,74
+20-11-2026;Vendas;FT 2026A/1302;24333;IVA liquidado 23% Bar dos Pescadores de Melgarim;0,00;127,65
+20-11-2026;Vendas;FT 2026A/1302;24331;IVA liquidado 6% Bar dos Pescadores de Melgarim;0,00;59,62
+20-11-2026;Vendas;FT 2026A/1303;24333;IVA liquidado 23% Restaurante Solar Arzelim, Lda;0,00;66,24
+20-11-2026;Vendas;FT 2026A/1303;24331;IVA liquidado 6% Restaurante Solar Arzelim, Lda;0,00;18,39
+20-11-2026;Vendas;FT 2026A/1303;24332;IVA liquidado 13% Restaurante Solar Arzelim, Lda;0,00;21,22
+20-11-2026;Vendas;FT 2026A/1304;24331;IVA liquidado 6% Tasca do Largo Fontelim, Unipe;0,00;31,62
+20-11-2026;Vendas;FT 2026A/1304;24332;IVA liquidado 13% Tasca do Largo Fontelim, Unipe;0,00;59,90
+20-11-2026;Vendas;FT 2026A/1304;24333;IVA liquidado 23% Tasca do Largo Fontelim, Unipe;0,00;3,45
+20-11-2026;Vendas;FT 2026A/1305;24331;IVA liquidado 6% Residencial Dunas de Ovelim, L;0,00;67,73
+20-11-2026;Vendas;FT 2026A/1305;24333;IVA liquidado 23% Residencial Dunas de Ovelim, L;0,00;67,62
+20-11-2026;Vendas;FT 2026A/1305;24332;IVA liquidado 13% Residencial Dunas de Ovelim, L;0,00;53,04
+20-11-2026;Vendas;FT 2026A/1306;24332;IVA liquidado 13% Bar dos Pescadores de Melgarim;0,00;9,98
+20-11-2026;Vendas;FT 2026A/1306;24333;IVA liquidado 23% Bar dos Pescadores de Melgarim;0,00;12,14
+20-11-2026;Vendas;FT 2026A/1306;24331;IVA liquidado 6% Bar dos Pescadores de Melgarim;0,00;8,40
+20-11-2026;Vendas;FT 2026A/1307;24333;IVA liquidado 23% Minimercado Castrelim, Lda.;0,00;16,01
+20-11-2026;Vendas;FT 2026A/1307;24331;IVA liquidado 6% Minimercado Castrelim, Lda.;0,00;4,86
+20-11-2026;Vendas;FT 2026A/1307;24332;IVA liquidado 13% Minimercado Castrelim, Lda.;0,00;29,95
+20-11-2026;Vendas;FT 2026A/1308;24331;IVA liquidado 6% Bar dos Pescadores de Melgarim;0,00;14,96
+20-11-2026;Vendas;FT 2026A/1308;24332;IVA liquidado 13% Bar dos Pescadores de Melgarim;0,00;5,30
+20-11-2026;Vendas;FT 2026A/1308;24333;IVA liquidado 23% Bar dos Pescadores de Melgarim;0,00;35,47
+20-11-2026;Vendas;NC 2026A/44;24331;IVA liquidado 6% Taberna Cubelim, Lda.;0,57;0,00
+20-11-2026;Compras;FT ABF/3185;243212;IVA dedutível Adega Ovarelim, C.R.L.;772,20;0,00
+20-11-2026;Compras;FT FTA/2026/219;24323;IVA dedutível Frio Técnico Zarelim, Lda.;105,80;0,00
+23-11-2026;Vendas;FR 2026A/96;24332;IVA liquidado 13% Frutaria Vilarim, Lda.;0,00;5,30
+23-11-2026;Vendas;FR 2026A/96;24333;IVA liquidado 23% Frutaria Vilarim, Lda.;0,00;53,13
+23-11-2026;Vendas;FR 2026A/96;24331;IVA liquidado 6% Frutaria Vilarim, Lda.;0,00;3,31
+23-11-2026;Vendas;FT 2026A/1309;24332;IVA liquidado 13% Churrasqueira Brasa Ovarim, Ld;0,00;35,57
+23-11-2026;Vendas;FT 2026A/1309;24331;IVA liquidado 6% Churrasqueira Brasa Ovarim, Ld;0,00;14,90
+23-11-2026;Vendas;FT 2026A/1310;24333;IVA liquidado 23% Mercearia Costa Lumial, Lda.;0,00;55,75
+23-11-2026;Vendas;FT 2026A/1310;24331;IVA liquidado 6% Mercearia Costa Lumial, Lda.;0,00;2,05
+23-11-2026;Vendas;FT 2026A/1312;24331;IVA liquidado 6% Minimercado Arvelo, Lda.;0,00;7,52
+23-11-2026;Vendas;FT 2026A/1312;24332;IVA liquidado 13% Minimercado Arvelo, Lda.;0,00;78,00
+23-11-2026;Vendas;FT 2026A/1312;24333;IVA liquidado 23% Minimercado Arvelo, Lda.;0,00;15,18
+23-11-2026;Vendas;FT 2026A/1313;24333;IVA liquidado 23% Residencial Dunas de Ovelim, L;0,00;63,07
+23-11-2026;Vendas;FT 2026A/1313;24332;IVA liquidado 13% Residencial Dunas de Ovelim, L;0,00;21,22
+23-11-2026;Vendas;FT 2026A/1313;24331;IVA liquidado 6% Residencial Dunas de Ovelim, L;0,00;19,87
+23-11-2026;Vendas;FT 2026A/1314;24332;IVA liquidado 13% Minimercado Ervelim, Lda.;0,00;29,95
+23-11-2026;Vendas;FT 2026A/1314;24333;IVA liquidado 23% Minimercado Ervelim, Lda.;0,00;17,11
+23-11-2026;Vendas;FT 2026A/1315;24331;IVA liquidado 6% Tasca do Largo Fontelim, Unipe;0,00;48,47
+23-11-2026;Vendas;FT 2026A/1315;24332;IVA liquidado 13% Tasca do Largo Fontelim, Unipe;0,00;9,98
+23-11-2026;Vendas;FT 2026A/1315;24333;IVA liquidado 23% Tasca do Largo Fontelim, Unipe;0,00;3,04
+23-11-2026;Vendas;NC 2026A/45;24331;IVA liquidado 6% Mercearia Fina Alvarelim, Lda.;0,19;0,00
+23-11-2026;Compras;FAC 2026/3192;243213;IVA dedutível Bebidas Fontelim, S.A.;947,60;0,00
+23-11-2026;Compras;FT RN26/5902;24323;IVA dedutível Combustíveis Tarvim, Lda.;183,56;0,00
+24-11-2026;Vendas;FR 2026A/97;24331;IVA liquidado 6% Hotel Ria Zamboal, S.A.;0,00;1,37
+24-11-2026;Vendas;FR 2026A/97;24333;IVA liquidado 23% Hotel Ria Zamboal, S.A.;0,00;32,02
+24-11-2026;Vendas;FT 2026A/1316;24333;IVA liquidado 23% Hotel Ria Zamboal, S.A.;0,00;31,88
+24-11-2026;Vendas;FT 2026A/1316;24331;IVA liquidado 6% Hotel Ria Zamboal, S.A.;0,00;20,35
+24-11-2026;Vendas;FT 2026A/1317;24331;IVA liquidado 6% Minimercado Castrelim, Lda.;0,00;11,64
+24-11-2026;Vendas;FT 2026A/1317;24333;IVA liquidado 23% Minimercado Castrelim, Lda.;0,00;12,01
+24-11-2026;Vendas;FT 2026A/1317;24332;IVA liquidado 13% Minimercado Castrelim, Lda.;0,00;59,90
+24-11-2026;Vendas;FT 2026A/1318;24332;IVA liquidado 13% Cantina Social Vagarim, IPSS;0,00;53,04
+24-11-2026;Vendas;FT 2026A/1318;24331;IVA liquidado 6% Cantina Social Vagarim, IPSS;0,00;3,31
+24-11-2026;Vendas;FT 2026A/1319;24331;IVA liquidado 6% Mercearia Fina Alvarelim, Lda.;0,00;21,59
+24-11-2026;Vendas;FT 2026A/1320;24331;IVA liquidado 6% Padaria Forno Tarim, Lda.;0,00;3,85
+24-11-2026;Vendas;FT 2026A/1320;24332;IVA liquidado 13% Padaria Forno Tarim, Lda.;0,00;42,43
+24-11-2026;Vendas;FT 2026A/1321;24333;IVA liquidado 23% Cantina Social Vagarim, IPSS;0,00;42,78
+24-11-2026;Vendas;FT 2026A/1321;24331;IVA liquidado 6% Cantina Social Vagarim, IPSS;0,00;5,85
+24-11-2026;Vendas;FT 2026A/1322;24331;IVA liquidado 6% Restaurante Barco Zarelho, Lda;0,00;16,56
+24-11-2026;Vendas;FT 2026A/1322;24332;IVA liquidado 13% Restaurante Barco Zarelho, Lda;0,00;49,92
+24-11-2026;Vendas;FT 2026A/1322;24333;IVA liquidado 23% Restaurante Barco Zarelho, Lda;0,00;139,38
+24-11-2026;Compras;FT 2026/3199;243213;IVA dedutível Limpeza Arvelim Distribuição, ;225,40;0,00
+25-11-2026;Vendas;FR 2026A/98;24331;IVA liquidado 6% Supermercado Ervim Sul, S.A.;0,00;15,73
+25-11-2026;Vendas;FT 2026A/1323;24333;IVA liquidado 23% Mercearia Fina Alvarelim, Lda.;0,00;48,02
+25-11-2026;Vendas;FT 2026A/1323;24331;IVA liquidado 6% Mercearia Fina Alvarelim, Lda.;0,00;19,87
+25-11-2026;Vendas;FT 2026A/1324;24331;IVA liquidado 6% Café Varandim, Lda.;0,00;14,10
+25-11-2026;Vendas;FT 2026A/1324;24332;IVA liquidado 13% Café Varandim, Lda.;0,00;46,18
+25-11-2026;Vendas;FT 2026A/1324;24333;IVA liquidado 23% Café Varandim, Lda.;0,00;20,01
+25-11-2026;Vendas;FT 2026A/1325;24331;IVA liquidado 6% Padaria Forno Tarim, Lda.;0,00;45,31
+25-11-2026;Vendas;FT 2026A/1325;24332;IVA liquidado 13% Padaria Forno Tarim, Lda.;0,00;21,22
+25-11-2026;Vendas;FT 2026A/1325;24333;IVA liquidado 23% Padaria Forno Tarim, Lda.;0,00;19,05
+25-11-2026;Vendas;FT 2026A/1326;24333;IVA liquidado 23% Frutaria Vilarim, Lda.;0,00;12,14
+25-11-2026;Vendas;FT 2026A/1326;24331;IVA liquidado 6% Frutaria Vilarim, Lda.;0,00;1,94
+25-11-2026;Vendas;FT 2026A/1326;24332;IVA liquidado 13% Frutaria Vilarim, Lda.;0,00;19,97
+25-11-2026;Vendas;FT 2026A/1327;24332;IVA liquidado 13% Tasca do Largo Fontelim, Unipe;0,00;19,97
+25-11-2026;Vendas;FT 2026A/1327;24331;IVA liquidado 6% Tasca do Largo Fontelim, Unipe;0,00;4,45
+25-11-2026;Vendas;FT 2026A/1328;24333;IVA liquidado 23% Mercearia Fina Alvarelim, Lda.;0,00;26,22
+25-11-2026;Vendas;FT 2026A/1328;24332;IVA liquidado 13% Mercearia Fina Alvarelim, Lda.;0,00;19,97
+25-11-2026;Vendas;FT 2026A/1329;24332;IVA liquidado 13% Minimercado Ervelim, Lda.;0,00;24,96
+25-11-2026;Vendas;FT 2026A/1329;24331;IVA liquidado 6% Minimercado Ervelim, Lda.;0,00;12,43
+25-11-2026;Vendas;FT 2026A/1329;24333;IVA liquidado 23% Minimercado Ervelim, Lda.;0,00;40,02
+25-11-2026;Compras;FT M26/3206;243211;IVA dedutível Leguminosas Vale Ervim, Lda.;83,70;0,00
+26-11-2026;Vendas;FR 2026A/99;24331;IVA liquidado 6% Consumidor final;0,00;1,37
+26-11-2026;Vendas;FT 2026A/1330;24331;IVA liquidado 6% Padaria Forno Tarim, Lda.;0,00;58,83
+26-11-2026;Vendas;FT 2026A/1330;24333;IVA liquidado 23% Padaria Forno Tarim, Lda.;0,00;42,78
+26-11-2026;Vendas;FT 2026A/1330;24332;IVA liquidado 13% Padaria Forno Tarim, Lda.;0,00;31,51
+26-11-2026;Vendas;FT 2026A/1331;24333;IVA liquidado 23% Restaurante Barco Zarelho, Lda;0,00;39,74
+26-11-2026;Vendas;FT 2026A/1331;24331;IVA liquidado 6% Restaurante Barco Zarelho, Lda;0,00;8,24
+26-11-2026;Vendas;FT 2026A/1331;24332;IVA liquidado 13% Restaurante Barco Zarelho, Lda;0,00;31,82
+26-11-2026;Vendas;FT 2026A/1332;24331;IVA liquidado 6% Supermercado Ervim Sul, S.A.;0,00;3,89
+26-11-2026;Vendas;FT 2026A/1332;24333;IVA liquidado 23% Supermercado Ervim Sul, S.A.;0,00;8,00
+26-11-2026;Vendas;FT 2026A/1332;24332;IVA liquidado 13% Supermercado Ervim Sul, S.A.;0,00;24,96
+26-11-2026;Vendas;FT 2026A/1333;24333;IVA liquidado 23% Pastelaria Doce Arnelim, Lda.;0,00;10,07
+26-11-2026;Vendas;FT 2026A/1333;24331;IVA liquidado 6% Pastelaria Doce Arnelim, Lda.;0,00;3,31
+26-11-2026;Vendas;FT 2026A/1334;24331;IVA liquidado 6% Restaurante Barco Zarelho, Lda;0,00;5,10
+26-11-2026;Vendas;FT 2026A/1334;24333;IVA liquidado 23% Restaurante Barco Zarelho, Lda;0,00;111,51
+26-11-2026;Vendas;FT 2026A/1334;24332;IVA liquidado 13% Restaurante Barco Zarelho, Lda;0,00;19,97
+26-11-2026;Vendas;FT 2026A/1335;24331;IVA liquidado 6% Padaria Forno Tarim, Lda.;0,00;17,25
+26-11-2026;Vendas;FT 2026A/1335;24333;IVA liquidado 23% Padaria Forno Tarim, Lda.;0,00;6,07
+26-11-2026;Vendas;FT 2026A/1336;24333;IVA liquidado 23% Frutaria Vilarim, Lda.;0,00;105,71
+26-11-2026;Vendas;FT 2026A/1336;24331;IVA liquidado 6% Frutaria Vilarim, Lda.;0,00;65,45
+26-11-2026;Vendas;FT 2026A/1336;24332;IVA liquidado 13% Frutaria Vilarim, Lda.;0,00;15,91
+26-11-2026;Compras;FT LSV26/3213;243211;IVA dedutível Lacticínios Monte Arvim, S.A.;118,83;0,00
+27-11-2026;Vendas;FR 2026A/100;24331;IVA liquidado 6% Consumidor final;0,00;33,12
+27-11-2026;Vendas;FT 2026A/1337;24333;IVA liquidado 23% Café Varandim, Lda.;0,00;22,08
+27-11-2026;Vendas;FT 2026A/1337;24331;IVA liquidado 6% Café Varandim, Lda.;0,00;8,21
+27-11-2026;Vendas;FT 2026A/1338;24333;IVA liquidado 23% Hotel Ria Zamboal, S.A.;0,00;11,45
+27-11-2026;Vendas;FT 2026A/1338;24331;IVA liquidado 6% Hotel Ria Zamboal, S.A.;0,00;13,99
+27-11-2026;Vendas;FT 2026A/1338;24332;IVA liquidado 13% Hotel Ria Zamboal, S.A.;0,00;42,43
+27-11-2026;Vendas;FT 2026A/1339;24331;IVA liquidado 6% Mercearia Fina Alvarelim, Lda.;0,00;13,25
+27-11-2026;Vendas;FT 2026A/1339;24333;IVA liquidado 23% Mercearia Fina Alvarelim, Lda.;0,00;99,36
+27-11-2026;Vendas;FT 2026A/1340;24333;IVA liquidado 23% Frutaria Vilarim, Lda.;0,00;19,87
+27-11-2026;Vendas;FT 2026A/1340;24331;IVA liquidado 6% Frutaria Vilarim, Lda.;0,00;4,04
+27-11-2026;Vendas;FT 2026A/1341;24333;IVA liquidado 23% Restaurante Marés de Ovelim, L;0,00;47,33
+27-11-2026;Vendas;FT 2026A/1341;24331;IVA liquidado 6% Restaurante Marés de Ovelim, L;0,00;7,28
+27-11-2026;Vendas;FT 2026A/1341;24332;IVA liquidado 13% Restaurante Marés de Ovelim, L;0,00;31,82
+27-11-2026;Vendas;FT 2026A/1342;24331;IVA liquidado 6% Pastelaria Doce Arnelim, Lda.;0,00;28,69
+27-11-2026;Vendas;FT 2026A/1342;24332;IVA liquidado 13% Pastelaria Doce Arnelim, Lda.;0,00;14,98
+27-11-2026;Vendas;FT 2026A/1342;24333;IVA liquidado 23% Pastelaria Doce Arnelim, Lda.;0,00;12,98
+27-11-2026;Vendas;FT 2026A/1343;24333;IVA liquidado 23% Frutaria Vilarim, Lda.;0,00;27,87
+27-11-2026;Vendas;FT 2026A/1343;24331;IVA liquidado 6% Frutaria Vilarim, Lda.;0,00;59,88
+27-11-2026;Vendas;FT 2026A/1343;24332;IVA liquidado 13% Frutaria Vilarim, Lda.;0,00;29,95
+27-11-2026;Compras;FT 2026/3220;243211;IVA dedutível Conservas Mar Tarelo, Lda.;198,60;0,00
+28-11-2026;Vendas;NC 2026A/46;24332;IVA liquidado 13% Cantina Social Vagarim, IPSS;8,84;0,00
+30-11-2026;Vendas;FT 2026A/1344;24332;IVA liquidado 13% Restaurante Marés de Ovelim, L;0,00;21,22
+30-11-2026;Vendas;FT 2026A/1344;24331;IVA liquidado 6% Restaurante Marés de Ovelim, L;0,00;3,42
+30-11-2026;Vendas;FT 2026A/1344;24333;IVA liquidado 23% Restaurante Marés de Ovelim, L;0,00;12,14
+30-11-2026;Vendas;FT 2026A/1345;24333;IVA liquidado 23% Restaurante Solar Arzelim, Lda;0,00;14,07
+30-11-2026;Vendas;FT 2026A/1345;24331;IVA liquidado 6% Restaurante Solar Arzelim, Lda;0,00;56,89
+30-11-2026;Vendas;FT 2026A/1345;24332;IVA liquidado 13% Restaurante Solar Arzelim, Lda;0,00;19,97
+30-11-2026;Vendas;FT 2026A/1346;24331;IVA liquidado 6% Minimercado Ervelim, Lda.;0,00;50,80
+30-11-2026;Vendas;FT 2026A/1346;24333;IVA liquidado 23% Minimercado Ervelim, Lda.;0,00;8,00
+30-11-2026;Vendas;FT 2026A/1346;24332;IVA liquidado 13% Minimercado Ervelim, Lda.;0,00;31,82
+30-11-2026;Vendas;FT 2026A/1347;24333;IVA liquidado 23% Café Varandim, Lda.;0,00;39,88
+30-11-2026;Vendas;FT 2026A/1347;24331;IVA liquidado 6% Café Varandim, Lda.;0,00;4,49
+30-11-2026;Vendas;FT 2026A/1347;24332;IVA liquidado 13% Café Varandim, Lda.;0,00;42,43
+30-11-2026;Vendas;FT 2026A/1348;24333;IVA liquidado 23% Restaurante Barco Zarelho, Lda;0,00;87,49
+30-11-2026;Vendas;FT 2026A/1348;24331;IVA liquidado 6% Restaurante Barco Zarelho, Lda;0,00;3,31
+30-11-2026;Vendas;FT 2026A/1348;24332;IVA liquidado 13% Restaurante Barco Zarelho, Lda;0,00;9,98
+30-11-2026;Vendas;FT 2026A/1349;24331;IVA liquidado 6% Restaurante Solar Arzelim, Lda;0,00;3,06
+30-11-2026;Vendas;FT 2026A/1349;24332;IVA liquidado 13% Restaurante Solar Arzelim, Lda;0,00;21,22
+30-11-2026;Vendas;FT 2026A/1349;24333;IVA liquidado 23% Restaurante Solar Arzelim, Lda;0,00;18,22
+30-11-2026;Vendas;FT 2026A/1350;24331;IVA liquidado 6% Restaurante Marés de Ovelim, L;0,00;50,51
+30-11-2026;Vendas;FT 2026A/1350;24333;IVA liquidado 23% Restaurante Marés de Ovelim, L;0,00;65,69
+30-11-2026;Vendas;FT 2026A/1350;24332;IVA liquidado 13% Restaurante Marés de Ovelim, L;0,00;5,30

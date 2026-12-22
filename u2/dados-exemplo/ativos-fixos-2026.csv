@@ -1,0 +1,10 @@
+﻿Código;Descrição;Conta;Classe (DR 25/2009);Data de entrada em funcionamento;Valor de aquisição;Taxa contabilística %;Tipo de viatura;Depreciações acumuladas a 31-12-2025
+AF001;Camião de distribuição frigorífico;4342;Veículos pesados de mercadorias;15-03-2022;62000,00;20,00;;47533,33
+AF002;Viatura ligeira de passageiros (gerência), gasóleo;4341;Viaturas ligeiras de passageiros ou mistas;10-02-2024;38500,00;25,00;Combustão;18447,92
+AF003;Câmara frigorífica do armazém;4331;Instalações de refrigeração;01-06-2021;18000,00;10,00;;8250,00
+AF004;Mobiliário do escritório;4351;Mobiliário;01-04-2025;4200,00;20,00;;630,00
+AF005;Estantes metálicas do armazém;4351;Mobiliário;01-09-2022;6000,00;5,00;;1000,00
+AF006;Computadores de secretária (3);4353;Equipamento informático;01-01-2025;3600,00;33,33;;1199,88
+AF007;Software de gestão e faturação;4421;Programas de computador;01-07-2024;2400,00;33,33;;1199,88
+AF008;Telemóveis (3 unidades de 300 €);4353;Elementos de reduzido valor;01-03-2026;900,00;100,00;;0,00
+AF009;Computador portátil da contabilidade;4353;Equipamento informático;16-11-2026;1250,00;33,33;;0,00
