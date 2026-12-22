@@ -1,0 +1,212 @@
+<!DOCTYPE html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Conferência Fiscal com o Claude · IA no Financeiro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Onest:wght@400..700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--b:#E7652B;--b2:#F3A37C;--c:#16181D;--l:rgba(255,255,255,.09);--t:#C4C8CF;--m:#8A9099;--ok:#6FDC97;--al:#FF8A8A;--me:#F5C26B}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;color:#F5F6F8;font-family:Onest,system-ui,sans-serif;line-height:1.6;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(60% 40% at 50% 0%,rgba(255,90,31,.26),transparent 70%);pointer-events:none}
+.w{max-width:860px;margin:0 auto;padding:36px 20px 90px;position:relative}
+.m{display:flex;align-items:center;gap:10px;font-weight:650}.m i{width:24px;height:24px;border-radius:7px;background:var(--b)}
+.k{margin-top:30px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--b);font-weight:600}
+h1{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:clamp(30px,6vw,46px);line-height:1.04;letter-spacing:-.035em;margin:10px 0 12px}
+h2{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(22px,4.6vw,28px);letter-spacing:-.02em;line-height:1.15;margin:44px 0 6px}
+p.s{color:var(--t);font-size:17px;max-width:64ch}
+.sub{color:var(--m);font-size:14.5px;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:24px}
+.st{background:var(--c);border:1px solid var(--l);border-radius:16px;padding:14px 16px}
+.st b{font-family:'Bricolage Grotesque',sans-serif;font-size:28px;display:block;line-height:1.1}
+.st small{color:var(--m);font-size:13px}
+.st select{margin-top:2px;background:#0B0C0F;color:#fff;border:1px solid var(--l);border-radius:8px;padding:6px 8px;font:inherit;font-size:15px;width:100%}
+.bar{height:8px;background:#22252C;border-radius:9px;margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#F2733C,#E0531B);width:0;transition:width .4s}
+.prox{margin-top:16px;background:linear-gradient(180deg,rgba(231,101,43,.16),rgba(231,101,43,.05));border:1px solid rgba(231,101,43,.35);border-radius:18px;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.prox small{color:var(--b2);font-weight:600;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase}
+.prox b{display:block;font-size:17px}
+.btn{background:linear-gradient(180deg,#F2733C,#E0531B);color:#fff;border:0;text-decoration:none;font:inherit;font-weight:700;font-size:14px;border-radius:100px;padding:10px 18px;white-space:nowrap;cursor:pointer;display:inline-block}
+.btn.g{background:transparent;border:1px solid var(--l);color:var(--t)}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.passos div{background:var(--c);border:1px solid var(--l);border-radius:14px;padding:14px;font-size:14.5px;color:var(--t)}
+.passos b{color:#fff;display:block;font-size:15px;margin-bottom:4px}
+.passos a{color:var(--b2)}
+.ciclo{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.ciclo div{background:var(--c);border:1px solid var(--l);border-radius:14px;padding:12px}
+.ciclo small{display:block;color:var(--b2);font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.ciclo b{display:block;font-size:14.5px;line-height:1.3;margin-top:4px}
+.ciclo span{color:var(--m);font-size:12.5px}
+.sk{background:var(--c);border:1px solid var(--l);border-radius:16px;margin-bottom:10px;overflow:hidden}
+.sk.feito{border-color:rgba(76,201,120,.35)}
+.sk>button{all:unset;box-sizing:border-box;width:100%;display:flex;align-items:center;gap:14px;padding:14px 16px;cursor:pointer}
+.n{flex:0 0 42px;height:42px;border-radius:12px;background:#22252C;display:grid;place-items:center;font-family:'IBM Plex Mono',monospace;font-size:14px;color:var(--b2)}
+.sk.feito .n{background:rgba(76,201,120,.15);color:var(--ok)}
+.tt{flex:1}.tt b{display:block;font-size:16px;line-height:1.3}.tt small{color:var(--m);font-size:13px}
+.pz{font-size:11.5px;font-weight:700;background:rgba(231,101,43,.15);color:var(--b2);padding:3px 8px;border-radius:6px;white-space:nowrap}
+.chev{color:var(--m);transition:transform .2s}.sk.open .chev{transform:rotate(180deg)}
+.corpo{display:none;padding:0 16px 18px 72px}.sk.open .corpo{display:block}
+.corpo h4{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--b2);margin:16px 0 6px}
+.corpo p,.corpo li{color:var(--t);font-size:15px}.corpo ul{padding-left:18px}
+.pr{position:relative;background:#0B0C0F;border:1px solid var(--l);border-radius:12px;padding:14px 14px 50px;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.55;color:#E9EAEE;white-space:pre-wrap}
+.pr .cp{position:absolute;right:10px;bottom:10px;font-size:12.5px;padding:7px 14px}
+.res{background:#0F1115;border:1px solid var(--l);border-radius:12px;padding:12px 14px}
+.res .cnt{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.res .cnt span{font-size:12.5px;font-weight:700;border-radius:100px;padding:3px 10px}
+.a1{background:rgba(255,99,99,.14);color:var(--al)}.a2{background:rgba(245,194,107,.14);color:var(--me)}.a3{background:rgba(111,220,151,.12);color:var(--ok)}
+.res table{width:100%;border-collapse:collapse;font-size:13.5px}
+.res td{padding:7px 6px;border-top:1px solid var(--l);vertical-align:top;color:var(--t)}
+.res td:first-child{white-space:nowrap;width:1%}
+.res td b{color:#fff;font-weight:600;white-space:nowrap}
+.al{list-style:none;padding:0!important}.al li{border-top:1px solid var(--l);padding:9px 0;font-size:14px}.al li b{color:#fff;font-weight:650;display:block}.al li small{display:block;color:var(--b2);font-family:'IBM Plex Mono',monospace;font-size:12px;margin:2px 0}.al li span{color:var(--t)}.mais{font-size:13.5px!important;color:var(--m)!important;margin-top:4px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.erro{border-left:3px solid var(--b);background:#1B1E24;border-radius:0 12px 12px 0;padding:10px 14px}
+.erro li{margin-bottom:4px}
+.acoes{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:16px}
+.chk{display:flex;gap:8px;align-items:center;color:var(--t);font-size:14px;cursor:pointer;user-select:none}
+.chk input{width:18px;height:18px;accent-color:#E7652B}
+.dl{display:grid;gap:8px}
+.dl a{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--c);border:1px solid var(--l);border-radius:14px;padding:13px 16px;color:#fff;text-decoration:none}
+.dl a span{color:var(--m);font-size:13.5px}.dl a span b{color:#fff}
+.dl a b{font-weight:650;font-size:15px}
+.dl a i{font-style:normal;color:var(--b2);font-weight:700;font-size:13px;white-space:nowrap}
+.nif{background:var(--c);border:1px solid var(--l);border-radius:16px;padding:16px}
+.nif .row{display:flex;gap:8px}
+.nif input{flex:1;min-width:0;background:#0B0C0F;border:1px solid var(--l);color:#fff;border-radius:10px;padding:10px 12px;font:inherit;font-family:'IBM Plex Mono',monospace;font-size:16px}
+.nif .out{margin-top:10px;font-size:15px;color:var(--t);min-height:24px}
+.ok{color:var(--ok)}.ko{color:var(--al)}
+.aviso{margin-top:40px;color:var(--m);font-size:13.5px;border-top:1px solid var(--l);padding-top:18px}
+@media(max-width:680px){.passos{grid-template-columns:1fr}.ciclo{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.st:last-child{grid-column:1/-1}.corpo{padding-left:16px}.prox{flex-direction:column;align-items:flex-start}.pz{display:none}}
+</style></head>
+<body><div class="w">
+<div class="m"><i></i>IA no Financeiro</div>
+<p class="k">Conferência fiscal com o Claude</p>
+<h1>As 8 conferências do mês fiscal, com as regras portuguesas já instaladas</h1>
+<p class="s">Oito skills para o Claude que conferem o SAF-T, os NIF, os salários, o e-Fatura, as retenções, o IVA e as depreciações, e que no fim escrevem a nota de fecho fiscal. Instala uma vez. Depois, em cada mês, anexa os ficheiros e o Claude devolve um Excel com os erros encontrados e o que fazer com cada um.</p>
+
+<div class="stats">
+<div class="st"><b id="sInst">0/8</b><small>skills instaladas</small><div class="bar"><i id="bInst"></i></div></div>
+<div class="st"><b id="sProx">Dia 5</b><small>próximo prazo do ciclo (regra geral)</small></div>
+<div class="st"><b id="sFeitas">0/8</b><small>conferências feitas em</small><select id="mes" aria-label="Mês em conferência"></select></div>
+</div>
+<div class="prox"><div><small>Próximo passo</small><b id="proxT"></b></div><button class="btn" id="proxB">Abrir</button></div>
+
+<h2>Comece aqui</h2>
+<p class="sub">Uns 15 minutos, uma vez só.</p>
+<div class="passos">
+<div><b>1. Instale as skills</b>Descarregue <a href="skills/todas-as-skills.zip">todas-as-skills.zip</a> e extraia. No Claude, abra <b style="display:inline">Plugins</b> na barra lateral (em versões anteriores, Personalizar › Skills), escolha Adicionar › Carregar e selecione cada ficheiro .zip. Em Definições › Capacidades, confirme que a execução de código e criação de ficheiros está ligada.</div>
+<div><b>2. Treine com o mês de exemplo</b>Descarregue <a href="dados-exemplo.zip">os dados de novembro de 2026</a> de uma distribuidora fictícia de Aveiro, com erros de propósito. Faça as 8 conferências com eles e compare com <a href="resultados-exemplo.zip">os resultados esperados</a>.</div>
+<div><b>3. Use no seu mês</b>Crie o projeto <a href="projeto-conferencia-fiscal.zip">Conferência Fiscal</a>, preencha a ficha fiscal da empresa e siga o ciclo abaixo. Marque cada conferência quando a fizer.</div>
+</div>
+
+<h2>O ciclo do mês</h2>
+<p class="sub">A ordem segue os prazos gerais. Quando um prazo calha ao fim de semana ou feriado, passa para o dia útil seguinte: confirme sempre no Calendário Fiscal da AT.</p>
+<div class="ciclo">
+<div><small>Até ao dia 5</small><b>01 SAF-T · 02 NIF</b><span>antes de comunicar as faturas</span></div>
+<div><small>Até ao dia 10</small><b>03 Salários, DMR e SS</b><span>antes das declarações</span></div>
+<div><small>Até ao dia 20</small><b>04 e-Fatura · 05 Retenções</b><span>antes da guia de retenções</span></div>
+<div><small>Fecho e IVA</small><b>06 IVA · 07 Depreciações · 08 Nota</b><span>IVA mensal: dia 20 do 2.º mês</span></div>
+</div>
+
+<h2>As 8 conferências</h2>
+<p class="sub">Toque numa conferência para ver o pedido pronto, o resultado no mês de exemplo e os erros mais comuns.</p>
+<div id="lista"></div>
+
+<h2>Verificador rápido de NIF</h2>
+<p class="sub">Para aquele NIF que lhe ditaram ao telefone. Funciona neste navegador, sem enviar nada para lado nenhum.</p>
+<div class="nif"><div class="row"><input id="nifIn" inputmode="numeric" maxlength="14" placeholder="Escreva um NIF" aria-label="NIF"><button class="btn" id="nifB">Validar</button></div><div class="out" id="nifOut"></div></div>
+
+<h2>Todos os ficheiros</h2>
+<div class="dl" id="dl"></div>
+
+<p class="aviso">As skills conferem coerência e aplicam regras de referência; não substituem o contabilista certificado, que é responsável pelas declarações fiscais. As taxas e prazos de referência estão em ficheiros editáveis dentro de cada skill (pasta referencias) e foram revistos em dezembro de 2026: confirme-os no início de cada ano. O progresso desta página fica guardado neste navegador. Os dados do mês de exemplo são fictícios.</p>
+</div>
+<script>
+var R={"01": {"alertas": [["Alta", "Falha na numeração", "FT 2026A/1287", "Entre FT 2026A/1201 e FT 2026A/1350 falta o n.º 1287.", "Confirmar se o documento existe noutro ficheiro ou se foi emitido noutro período. Uma série não pode ter saltos."], ["Alta", "IVA do documento não bate com as linhas", "FT 2026A/1250", "IVA no total do documento 73,36 €; IVA calculado pelas linhas 72,86 € (diferença 0,50 €).", "Abrir o documento original e confirmar o valor cobrado ao cliente."], ["Alta", "Taxa de IVA diferente da habitual", "FT 2026A/1302", "Vinho tinto Bairrada 0,75 l a 23 %; nas outras vendas deste artigo a taxa é 13 %.", "Confirmar a taxa correta do artigo. Se estiver errada, emitir nota de crédito e nova fatura."], ["Baixa", "Documento anulado", "FT 2026A/1311", "Anulado. Motivo: Erro na identificação do cliente.", "Confirmar que existe documento de substituição, se aplicável."], ["Alta", "ATCUD em falta", "FT 2026A/1333", "O documento não tem código ATCUD.", "Confirmar a configuração da série no programa e a comunicação da série à AT."], ["Média", "Nota de crédito sem referência", "NC 2026A/44", "Não indica a fatura que corrige.", "Indicar a fatura de origem: é necessária para a regularização do IVA."], ["Alta", "NIF do cliente inválido", "FT 2026A/1227 e mais 5", "Restaurante Solar Arzelim, Lda.: NIF 413223623 não passa na validação do dígito de controlo. Documentos: FT 2026A/1227, FT 2026A/1271, FT 2026A/1290, FT 2026A/1303, FT 2026A/1345, FT 2026A/1349.", "Confirmar o NIF com o cliente (certidão ou fatura anterior), corrigir a ficha e emitir os documentos seguintes com o NIF certo. Os já emitidos ficam com o erro: falar com o contabilista certificado."]], "mapa": null}, "02": {"alertas": [["Alta", "NIF inválido", "Cliente C017 Restaurante Solar Arzelim, Lda.", "413223623 não passa na validação do dígito de controlo.", "Provável erro de digitação. Confirmar com a entidade e corrigir a ficha."], ["Alta", "NIF com formato inválido", "Cliente C023 Café Avenida (novo cliente)", "40918273: um NIF português tem 9 dígitos.", "Pedir o NIF correto à entidade e corrigir a ficha antes da próxima fatura."], ["Baixa", "NIF estrangeiro", "Fornecedor F015 Pastificio Esempio S.r.l.", "IT00000000000 (IT). O algoritmo português não se aplica.", "Se for operação intracomunitária, validar o número no VIES (sistema da Comissão Europeia) e guardar o comprovativo."], ["Alta", "NIF repetido", "414377800", "Usado em: Cliente C009 Snack-Bar Ponte Velarim, Lda.; Cliente C021 Minimercado Ervelim, Lda.", "Confirmar qual das fichas está certa e juntar as duplicadas. Fichas duplicadas baralham saldos e cobranças."]], "mapa": null}, "03": {"alertas": [["Alta", "Remuneração declarada à SS diferente", "Sónia Cardoso Pinto", "Base de incidência no processamento 1.150,00 €; declarada 1.050,00 € (diferença 100,00 €).", "Corrigir a declaração de remunerações e o valor das contribuições a pagar."], ["Alta", "Rendimento diferente na DMR", "Tiago Ramos Batista", "Processamento 1.040,00 € sujeito a IRS; DMR 920,00 € (diferença 120,00 €).", "Ver que rubrica ficou de fora (horas extra, prémios, subsídios) e corrigir a DMR."], ["Alta", "Retenção de IRS diferente na DMR", "Bruno Teixeira Faria", "Processamento 87,00 €; DMR 78,00 €.", "O valor da guia de retenções tem de bater com a DMR. Corrigir o que estiver errado."]], "mapa": null}, "04": {"alertas": [["Alta", "Fatura registada mais do que uma vez", "FAC 2026/3136", "Bebidas Fontelim, S.A.: 2 registos de 4.760,72 € (datas 10-11-2026, 11-11-2026).", "Anular o registo em duplicado. Gasto e IVA dedutível estão 1 vez(es) a mais."], ["Alta", "Valor diferente entre e-Fatura e contabilidade", "FT LSV26/3213", "LACTICÍNIOS MONTE ARVIM, S.A.: e-Fatura 2.092,28 € (IVA 118,83 €); contabilidade 2.099,28 € (IVA 118,83 €). Diferença 7,00 €.", "Ver o documento original. Se o erro for do fornecedor, pedir correção da comunicação; se for do registo, corrigir o lançamento."], ["Média", "No e-Fatura mas não na contabilidade", "FT RN26/6011", "COMBUSTÍVEIS TARVIM, LDA. (424830990), 27-11-2026, 75,65 € com IVA de 14,15 €.", "Confirmar se recebeu a fatura. Se for da empresa, registar (o IVA ainda não foi deduzido). Se não for da empresa, contactar o emitente para corrigir a comunicação."], ["Média", "No e-Fatura mas não na contabilidade", "FT 2026/3299", "LIMPEZA ARVELIM DISTRIBUIÇÃO, LDA. (428932053), 28-11-2026, 506,76 € com IVA de 94,76 €.", "Confirmar se recebeu a fatura. Se for da empresa, registar (o IVA ainda não foi deduzido). Se não for da empresa, contactar o emitente para corrigir a comunicação."], ["Média", "No e-Fatura mas não na contabilidade", "FT RT/2026/80544", "COMUNICAÇÕES ZELARIM, S.A. (428029418), 30-11-2026, 49,08 € com IVA de 9,18 €.", "Confirmar se recebeu a fatura. Se for da empresa, registar (o IVA ainda não foi deduzido). Se não for da empresa, contactar o emitente para corrigir a comunicação."], ["Baixa", "Fornecedor estrangeiro (esperado)", "INV 2026/1187", "Pastificio Esempio S.r.l. (IT00000000000): fornecedores de fora de Portugal não comunicam ao e-Fatura.", "Nada a fazer no e-Fatura. Confirmar o tratamento do IVA (autoliquidação) na conferência do IVA."], ["Média", "Na contabilidade mas não no e-Fatura", "FT 2026/3178", "Conservas Mar Tarelo, Lda. (426193261), 19-11-2026, 3.048,03 €.", "Pedir ao fornecedor que comunique a fatura à AT. Confirmar também o NIF da empresa no documento."]], "mapa": null}, "05": {"alertas": [["Alta", "Retenção acima da taxa de referência", "João Pereira", "Retidos 212,50 € (25,00 %); à taxa de 23 % seriam 195,50 €.", "Confirmar a taxa no documento (pode ter sido usada uma taxa antiga). Se estiver errada, acertar com o prestador."], ["Média", "Dispensa de retenção", "Carla Matos", "Pagamento de 300,00 € sem retenção, com dispensa declarada.", "Guardar a declaração do prestador (art. 101.º-B do CIRS) e confirmar que os rendimentos que o prestador prevê receber no ano não ultrapassam o limite de dispensa em vigor. Se ultrapassar, a retenção volta a ser obrigatória."], ["Alta", "Retenção em falta", "Isabel Teixeira", "Categoria F, rendas (taxa geral): 650,00 € sem retenção. À taxa de 25 % seriam 162,50 €.", "Confirmar se havia motivo para não reter. Se não havia, a empresa responde pelo imposto não retido: falar com o contabilista certificado sobre a regularização."]], "mapa": null}, "06": {"alertas": [["Alta", "IVA deduzido em duplicado", "FAC 2026/3136", "Compra de mercadorias (bebidas): na conta 2432 estão 1.780,44 €, o dobro do IVA do documento (890,22 €).", "Provável lançamento em duplicado. Anular o segundo registo (ver também a conferência do e-Fatura)."], ["Baixa", "Dedução parcial aplicada", "FT RN26/5689", "Gasóleo viatura ligeira de passageiros (gerência): 50 % dedutível. Art. 21.º, n.º 1, alínea b) do CIVA: gasóleo, GPL, gás natural e biocombustíveis de viaturas sem direito a dedução total são dedutíveis em 50 %.", "Nada a fazer se o enquadramento estiver confirmado."], ["Alta", "IVA deduzido sem direito (ou a mais)", "FS OC/1402", "Refeição com cliente: deduzidos 10,99 €; dedutível 0,00 € (0 %). Art. 21.º, n.º 1, alínea d) do CIVA: o IVA de alimentação, bebidas e alojamento não é dedutível, salvo exceções (por exemplo, certos eventos, congressos e formação).", "Corrigir o lançamento do IVA (a parte não dedutível vai para gasto). Confirmar com o contabilista certificado se há exceção aplicável."], ["Baixa", "Aquisição intracomunitária (autoliquidação)", "INV 2026/1187", "Pastificio Esempio S.r.l.: base 2.640,00 €, IVA autoliquidado 158,40 €.", "O IVA é liquidado e deduzido pela empresa. Confirmar os campos próprios do quadro 06 e a validação do NIF do fornecedor no VIES."], ["Alta", "Documento de venda sem IVA na contabilidade", "FR 2026A/87", "IVA de 19,46 € no SAF-T e nenhum registo na conta 2433.", "Integrar o documento na contabilidade antes de fechar o período."]], "mapa": [["1", "Base tributável, taxa reduzida (6 %)", 50640.96], ["2", "IVA liquidado, taxa reduzida", 3038.58], ["5", "Base tributável, taxa intermédia (13 %)", 28579.2], ["6", "IVA liquidado, taxa intermédia", 3715.25], ["3", "Base tributável, taxa normal (23 %)", 29819.4], ["4", "IVA liquidado, taxa normal", 6858.38], ["12 (confirmar)", "Aquisições intracomunitárias de bens: base (confirmar também os campos 1 a 6 nas instruções)", 2640], ["13 (confirmar)", "Aquisições intracomunitárias de bens: IVA autoliquidado", 158.4], ["20", "IVA dedutível: ativos fixos (imobilizado)", 287.5], ["21", "IVA dedutível: existências à taxa reduzida", 2984.84], ["23", "IVA dedutível: existências à taxa intermédia", 1614.6], ["22", "IVA dedutível: existências à taxa normal", 2348.47], ["24", "IVA dedutível: outros bens e serviços", 855.53], ["40", "Regularizações a favor da empresa: notas de crédito emitidas (confirmar requisitos do art. 78.º CIVA)", 12.64], [null, "Total de imposto a favor do Estado", 13770.61], [null, "Total de imposto a favor da empresa", 8103.58], [null, "IVA a pagar (indicativo)", 5667.03]]}, "07": {"alertas": [["Alta", "Viatura acima do limite fiscal", "AF002 Viatura ligeira de passageiros (gerência), gasóleo", "Custo 38.500,00 €; só 25.000,00 € conta para depreciações aceites. A parte das depreciações sobre o excesso (13.500,00 €) não é aceite como gasto fiscal.", "Acrescer ao lucro tributável a parte não aceite (quadro 07 da declaração Modelo 22) e avaliar a tributação autónoma, que esta skill não calcula."], ["Alta", "Taxa acima da máxima fiscal", "AF004 Mobiliário do escritório", "Taxa contabilística 20,00 %; máxima fiscal 12,50 %. Excesso de 315,00 € no ano.", "Acrescer o excesso no quadro 07 da Modelo 22. Pode ser recuperado em anos seguintes, dentro das regras das depreciações tributadas."], ["Média", "Quota abaixo da mínima", "AF005 Estantes metálicas do armazém", "Taxa 5,00 % inferior a metade da máxima (6,25 %).", "A parte das depreciações não praticada abaixo da quota mínima pode não ser recuperável fiscalmente. Rever a vida útil com o contabilista certificado."]], "mapa": null}};
+var SK=[
+{n:"01",id:"conferencia-saft-faturacao",t:"SAF-T de faturação",pz:"até ao dia 5",min:10,
+o:["Totais de controlo do ficheiro e documentos anulados","Falhas na numeração de cada série e números repetidos","Documentos sem ATCUD","IVA do documento que não bate com as linhas","Notas de crédito sem a fatura de origem","Artigos vendidos a uma taxa diferente da habitual","NIF de clientes que não passam na validação"],
+f:"O SAF-T de faturação do mês (.xml), exportado do programa de faturação certificado.",
+p:"Usa a skill conferencia-saft-faturacao. Em anexo está o SAF-T de faturação de [MÊS] da [EMPRESA]. Confere o ficheiro antes da comunicação à AT, diz-me o que tenho de corrigir primeiro e grava o Excel com o resultado.",
+e:["Exportar o SAF-T de contabilidade em vez do de faturação.","Corrigir os erros no ficheiro XML: as correções fazem-se no programa de faturação e o SAF-T é gerado de novo.","Deixar a conferência para o dia 5: com o fim de semana pelo meio, deixa de haver tempo para corrigir."]},
+{n:"02",id:"validacao-nif-terceiros",t:"NIF da ficha de clientes e fornecedores",pz:"até ao dia 5",min:5,
+o:["Dígito de controlo e formato dos NIF portugueses","O mesmo NIF em fichas diferentes","Nome de sociedade com NIF de pessoa singular","NIF estrangeiros para validar no VIES"],
+f:"A lista de clientes e fornecedores exportada do programa (CSV ou Excel), com a coluna do NIF.",
+p:"Usa a skill validacao-nif-terceiros. Em anexo está a ficha de clientes e fornecedores. Valida os NIF, encontra fichas duplicadas e diz-me o que corrigir, sem propor números alternativos.",
+e:["Achar que um NIF válido é o NIF certo: a validação diz que o número é possível, não que é daquela entidade.","Apagar fichas duplicadas que já têm movimentos: juntam-se no programa, não se apagam."]},
+{n:"03",id:"conferencia-salarios-dmr-ss",t:"Salários: processamento, DMR e Segurança Social",pz:"até ao dia 10",min:10,
+o:["Rendimento e retenção de IRS de cada trabalhador: processamento vs. DMR","Base de incidência vs. remuneração declarada à Segurança Social","Taxas de 23,75 % e 11 % (TCO e gerentes); 20,3 % e 9,3 % para outros membros de órgãos estatutários","Trabalhadores que faltam numa das fontes","Totais a pagar: retenções (dia 20) e SS (até ao dia 25)"],
+f:"Processamento salarial do mês, DMR e declaração de remunerações da Segurança Social (pode ser o rascunho).",
+p:"Usa a skill conferencia-salarios-dmr-ss. Em anexo estão o processamento salarial, a DMR e a declaração da Segurança Social de [MÊS]. Faz a conferência a três, trabalhador a trabalhador, e diz-me o que corrigir antes do dia 10.",
+e:["Conferir depois de submeter e pagar: a correção passa a exigir declarações de substituição.","Esquecer que os membros de órgãos estatutários têm outra taxa.","Comparar com a DMR de outro mês."]},
+{n:"04",id:"cruzamento-efatura-compras",t:"e-Fatura x compras registadas",pz:"até ao dia 20",min:10,
+o:["Faturas no e-Fatura que não estão na contabilidade (IVA por deduzir)","Faturas registadas que o fornecedor não comunicou","Totais e IVA diferentes entre os dois lados","Faturas registadas duas vezes","Fornecedores estrangeiros (normal não estarem no e-Fatura)"],
+f:"O CSV das faturas de aquisição do e-Fatura do período e a lista de compras e gastos registados na contabilidade.",
+p:"Usa a skill cruzamento-efatura-compras. Em anexo estão o CSV do e-Fatura e as compras registadas de [MÊS]. Cruza os dois, separa o que tenho de corrigir na contabilidade do que tenho de pedir aos fornecedores e grava o Excel.",
+e:["Exportar o e-Fatura só de um setor ou de um estado: exporte todas as faturas do período.","Tratar recibos de renda e fornecedores estrangeiros como erro.","Filtrar por data de registo em vez de data de emissão."]},
+{n:"05",id:"conferencia-retencoes-na-fonte",t:"Retenções na fonte: independentes e rendas",pz:"até ao dia 20",min:5,
+o:["Retenção esperada: 23 % (art. 151.º), 11,5 % (outras prestações), 25 % (rendas)","Pagamentos sem retenção e sem dispensa","Dispensas declaradas (art. 101.º-B do CIRS)","Total da guia por categoria"],
+f:"Lista dos pagamentos do mês a trabalhadores independentes e senhorios: bruto, retenção feita e dispensa (S/N).",
+p:"Usa a skill conferencia-retencoes-na-fonte. Em anexo estão os pagamentos a independentes e as rendas de [MÊS]. Mostra-me primeiro as taxas que vais usar, confere cada retenção e diz-me o total da guia.",
+e:["Continuar a usar a taxa do ano anterior (em 2025 a taxa do art. 151.º passou de 25 % para 23 %).","Aceitar uma dispensa de retenção sem guardar a declaração do prestador.","Esquecer os recibos de renda a particulares."]},
+{n:"06",id:"conferencia-iva-periodo",t:"IVA do período",pz:"mensal: dia 20 do 2.º mês",min:15,
+o:["IVA liquidado por taxa (6 %, 13 %, 23 %) do SAF-T vs. conta 2433","Vendas por integrar na contabilidade","IVA dedutível por destino (campos 20 a 24) vs. conta 2432","Refeições, viaturas ligeiras e gasóleo (art. 21.º do CIVA)","Aquisições intracomunitárias com autoliquidação","Mapa indicativo do quadro 06 e saldo a pagar ou a recuperar"],
+f:"SAF-T de faturação, razão das contas de IVA (2432 e 2433) e lista de compras com conta SNC e descrição.",
+p:"Usa a skill conferencia-iva-periodo. Em anexo estão o SAF-T, o razão do IVA e as compras de [MÊS]. A empresa está no regime [MENSAL/TRIMESTRAL], no Continente. Confere o IVA, prepara o mapa indicativo do quadro 06 e lista o que tenho de corrigir antes de submeter.",
+e:["Correr a conferência antes de integrar todas as vendas e compras do período.","Esquecer a autoliquidação das compras a fornecedores de outros Estados-Membros.","Usar o mapa como declaração final: é indicativo e vai ao contabilista certificado. A partir dos períodos de julho de 2027 há um modelo novo."]},
+{n:"07",id:"mapa-depreciacoes-fiscal",t:"Depreciações: contabilístico x fiscal",pz:"fecho do mês e do ano",min:10,
+o:["Quota do ano com duodécimos no ano de entrada","Taxas acima da máxima do Decreto Regulamentar n.º 25/2009","Viaturas ligeiras acima do limite (25.000 € a 62.500 €)","Elementos de reduzido valor (até 1.000 €)","Quotas abaixo da mínima","Total a acrescer no quadro 07 da Modelo 22 (indicativo)"],
+f:"Ficha de ativos fixos: classe, data de entrada em funcionamento, valor, taxa contabilística, tipo de viatura e acumuladas.",
+p:"Usa a skill mapa-depreciacoes-fiscal. Em anexo está a ficha de ativos fixos. Prepara o mapa de depreciações de [ANO], compara com os máximos fiscais e diz-me quanto fica a acrescer e porquê.",
+e:["Usar a data da fatura em vez da data de entrada em funcionamento.","Classificar o bem na classe errada da tabela.","Esquecer o tipo de viatura (o limite muda entre combustão, GPL, plug-in e elétrica)."]},
+{n:"08",id:"nota-fecho-fiscal",t:"Nota de fecho fiscal do mês",pz:"no fim do ciclo",min:5,
+o:["Resumo executivo em 5 linhas","Pagamentos e entregas do mês seguinte com prazos","Resultado de cada conferência","Pedidos pendentes a fornecedores, clientes e contabilista","Anexo com o mapa indicativo do IVA"],
+f:"Os Excel gerados pelas outras conferências (ou as respostas delas no mesmo projeto).",
+p:"Usa a skill nota-fecho-fiscal. Junta os resultados das conferências de [MÊS] numa nota de fecho fiscal em Word para a gerência e para o contabilista certificado. Usa só os valores das conferências.",
+e:["Apresentar valores indicativos como finais.","Incluir salários individuais ou NIF de particulares na nota."]}
+];
+var MESES=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+var K='iafConfFiscal';function ld(){try{return JSON.parse(localStorage.getItem(K))||{}}catch(e){return {}}}
+var st=ld();st.inst=st.inst||{};st.feito=st.feito||{};
+function sv(){try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var hoje=new Date(),aberto=null;
+(function(){var sel=document.getElementById('mes'),h='';for(var i=-3;i<=1;i++){var d=new Date(hoje.getFullYear(),hoje.getMonth()+i-1,1);var v=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');h+='<option value="'+v+'">'+MESES[d.getMonth()]+' de '+d.getFullYear()+'</option>'}sel.innerHTML=h;
+var pad=new Date(hoje.getFullYear(),hoje.getMonth()-1,1);var vp=pad.getFullYear()+'-'+String(pad.getMonth()+1).padStart(2,'0');sel.value=st.mes||vp;if(!sel.value)sel.value=vp;sel.onchange=function(){st.mes=sel.value;sv();render()}})();
+function mes(){return document.getElementById('mes').value}
+function feitas(){return st.feito[mes()]||{}}
+function eur(v){if(typeof v!=='number')return esc(v);var neg=v<0,x=Math.abs(v).toFixed(2).split('.');return (neg?'-':'')+x[0].replace(/\B(?=(\d{3})+(?!\d))/g,'.')+','+x[1]+' €'}
+var ORD={Alta:0,'Média':1,Baixa:2};function curto(t){t=String(t);return t.length>170?t.slice(0,t.lastIndexOf(' ',165))+'…':t}
+function resultado(s){if(s.n==='08')return '<div class="res"><p>No mês de exemplo, a nota tem 4 páginas: resumo executivo, 6 pagamentos e entregas com prazo, o resultado das 7 conferências, 5 pedidos pendentes e o mapa do IVA em anexo. Ficheiro: <b>08-nota-fecho-fiscal-2026-11.docx</b>, dentro dos resultados de exemplo.</p></div>';
+var r=R[s.n];if(!r)return '';var c={Alta:0,'Média':0,Baixa:0};r.alertas.forEach(function(a){c[a[0]]++});
+var h='<div class="res"><div class="cnt"><span class="a1">'+c.Alta+' alta</span><span class="a2">'+c['Média']+' média</span><span class="a3">'+c.Baixa+' baixa</span></div><table>';
+var al=r.alertas.slice().sort(function(a,b){return ORD[a[0]]-ORD[b[0]]});h+='</table><ul class="al">';
+al.slice(0,4).forEach(function(a){var cor=a[0]==='Alta'?'#FF8A8A':a[0]==='Média'?'#F5C26B':'#6FDC97';h+='<li><b><span class="dot" style="background:'+cor+'"></span>'+esc(a[1])+'</b><small>'+esc(a[2])+'</small><span>'+esc(curto(a[3]))+'</span></li>'});
+h+='</ul>';if(al.length>4)h+='<p class="mais">e mais '+(al.length-4)+' no Excel.</p>';
+if(r.mapa){h+='<p style="margin-top:10px"><b style="color:#fff">Mapa indicativo do quadro 06</b></p><table>';r.mapa.forEach(function(m){if(String(m[1]).indexOf('Aquisições')===0||!m[0]&&String(m[1]).indexOf('IVA a')!==0)return;h+='<tr><td>'+esc(m[0]||'')+'</td><td>'+esc(m[1])+': <b>'+eur(m[2])+'</b></td></tr>'});h+='</table>'}
+return h+'</div>'}
+function proximo(){for(var i=0;i<8;i++)if(!st.inst[SK[i].n])return {i:i,t:'Instalar a skill '+SK[i].n+' · '+SK[i].t};var f=feitas();for(i=0;i<8;i++)if(!f[SK[i].n])return {i:i,t:'Conferência '+SK[i].n+' · '+SK[i].t};return {i:7,t:'Ciclo deste mês concluído. Escolha o mês seguinte em cima.'}}
+function resumo(){var ni=0,nf=0,f=feitas();SK.forEach(function(s){if(st.inst[s.n])ni++;if(f[s.n])nf++});
+document.getElementById('sInst').textContent=ni+'/8';document.getElementById('bInst').style.width=(ni/8*100)+'%';document.getElementById('sFeitas').textContent=nf+'/8';
+var p=proximo();document.getElementById('proxT').textContent=p.t;
+var d=hoje.getDate(),px=d<=5?'Dia 5':d<=10?'Dia 10':d<=20?'Dia 20':'Dia 5';document.getElementById('sProx').textContent=px}
+function render(){var f=feitas(),h='';SK.forEach(function(s,i){var ok=!!f[s.n],op=aberto===i;
+h+='<div class="sk'+(ok?' feito':'')+(op?' open':'')+'" id="s'+i+'"><button data-i="'+i+'" aria-expanded="'+op+'"><span class="n">'+(ok?'✓':s.n)+'</span><span class="tt"><b>'+esc(s.t)+'</b><small>'+(st.inst[s.n]?'Instalada':'Por instalar')+' · cerca de '+s.min+' min por mês (estimativa)</small></span><span class="pz">'+esc(s.pz)+'</span><span class="chev">▾</span></button>';
+h+='<div class="corpo"><h4>O que confere</h4><ul>'+s.o.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>';
+h+='<h4>O que entrega ao Claude</h4><p>'+esc(s.f)+'</p>';
+h+='<h4>Pedido pronto</h4><div class="pr"><span id="pt'+i+'">'+esc(s.p)+'</span><button class="btn cp" data-c="'+i+'">Copiar</button></div>';
+h+='<h4>O que recebe (mês de exemplo, novembro de 2026)</h4>'+resultado(s);
+h+='<h4>Erros comuns</h4><div class="erro"><ul>'+s.e.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>';
+h+='<div class="acoes"><a class="btn g" href="skills/'+s.n+'-'+s.id+'.zip" download>Descarregar a skill</a><label class="chk"><input type="checkbox" data-inst="'+s.n+'"'+(st.inst[s.n]?' checked':'')+'>Instalada</label><label class="chk"><input type="checkbox" data-feito="'+s.n+'"'+(ok?' checked':'')+'>Feita neste mês</label></div></div></div>'});
+document.getElementById('lista').innerHTML=h;resumo()}
+document.getElementById('lista').addEventListener('click',function(e){var b=e.target.closest('[data-i]');if(b){var i=+b.dataset.i;aberto=aberto===i?null:i;render();if(aberto!=null){var el=document.getElementById('s'+i);if(el&&el.scrollIntoView)el.scrollIntoView({behavior:'smooth',block:'start'})}return}
+var c=e.target.closest('[data-c]');if(c){var t=SK[+c.dataset.c].p;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){c.textContent='Copiado ✓'},function(){var r=document.createRange();r.selectNodeContents(document.getElementById('pt'+c.dataset.c));var s=getSelection();s.removeAllRanges();s.addRange(r);c.textContent='Selecionado: Ctrl+C'});setTimeout(function(){c.textContent='Copiar'},2200)}});
+document.getElementById('lista').addEventListener('change',function(e){var a=e.target.dataset.inst,b=e.target.dataset.feito;if(a){if(e.target.checked)st.inst[a]=1;else delete st.inst[a]}if(b){var m=mes();st.feito[m]=st.feito[m]||{};if(e.target.checked)st.feito[m][b]=1;else delete st.feito[m][b]}sv();render()});
+document.getElementById('proxB').onclick=function(){var p=proximo();aberto=p.i;render();document.getElementById('s'+p.i).scrollIntoView({behavior:'smooth',block:'start'})};
+function tipoNif(s){if(s==='999999990')return 'NIF genérico de consumidor final';var p2=s.slice(0,2);if(p2==='45')return 'pessoa singular não residente';if(['70','74','75'].indexOf(p2)>=0)return 'herança indivisa';if(p2==='71')return 'pessoa coletiva não residente';if(p2==='72')return 'fundo de investimento';if(p2==='77')return 'atribuição oficiosa';if(p2==='90'||p2==='91')return 'condomínio, sociedade irregular ou herança indivisa';if(p2==='98')return 'não residente sem estabelecimento estável';if(p2==='99')return 'sociedade civil sem personalidade jurídica';if('123'.indexOf(s[0])>=0)return 'pessoa singular';if(s[0]==='5')return 'pessoa coletiva';if(s[0]==='6')return 'administração pública';if(s[0]==='8')return 'empresário em nome individual (numeração antiga)';return 'tipo por confirmar'}
+function validar(){var raw=document.getElementById('nifIn').value.replace(/\s/g,'').toUpperCase(),o=document.getElementById('nifOut');if(!raw){o.innerHTML='';return}
+if(/^[A-Z]{2}/.test(raw)&&raw.indexOf('PT')!==0){o.innerHTML='<span class="ko">Número estrangeiro.</span> Valide-o no VIES, o sistema da Comissão Europeia.';return}
+var s=raw.replace(/^PT/,'').replace(/\D/g,'');if(s.length!==9){o.innerHTML='<span class="ko">✕ Formato inválido:</span> um NIF português tem 9 dígitos (este tem '+s.length+').';return}
+var soma=0;for(var i=0;i<8;i++)soma+=(+s[i])*(9-i);var r=soma%11,c=r<2?0:11-r;
+o.innerHTML=c===+s[8]?'<span class="ok">✓ Dígito de controlo certo.</span> Tipo: '+tipoNif(s)+'. Confirme com a entidade que o número é dela.':'<span class="ko">✕ Dígito de controlo errado.</span> Provável erro de digitação. Confirme o número com a entidade antes de o usar.'}
+document.getElementById('nifB').onclick=validar;document.getElementById('nifIn').addEventListener('keydown',function(e){if(e.key==='Enter')validar()});
+var DL=[["skills/todas-as-skills.zip","As 8 skills","Um .zip com os 8 ficheiros para carregar no Claude"],["dados-exemplo.zip","Mês de exemplo","10 ficheiros de novembro de 2026 com erros para encontrar"],["resultados-exemplo.zip","Resultados esperados","7 Excel de conferência e a nota de fecho em Word"],["projeto-conferencia-fiscal.zip","Projeto Conferência Fiscal","Instruções do projeto e ficha fiscal da empresa para preencher"]];
+document.getElementById('dl').innerHTML=DL.map(function(d){return '<a href="'+d[0]+'" download><span><b>'+d[1]+'</b><br>'+d[2]+'</span><i>Descarregar</i></a>'}).join('');
+render();
+</script></body></html>
