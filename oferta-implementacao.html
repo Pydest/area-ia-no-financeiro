@@ -1,42 +1,83 @@
 <!DOCTYPE html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
 <title>Pedido registado · IA no Financeiro</title>
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Onest:wght@400..700&display=swap" rel="stylesheet">
 <style>
-:root{--b:#E7652B;--b2:#F3A37C;--c:#16181D;--l:rgba(255,255,255,.09);--t:#C4C8CF;--m:#8A9099;--ok:#6FDC97}
+:root{--b:#E7652B;--b2:#F3A37C;--c:#16181D;--l:rgba(255,255,255,.09);--t:#C4C8CF;--m:#8A9099;--ok:#6FDC97;--neg:#FF7A6B}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#000;color:#F5F6F8;font-family:Onest,system-ui,sans-serif;line-height:1.6}
 body::before{content:"";position:fixed;inset:0;background:radial-gradient(60% 35% at 50% 0%,rgba(255,90,31,.26),transparent 70%);pointer-events:none}
 .w{max-width:680px;margin:0 auto;padding:0 20px;position:relative}
-.ok{background:rgba(76,201,120,.1);border-bottom:1px solid rgba(76,201,120,.3);color:#D6F5E1;font-size:14.5px;text-align:center;padding:11px 16px}
+.ok{background:rgba(76,201,120,.1);border-bottom:1px solid rgba(76,201,120,.3);color:#D6F5E1;font-size:14.5px;text-align:center;padding:11px 16px;position:relative}
 .ok b{color:var(--ok)}
-.passos{display:flex;gap:6px;justify-content:center;margin:22px 0 0;font-size:12.5px;color:var(--m);font-weight:600;letter-spacing:.04em}
+.passos{display:flex;gap:6px;justify-content:center;margin:22px 0 0;font-size:12.5px;color:var(--m);font-weight:600;letter-spacing:.04em;flex-wrap:wrap}
 .passos span{padding:5px 10px;border-radius:100px;background:#111317;border:1px solid var(--l)}
 .passos span.on{color:#000;background:#fff;border-color:#fff}
-.k{margin-top:26px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--b);font-weight:600;text-align:center}
-h1{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:clamp(30px,7vw,46px);line-height:1.05;letter-spacing:-.035em;margin:10px 0 14px;text-align:center}
+.k{margin-top:20px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--b);font-weight:600;text-align:center}
+h1{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:clamp(28px,6.6vw,44px);line-height:1.06;letter-spacing:-.035em;margin:10px 0 14px;text-align:center}
 h1 .o,h2 .o{color:var(--b)}
-.lead{color:var(--t);font-size:17.5px;text-align:center;max-width:56ch;margin:0 auto}
+.lead{color:var(--t);font-size:17px;text-align:center;max-width:56ch;margin:0 auto}
+.lead b{color:#fff}
 h2{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:clamp(24px,5.4vw,32px);line-height:1.1;letter-spacing:-.025em;margin:0 0 12px}
+h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.02em;line-height:1.15}
 section{padding:46px 0 0}
 p{color:var(--t);font-size:16.5px;margin-bottom:12px}
 p b,li b{color:#fff}
 .cta{display:block;text-align:center;background:linear-gradient(180deg,#F2733C,#E0531B);color:#fff;text-decoration:none;font-weight:800;font-size:17px;border-radius:16px;padding:18px 16px;box-shadow:0 10px 30px rgba(231,101,43,.35);margin-top:18px;line-height:1.3}
 .cta small{display:block;font-weight:600;font-size:13px;opacity:.9;margin-top:2px}
 .cta.pulse{animation:p 2.2s infinite}@keyframes p{0%,100%{transform:scale(1)}50%{transform:scale(1.02)}}
+.cta:focus-visible,.nao:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .nao{display:block;text-align:center;color:var(--m);font-size:14px;margin-top:14px;text-decoration:underline}
-.cena{background:var(--c);border:1px solid var(--l);border-radius:18px;padding:18px}
-.cena li{list-style:none;display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--l);color:var(--t);font-size:15.5px}
-.cena li:last-child{border:0}.cena li i{font-style:normal;flex:0 0 72px;color:var(--b2);font-weight:700;font-size:13px;padding-top:2px}
+
+/* VSL */
+#vsl{padding-top:18px}
+.vsl-k{text-align:center;color:var(--b2);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.vsl-box{position:relative;border-radius:20px;padding:6px;background:linear-gradient(140deg,rgba(242,115,60,.9),rgba(242,115,60,.15) 45%,rgba(255,255,255,.12));box-shadow:0 20px 60px rgba(231,101,43,.22)}
+.vsl-box video{display:block;width:100%;aspect-ratio:var(--vsl-ratio,16/9);max-height:78vh;border-radius:15px;background:#0b0c0f;object-fit:contain}
+.vsl-nota{color:var(--m);font-size:13.5px;text-align:center;margin:12px auto 0;max-width:50ch}
+.espera{display:none;text-align:center;color:var(--t);font-size:14.5px;margin-top:14px;padding:12px 14px;border:1px dashed rgba(231,101,43,.45);border-radius:14px}
+.js .espera{display:block}
+.js.liberado .espera{display:none}
+
+/* botoes e card que so aparecem quando o video diz o preco */
+.js .gate{display:none}
+.js.liberado .gate{display:block;animation:entra .6s ease-out both}
+@keyframes entra{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+.cena{background:var(--c);border:1px solid var(--l);border-radius:18px;padding:6px 18px}
+.cena li{list-style:none;display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--l);color:var(--t);font-size:15.5px}
+.cena li:last-child{border:0}.cena li i{font-style:normal;flex:0 0 26px;height:26px;border-radius:8px;display:grid;place-items:center;background:rgba(231,101,43,.15);color:var(--b2);font-weight:800;font-size:13px;margin-top:1px}
 .mec{background:linear-gradient(180deg,rgba(231,101,43,.14),rgba(231,101,43,.03));border:1px solid rgba(231,101,43,.35);border-radius:20px;padding:22px}
-.mec .big{font-family:'Bricolage Grotesque',sans-serif;font-size:40px;line-height:1;color:#fff}
-.mec .big span{color:var(--b)}
-.shot{border-radius:18px;border:1px solid var(--l);width:100%;height:auto;display:block;background:#0b0c0f}
-.duas{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
-.cap{color:var(--m);font-size:13.5px;text-align:center;margin-top:8px}
+.mec .tag2{color:var(--b2);font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.mec h3{font-size:26px;margin:4px 0 10px}
+.ponte{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin:16px 0 6px}
+.ponte div{background:var(--c);border:1px solid var(--l);border-radius:16px;padding:14px;text-align:center}
+.ponte small{display:block;color:var(--m);font-size:12.5px;line-height:1.35}
+.ponte b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(21px,5.4vw,28px);letter-spacing:-.02em;line-height:1.15;margin-top:2px}
+.ponte .pos{color:var(--ok)}.ponte .neg{color:var(--neg)}
+.ponte .seta{color:var(--b);font-size:22px;font-weight:800;background:none;border:0;padding:0}
+.shot{border-radius:16px;border:1px solid var(--l);width:100%;height:auto;display:block;background:#0b0c0f}
+.cap{color:var(--m);font-size:13.5px;text-align:center;margin-top:8px;line-height:1.45}
+.fig{margin-top:14px}
+
+/* carrossel de capturas */
+.carr{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 10px;margin:14px -20px 0;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.carr figure{flex:0 0 78%;max-width:300px;scroll-snap-align:center}
+.carr img{border-radius:18px;border:1px solid rgba(255,255,255,.14);width:100%;height:auto;display:block;background:#0b0c0f}
+.carr figcaption{color:var(--t);font-size:14px;margin-top:9px;line-height:1.4}
+.carr figcaption b{color:#fff;display:block;font-size:14.5px}
+.desliza{color:var(--m);font-size:13px;text-align:right;margin-top:2px}
+
+.pecas{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.pecas div{background:var(--c);border:1px solid var(--l);border-radius:16px;padding:14px 15px}
+.pecas b{display:block;color:#fff;font-size:15.5px;line-height:1.3;margin-bottom:3px}
+.pecas span{color:var(--t);font-size:14px;line-height:1.45;display:block}
+.pecas i{font-style:normal;color:var(--b);font-weight:800;font-size:13px;letter-spacing:.06em}
 .sem{display:grid;gap:10px;margin-top:14px}
-.sem div{background:var(--c);border:1px solid var(--l);border-radius:16px;padding:14px 16px}
-.sem b{display:block;color:#fff;font-size:16px}.sem small{color:var(--b2);font-weight:700;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase}
-.sem span{color:var(--t);font-size:14.5px}
+.sem div{background:var(--c);border:1px solid var(--l);border-radius:16px;padding:15px 16px}
+.sem b{display:block;color:#fff;font-size:16.5px;margin:2px 0 4px}.sem small{color:var(--b2);font-weight:700;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase}
+.sem span{color:var(--t);font-size:14.5px;display:block;line-height:1.5}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px;align-items:start}
 .vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
 .vs div{border-radius:16px;padding:14px 16px;font-size:14.5px}
 .vs .a{background:#111317;border:1px solid var(--l);color:var(--m)}
@@ -44,13 +85,19 @@ p b,li b{color:#fff}
 .vs b{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
 .vs .a b{color:var(--m)}.vs .b b{color:var(--b2)}
 .vs ul{padding-left:16px}.vs li{margin-bottom:6px}
+.conta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.conta div{background:var(--c);border:1px solid var(--l);border-radius:16px;padding:16px;text-align:center}
+.conta b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:32px;line-height:1.05;color:#fff}
+.conta small{display:block;color:var(--t);font-size:13.5px;margin-top:4px;line-height:1.4}
+.conta em{font-style:normal;color:var(--b2)}
 .preco{background:#fff;color:#000;border-radius:22px;padding:24px 20px;text-align:center;margin-top:8px}
 .preco .tag{display:inline-block;background:#000;color:#fff;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:100px;padding:5px 12px}
-.preco h3{font-family:'Bricolage Grotesque',sans-serif;font-size:24px;margin:12px 0 4px;line-height:1.15}
+.preco h3{font-size:24px;margin:12px 0 4px}
 .preco .v{font-family:'Bricolage Grotesque',sans-serif;font-size:56px;line-height:1;margin:14px 0 4px;letter-spacing:-.03em}
 .preco .t{color:#555;font-size:14px}
 .preco ul{text-align:left;margin:16px 0 0;padding:0}
-.preco li{list-style:none;padding:7px 0 7px 28px;position:relative;font-size:15.5px;border-top:1px solid #eee}
+.preco li{list-style:none;padding:8px 0 8px 28px;position:relative;font-size:15.5px;border-top:1px solid #eee;line-height:1.45}
+.preco li b{color:#000}
 .preco li::before{content:"✓";position:absolute;left:4px;color:var(--b);font-weight:800}
 .preco .cta{margin-top:18px}
 .pay{color:#666;font-size:13px;margin-top:10px}
@@ -59,11 +106,16 @@ p b,li b{color:#fff}
 .selo b{font-size:26px;display:block}.selo span{font-size:11px;color:var(--b2);font-family:Onest,sans-serif;font-weight:700}
 .gar p{margin:0;font-size:15px}
 details{background:var(--c);border:1px solid var(--l);border-radius:14px;padding:14px 16px;margin-bottom:8px}
-summary{cursor:pointer;font-weight:650;list-style:none}summary::-webkit-details-marker{display:none}
+summary{cursor:pointer;font-weight:650;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--b);font-weight:800;flex:0 0 auto}
+details[open] summary::after{content:"−"}
 details p{margin:10px 0 0;font-size:15px}
-.fim{padding:46px 0 70px}
-.nota{color:var(--m);font-size:13px;text-align:center;margin-top:30px}
-@media(max-width:520px){.duas,.vs{grid-template-columns:1fr}}
+.fim{padding:46px 0 40px}
+.nota{color:var(--m);font-size:13px;text-align:center;margin-top:26px}
+.rod{color:#5f646c;font-size:12px;text-align:center;padding:0 0 50px;line-height:1.5}
+@media(min-width:700px){.carr figure{flex-basis:31%}}
+@media(max-width:520px){.duas,.vs{grid-template-columns:1fr}.pecas div{padding:12px 13px}.pecas b{font-size:15px}.pecas span{font-size:13.5px}}
+@media(prefers-reduced-motion:reduce){.cta.pulse{animation:none}.js.liberado .gate{animation:none}.carr{scroll-behavior:auto}}
 </style></head>
 <body>
 <div class="ok"><b>✓ Pedido registado.</b> O acesso ao curso chega ao seu e-mail assim que o pagamento é confirmado (no cartão, é imediato).</div>
@@ -71,78 +123,157 @@ details p{margin:10px 0 0;font-size:15px}
 
 <div class="passos"><span>1. Compra</span><span class="on">2. Plano de aplicação</span><span>3. Acesso</span></div>
 
-<p class="k">Um passo antes de entrar</p>
-<h1>O curso ensina a usar o Claude. <span class="o">Este plano põe-no a trabalhar no seu mês.</span></h1>
-<p class="lead">30 dias, uma tarefa real por dia, com os seus próprios ficheiros e o prompt pronto. Está disponível só nesta página e só para quem acabou de comprar o curso.</p>
+<p class="k">O seu curso está garantido</p>
+<h1>Um mês real de trabalho financeiro com o Claude, <span class="o">com o resultado certo para comparar</span></h1>
+<p class="lead">30 dias, cerca de 20 minutos por dia, sobre os <b>35 ficheiros de uma empresa</b> (fictícia). Veja no vídeo como funciona.</p>
 
-<a class="cta pulse" href="https://pay.hotmart.com/H109108509Q?off=a3nbd0y2">Sim, quero o plano de 30 dias por 29&nbsp;€<small>Pagamento único · IVA incluído</small></a>
+<section id="vsl" aria-label="Vídeo de apresentação">
+<p class="vsl-k">▶ Vídeo curto · ligue o som</p>
+<div class="vsl-box">
+<video id="vsl-video" playsinline controls preload="metadata" poster="vsl/poster.jpg" src="vsl/vsl-upsell.mp4">
+O seu navegador não reproduz vídeo. A oferta está descrita por escrito logo abaixo.
+</video>
+</div>
+<p class="vsl-nota">O acesso ao curso que acabou de comprar já está a caminho do seu e-mail e não depende deste vídeo.</p>
+<p class="espera">A condição desta página é apresentada no vídeo. O botão aparece aqui quando o vídeo chegar a essa parte.</p>
+</section>
+
+<div class="gate">
+<a class="cta pulse" href="https://pay.hotmart.com/H109108509Q?off=a3nbd0y2">Sim, quero a Implementação Guiada por 29&nbsp;€<small>Pagamento único · IVA incluído · 15 dias de garantia</small></a>
+</div>
 <a class="nao" href="oferta-arranque.html">Não, obrigado. Prefiro aplicar sozinho.</a>
 
 <section>
-<h2>Seja honesto: quando é que vai aplicar?</h2>
-<p>Quem compra um curso tem toda a vontade no primeiro dia. O problema começa na semana seguinte:</p>
+<h2>O curso já é seu. <span class="o">Isto é o que o põe a render.</span></h2>
+<p>O curso mostra-lhe o que o Claude consegue fazer, módulo a módulo. Não precisa de mais teoria. O que falta a quase toda a gente é <b>treino num mês a sério</b>: extratos que não batem com o razão, uma fatura com o IVA errado, um cliente que não paga desde junho, uma gerência que quer o relatório para ontem.</p>
+<p>É nesse mês que se ganha a confiança para pôr o Claude no seu fecho. A Implementação Guiada dá-lhe esse mês já montado: o novembro completo de uma empresa, com extratos, razão, faturas e balancetes, e as respostas certas para comparar. É o mesmo caminho do curso, só que mais depressa e sem adivinhar.</p>
+</section>
+
+<section>
+<h2>Porque é que um prompt solto não chega</h2>
 <ul class="cena">
-<li><i>Dia 1</i>Vê as duas primeiras aulas e pensa: «isto vai mudar o meu fecho».</li>
-<li><i>Dia 5</i>Entra o fecho do mês. Não há tempo para experimentar nada novo.</li>
-<li><i>Dia 12</i>Volta ao Excel e aos e-mails de sempre, «só este mês».</li>
-<li><i>Dia 30</i>O curso continua lá, à espera. O trabalho continua igual.</li>
+<li><i>1</i><span>Cola um prompt, o Claude responde com uma tabela bonita. <b>Mas está certa?</b> Sem um resultado para comparar, não sabe.</span></li>
+<li><i>2</i><span>Experimenta com os ficheiros da sua empresa e descobre um erro. <b>Foi do prompt, dos dados ou do Claude?</b></span></li>
+<li><i>3</i><span>Na dúvida, volta a fazer à mão. <b>E o curso fica à espera do mês que vem.</b></span></li>
 </ul>
-<p style="margin-top:14px">Não é falta de vontade nem de capacidade. É que <b>ninguém lhe diz o que fazer amanhã às 9h</b>, com os seus extratos, o seu razão e os relatórios que a sua administração pede.</p>
-<p>E este não é um mês qualquer: <b>janeiro traz o fecho de 2026 e o orçamento de 2027</b>. Ou chega lá com o Claude já a trabalhar consigo, ou faz tudo à mão mais um ano.</p>
+<p style="margin-top:14px">Num departamento financeiro, uma resposta que parece certa e não está é pior do que nenhuma. Por isso o plano não lhe dá só prompts: dá-lhe <b>o resultado que deve receber, com os números</b>, e o que fazer quando não bate.</p>
 </section>
 
 <section>
 <div class="mec">
-<div class="big">30 × <span>20</span></div>
-<p style="margin:8px 0 10px"><b>30 dias. Uma tarefa de cerca de 20 minutos por dia. Sempre sobre o seu próprio trabalho.</b></p>
-<p style="margin:0">Em vez de «aprender IA», faz o trabalho do mês com o Claude ao lado: hoje a reconciliação, amanhã a nota das diferenças, depois o mapa de fluxos de caixa. Cada dia traz porque é que importa, os passos, o prompt pronto a copiar e o que deve receber. Quando acaba, o hábito já está feito.</p>
+<span class="tag2">Como funciona</span>
+<h3>O mês ensaiado</h3>
+<ul class="cena" style="background:rgba(0,0,0,.25)">
+<li><i>1</i><span><b>Faz a tarefa do dia com os ficheiros da Albarrã</b>, uma distribuidora de Leiria criada para formação, com um novembro completo: 2 bancos, razão, diário, faturas, clientes, orçamento, modelo financeiro.</span></li>
+<li><i>2</i><span><b>Compara com o resultado esperado.</b> Os saldos, os totais e as diferenças que o Claude deve encontrar, mais uma lista «Confira» para validar antes de aceitar.</span></li>
+<li><i>3</i><span><b>Repete com os seus dados.</b> Cada dia traz a versão do prompt para a sua empresa. Já sabe o que procurar, porque acabou de o ver bem feito.</span></li>
+</ul>
 </div>
 </section>
 
 <section>
+<h2>O mês que parecia dar lucro</h2>
+<p>Antes do fecho, os números de novembro da Albarrã mostram lucro. Depois do rappel que ninguém registou, das férias por especializar e de outros acertos de fecho, a história é outra:</p>
+<div class="ponte" role="group" aria-label="Resultado de novembro antes e depois do fecho">
+<div><small>Resultado provisório</small><b class="pos">+2.569,27&nbsp;€</b></div>
+<div class="seta" aria-hidden="true">→</div>
+<div><small>Resultado após o fecho</small><b class="neg">−11.309,22&nbsp;€</b></div>
+</div>
+<p>Ao longo do plano é o leitor que encontra cada um destes ajustes com o Claude, dia a dia. <b>É exatamente isto que aprende a apanhar</b> antes de o relatório chegar à gerência.</p>
+<figure class="fig"><img class="shot" src="previews/prev-slide-fecho.webp" alt="Slide com a ponte do resultado de novembro: de 2.569,27 euros de lucro provisório para 11.309,22 euros de prejuízo final" width="1000" height="562" loading="lazy"><figcaption class="cap">Slide da apresentação do dia 20 (resolução incluída). Empresa e valores fictícios.</figcaption></figure>
+</section>
+
+<section>
 <h2>Veja por dentro</h2>
-<p>É uma ferramenta, não um PDF. Abre no telemóvel ou no computador, mostra a tarefa do dia e guarda o seu progresso.</p>
-<img class="shot" src="previews/prev_topo.webp" alt="Painel com dias concluídos, horas poupadas e a tarefa de hoje" width="700" height="418">
-<div class="duas">
-<div><img class="shot" src="previews/prev_dia.webp" alt="Um dia do plano: porque importa, passos, prompt pronto e resultado esperado" width="700" height="1400"><p class="cap">Cada dia: porquê, passos, prompt e resultado</p></div>
-<div><img class="shot" src="previews/prev_lista.webp" alt="Lista de tarefas da semana 2, fecho e reconciliação" width="700" height="900"><p class="cap">A semana 2: fecho e reconciliação</p></div>
+<p>É uma ferramenta, não um PDF. Abre no telemóvel ou no computador, mostra a tarefa do dia e guarda o seu progresso. Capturas reais:</p>
+<div class="carr" tabindex="0" aria-label="Capturas da ferramenta">
+<figure><img src="previews/prev-inicio.webp" alt="Página inicial: o caso Albarrã para descarregar e o contador de dias feitos e horas poupadas" width="780" height="1688" loading="lazy"><figcaption><b>Início</b>O caso para descarregar e o seu progresso</figcaption></figure>
+<figure><img src="previews/prev-dia-topo.webp" alt="Dia 8: reconcilie os dois bancos de novembro, com o objetivo do dia e os ficheiros a anexar" width="780" height="1688" loading="lazy"><figcaption><b>Cada dia</b>O que fica feito, porque importa e os ficheiros</figcaption></figure>
+<figure><img src="previews/prev-dia-resultado.webp" alt="Resultado esperado do dia 16 com os números-chave do orçamento versus real" width="780" height="1800" loading="lazy"><figcaption><b>Resultado esperado</b>Os números que o Claude deve devolver</figcaption></figure>
+<figure><img src="previews/prev-dia-confira.webp" alt="Checklist Confira do dia 8 com três verificações marcadas" width="780" height="1640" loading="lazy"><figcaption><b>Confira</b>O que validar antes de aceitar a resposta</figcaption></figure>
+<figure><img src="previews/prev-dia-erros.webp" alt="Erros comuns do dia 8 com o pedido de correção pronto a copiar" width="780" height="1400" loading="lazy"><figcaption><b>Erros comuns</b>E a correção pronta a colar no Claude</figcaption></figure>
+<figure><img src="previews/prev-caso.webp" alt="Página do caso Albarrã, empresa fictícia, com os 35 ficheiros para descarregar" width="780" height="1520" loading="lazy"><figcaption><b>O caso Albarrã</b>35 ficheiros de novembro, num só ZIP</figcaption></figure>
+</div>
+<p class="desliza" aria-hidden="true">Deslize para o lado →</p>
+</section>
+
+<section>
+<h2>Em cada um dos 30 dias</h2>
+<div class="pecas">
+<div><i>01</i><b>Os ficheiros do dia</b><span>Só os que a tarefa pede, prontos a anexar.</span></div>
+<div><i>02</i><b>O prompt pronto</b><span>Escrito para o caso, em português de Portugal.</span></div>
+<div><i>03</i><b>O resultado esperado</b><span>Com os números reais, para comparar com o que o Claude devolveu.</span></div>
+<div><i>04</i><b>«Confira»</b><span>A lista do que tem de bater antes de aceitar.</span></div>
+<div><i>05</i><b>Erros comuns</b><span>O que costuma correr mal e o pedido de correção pronto a colar.</span></div>
+<div><i>06</i><b>Com os seus dados</b><span>O mesmo prompt adaptado à sua empresa, e o que guarda nesse dia.</span></div>
 </div>
 </section>
 
 <section>
 <h2>O que faz em cada semana</h2>
 <div class="sem">
-<div><small>Semana 1 · Montar a base</small><b>O Claude passa a conhecer o seu departamento</b><span>Projeto configurado, ficha com o plano de contas e as políticas, as 3 tarefas que mais tempo lhe roubam e as primeiras tarefas reais feitas.</span></div>
-<div><small>Semana 2 · Fecho e reconciliação</small><b>O fecho do mês com o Claude ao lado</b><span>Reconciliação bancária completa, nota das diferenças, checklist de fecho com datas, acréscimos e diferimentos, antiguidade de saldos e tesouraria a 4 semanas.</span></div>
-<div><small>Semana 3 · Análise e relatórios</small><b>Os documentos que a administração lê</b><span>Fluxos de caixa, orçamentado vs. real com os desvios explicados, indicadores comentados, dashboard e o relatório de uma página.</span></div>
-<div><small>Semana 4 · Automatizar e preparar 2027</small><b>O que fica a funcionar depois dos 30 dias</b><span>A sua primeira skill, os seus prompts-modelo, a checklist do fecho de 2026, o orçamento de 2027 com 3 cenários, o manual do departamento e uma rotina de 30 minutos por semana.</span></div>
+<div><small>Semana 1 · Dias 1 a 7</small><b>A base e as primeiras tarefas</b><span>O projeto do departamento no Claude, a ficha do departamento, as 3 tarefas que mais tempo lhe roubam, a classificação do extrato, um protocolo de verificação de números e os e-mails de cobrança.</span></div>
+<div><small>Semana 2 · Dias 8 a 14</small><b>O fecho do mês</b><span>Reconciliação dos dois bancos ao cêntimo (9 diferenças explicadas e 5 lançamentos), nota para o dossier, checklist de fecho com datas, acréscimos e diferimentos, antiguidade de saldos com plano de cobranças e tesouraria a 4 semanas.</span></div>
+<div><small>Semana 3 · Dias 15 a 21</small><b>Os relatórios que a gerência lê</b><span>Fluxos de caixa, orçamento vs real com a ponte do resultado, indicadores comentados, dashboard, relatório de uma página e a apresentação do mês em PowerPoint.</span></div>
+<div><small>Semana 4 · Dias 22 a 30</small><b>Automatizar e preparar 2027</b><span>A reconciliação transformada numa skill do Claude, prompts-modelo, checklist do fecho do ano, orçamento de 2027 com 3 cenários, rentabilidade por cliente, a revisão de um modelo financeiro com 6 erros escondidos e o manual de procedimentos.</span></div>
+</div>
+</section>
+
+<section>
+<h2>Ficou preso? A resolução está lá.</h2>
+<p>Todos os dias têm o ficheiro resolvido: o Excel com fórmulas, o Word, o PowerPoint, o dashboard e, no dia 22, <b>uma skill do Claude pronta a instalar</b>. Estes são alguns, tal como os recebe:</p>
+<figure class="fig"><img class="shot" src="previews/prev-dashboard.webp" alt="Dashboard de gestão de novembro da Albarrã com volume de negócios, margem, EBITDA, depósitos e alertas" width="1000" height="1000" loading="lazy"><figcaption class="cap">Dia 18: o dashboard de gestão do mês</figcaption></figure>
+<div class="duas">
+<figure><img class="shot" src="previews/prev-slides.webp" alt="Os 7 slides da apresentação mensal de gestão de novembro" width="900" height="1022" loading="lazy"><figcaption class="cap">Dia 20: a apresentação em PowerPoint</figcaption></figure>
+<figure><img class="shot" src="previews/prev-relatorio-gerencia.webp" alt="Relatório mensal de uma página para a gerência" width="793" height="1059" loading="lazy"><figcaption class="cap">Dia 19: o relatório de uma página</figcaption></figure>
+</div>
+</section>
+
+<section>
+<h2>No fim, um relatório para mostrar à sua chefia</h2>
+<div class="duas">
+<div>
+<p>A ferramenta junta o que fez em cada dia no <b>Relatório dos 30 dias</b>: as tarefas concluídas, o que entregou em cada uma e o tempo poupado estimado. Põe o seu nome, imprime ou guarda em PDF.</p>
+<p>É a forma mais simples de mostrar que o investimento no curso já está a dar resultado no departamento.</p>
+</div>
+<figure><img class="shot" src="previews/prev-relatorio.webp" alt="Relatório dos 30 dias com nome, dias feitos, horas de prática e horas poupadas por mês (estimativa)" width="780" height="1800" loading="lazy"><figcaption class="cap">Exemplo com 8 dias feitos</figcaption></figure>
 </div>
 </section>
 
 <section>
 <h2>A diferença em 30 dias</h2>
 <div class="vs">
-<div class="a"><b>Só com o curso</b><ul><li>Sabe o que o Claude consegue fazer</li><li>Decide sozinho por onde começar</li><li>Adapta cada exemplo ao seu caso</li><li>Aplica quando houver tempo</li></ul></div>
-<div class="b"><b>Com o plano de 30 dias</b><ul><li>Sabe o que fazer em cada dia</li><li>Começa pelo que poupa mais horas</li><li>Trabalha com os seus próprios ficheiros</li><li>Chega a janeiro com o fecho e o orçamento já no Claude</li></ul></div>
+<div class="a"><b>Só com o curso</b><ul><li>Sabe o que o Claude consegue fazer</li><li>Inventa os seus próprios exemplos</li><li>Não sabe se a resposta está certa</li><li>Aplica quando houver tempo</li></ul></div>
+<div class="b"><b>Com a Implementação Guiada</b><ul><li>Faz um mês completo de trabalho real</li><li>Compara cada resposta com o resultado certo</li><li>Sabe corrigir quando não bate</li><li>Chega a janeiro com o fecho e o orçamento de 2027 já no Claude</li></ul></div>
 </div>
-<p style="margin-top:16px">Cada tarefa traz uma estimativa do tempo que poupa por mês, e a ferramenta soma tudo à medida que avança. No plano, essas estimativas chegam perto de <b>20 horas por mês</b>. O seu número vai ser outro, porque depende do seu trabalho: o contador mostra-lhe o seu.</p>
 </section>
 
-<section id="oferta">
+<section>
+<h2>Quanto vale isto no seu mês</h2>
+<div class="conta">
+<div><b>~20&nbsp;h</b><small>por mês poupadas no caso Albarrã <em>(estimativa)</em></small></div>
+<div><b>&lt;1&nbsp;€</b><small>por dia de plano, pagos uma única vez</small></div>
+</div>
+<p style="margin-top:14px">Cada tarefa traz uma estimativa do tempo que poupa por mês, e a ferramenta soma-as à medida que avança. No caso Albarrã chegam a cerca de 20 horas por mês. O seu número vai ser outro, porque depende do seu trabalho: o contador mostra-lhe o seu.</p>
+</section>
+
+<section id="oferta" class="gate">
 <div class="preco">
-<span class="tag">Só nesta página</span>
+<span class="tag">Condição disponível só nesta página</span>
 <h3>Implementação Guiada<br>30 Dias com o Claude</h3>
 <div class="v">29&nbsp;€</div>
 <div class="t">Pagamento único · IVA incluído · Acesso vitalício</div>
 <ul>
-<li>30 tarefas reais, uma por dia, de 15 a 30 minutos</li>
-<li>30 prompts prontos, em português de Portugal</li>
-<li>O resultado que deve receber em cada tarefa</li>
-<li>Contador de dias e de horas poupadas</li>
-<li>Semana 4 dedicada ao fecho de 2026 e ao orçamento de 2027</li>
-<li>Funciona no telemóvel e no computador</li>
+<li><b>30 dias guiados</b>, cerca de 20 minutos por dia, em 4 semanas</li>
+<li><b>O caso Albarrã:</b> 35 ficheiros de um mês completo (empresa fictícia)</li>
+<li>Em cada dia, o <b>prompt pronto</b> e o <b>resultado esperado com os números</b></li>
+<li>Lista «Confira» e erros comuns com a correção pronta a colar</li>
+<li>O mesmo prompt para usar com os dados da sua empresa</li>
+<li><b>Resoluções de todos os dias:</b> Excel, Word, PowerPoint, dashboard e uma skill do Claude pronta a instalar</li>
+<li>Relatório dos 30 dias para imprimir e mostrar à chefia</li>
+<li>Funciona no telemóvel e no computador e guarda o seu progresso</li>
 </ul>
-<a class="cta" href="https://pay.hotmart.com/H109108509Q?off=a3nbd0y2">Quero começar o plano por 29&nbsp;€<small>Abre uma página de pagamento segura da Hotmart</small></a>
+<a class="cta" href="https://pay.hotmart.com/H109108509Q?off=a3nbd0y2">Quero começar por 29&nbsp;€<small>Abre uma página de pagamento segura da Hotmart</small></a>
 <p class="pay">Cartão · MB WAY · Multibanco · PayPal. No MB WAY, o pedido aparece em nome da Hotmart, a plataforma que processa o pagamento.</p>
 </div>
 </section>
@@ -156,18 +287,58 @@ details p{margin:10px 0 0;font-size:15px}
 
 <section>
 <h2>Perguntas rápidas</h2>
-<details><summary>Isto não é o mesmo que o curso?</summary><p>Não. O curso ensina a ferramenta, módulo a módulo. O plano diz-lhe o que fazer em cada dia com o seu próprio trabalho, pela ordem que poupa mais tempo. Os dois funcionam juntos: em várias tarefas, o plano indica o módulo do curso que deve rever.</p></details>
-<details><summary>Tenho pouco tempo. Consigo acompanhar?</summary><p>Cada tarefa leva entre 15 e 30 minutos, e a maioria é trabalho que já tinha de fazer nesse mês. Se falhar um dia, continua no seguinte: o progresso fica guardado.</p></details>
-<details><summary>Serve para a minha área?</summary><p>As tarefas cobrem o que é comum à maioria dos departamentos financeiros: fecho, reconciliação, tesouraria, cobranças, relatórios e orçamento. Em cada prompt troca os dados entre parênteses retos pelos da sua empresa.</p></details>
-<details><summary>Como recebo o acesso?</summary><p>Assim que o pagamento for confirmado, recebe por e-mail o link do plano, no mesmo e-mail da compra.</p></details>
+<details><summary>Isto não é o mesmo que o curso?</summary><p>Não. O curso ensina a ferramenta, módulo a módulo. A Implementação Guiada põe-no a fazer um mês de trabalho real com ela, pela ordem certa, com o resultado para comparar. Os dois funcionam juntos: cada dia indica o módulo do curso que deve rever.</p></details>
+<details><summary>A Albarrã é uma empresa real?</summary><p>Não. É uma empresa fictícia criada para formação: nomes, NIF, IBAN e valores são inventados. Os ficheiros imitam os de um mês real, com erros e pendentes de propósito, para treinar sem expor os dados de ninguém.</p></details>
+<details><summary>Tenho de usar os dados da minha empresa?</summary><p>Não é obrigatório. Pode fazer os 30 dias só com o caso Albarrã. Quando quiser passar para os seus dados, cada dia traz o prompt adaptado e dicas para anonimizar nomes e NIF antes de anexar.</p></details>
+<details><summary>O Claude dá sempre a mesma resposta?</summary><p>Não palavra por palavra. Os números-chave é que têm de bater. A lista «Confira» diz-lhe o que tem de coincidir e os erros comuns mostram como corrigir quando não coincide.</p></details>
+<details><summary>Tenho pouco tempo. Consigo acompanhar?</summary><p>Cada dia leva entre 15 e 30 minutos (cerca de 20, em média). Se falhar um dia, continua no seguinte: o progresso fica guardado.</p></details>
+<details><summary>Preciso de saber programar ou Excel avançado?</summary><p>Não. Quando há fórmulas ou um script, como na skill do dia 22, é o Claude que os escreve. O plano diz-lhe onde clicar e o que verificar.</p></details>
+<details><summary>Como recebo o acesso?</summary><p>Assim que o pagamento for confirmado, recebe por e-mail o link da Implementação Guiada, no mesmo e-mail da compra.</p></details>
 </section>
 
 <section class="fim">
 <h2 style="text-align:center">Daqui a 30 dias, o seu fecho <span class="o">já é feito com o Claude</span></h2>
-<a class="cta pulse" href="https://pay.hotmart.com/H109108509Q?off=a3nbd0y2">Sim, quero o plano de 30 dias por 29&nbsp;€<small>Pagamento único · IVA incluído · 15 dias de garantia</small></a>
+<div class="gate">
+<a class="cta pulse" href="https://pay.hotmart.com/H109108509Q?off=a3nbd0y2">Sim, quero a Implementação Guiada por 29&nbsp;€<small>Pagamento único · IVA incluído · 15 dias de garantia</small></a>
+</div>
 <a class="nao" href="oferta-arranque.html">Não, obrigado. Prefiro aplicar sozinho.</a>
 <p class="nota">O acesso ao curso que acabou de comprar é enviado para o seu e-mail e não depende desta oferta.</p>
 </section>
-
 </div>
+<p class="rod">Produto independente de formação. Claude é uma marca da Anthropic; este produto não tem qualquer ligação à Anthropic.<br>A Albarrã Distribuição Profissional, Lda. é uma empresa fictícia. Tempos poupados são estimativas.</p>
+
+<script>
+/* Mini VSL com atraso: os botões de compra e o card de preço só aparecem
+   quando o vídeo chega ao momento do preço. O link de recusa nunca se esconde. */
+(function(){
+  var PRECO_EM_S = 101;      // segundo do vídeo em que se diz o preço (ajustar ao vídeo final)
+  var ESPERA_MAX_S = 120;   // se o vídeo não for reproduzido neste tempo, mostra tudo
+  var raiz = document.documentElement;
+  var v = document.getElementById('vsl-video');
+  var liberado = false, tocou = false;
+
+  function revelar(){
+    if (liberado) return;
+    liberado = true;
+    raiz.classList.add('liberado');
+  }
+  if (!v || typeof v.play !== 'function') { revelar(); return; }
+
+  v.addEventListener('timeupdate', function(){ if (v.currentTime >= PRECO_EM_S) revelar(); });
+  v.addEventListener('ended', revelar);
+  v.addEventListener('error', revelar);
+  v.addEventListener('play', function(){ tocou = true; });
+  function metadados(){
+    // ajusta a moldura ao formato do vídeo (horizontal, quadrado ou vertical)
+    if (v.videoWidth && v.videoHeight) v.parentNode.style.setProperty('--vsl-ratio', v.videoWidth + '/' + v.videoHeight);
+    // se o vídeo for mais curto do que PRECO_EM_S, liberta um segundo antes do fim
+    if (isFinite(v.duration) && v.duration > 0 && v.duration < PRECO_EM_S) PRECO_EM_S = Math.max(0, v.duration - 1);
+  }
+  v.addEventListener('loadedmetadata', metadados);
+  if (v.readyState >= 1) metadados();
+  // vídeo sem fonte ou que já falhou antes de o script correr
+  if (v.error || v.networkState === 3) revelar();
+  setTimeout(function(){ if (!tocou) revelar(); }, ESPERA_MAX_S * 1000);
+})();
+</script>
 </body></html>
