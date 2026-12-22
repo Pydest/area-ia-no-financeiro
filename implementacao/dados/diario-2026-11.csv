@@ -1,0 +1,1099 @@
+﻿N lanc;Data;Diario;Documento;Descricao;Conta;Descricao conta;Terceiro;Nome terceiro;Debito;Credito
+1;01/11/2026;OPD;ACR 10/2026;Anulação do acréscimo de eletricidade de outubro;2722;Credores por acréscimos de gastos;;;487,33;
+1;01/11/2026;OPD;ACR 10/2026;Anulação do acréscimo de eletricidade de outubro;6241;Eletricidade;;;;487,33
+2;02/11/2026;VND;FT FA2026/0973;Venda a Grupo Hoteleiro Atalaia, S.A.;2111;Clientes c/c - gerais;C01;Grupo Hoteleiro Atalaia, S.A.;3505,50;
+2;02/11/2026;VND;FT FA2026/0973;Venda a Grupo Hoteleiro Atalaia, S.A.;721;Prestações de serviços - Manutenção;;;;2850,00
+2;02/11/2026;VND;FT FA2026/0973;Venda a Grupo Hoteleiro Atalaia, S.A.;24331;IVA liquidado - taxa normal 23 %;;;;655,50
+3;02/11/2026;VND;FT FA2026/0974;Venda a Hotel Miradouro do Lis, Lda.;2111;Clientes c/c - gerais;C02;Hotel Miradouro do Lis, Lda.;7380,00;
+3;02/11/2026;VND;FT FA2026/0974;Venda a Hotel Miradouro do Lis, Lda.;721;Prestações de serviços - Manutenção;;;;6000,00
+3;02/11/2026;VND;FT FA2026/0974;Venda a Hotel Miradouro do Lis, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;1380,00
+4;02/11/2026;VND;FT FA2026/0975;Venda a Pastelaria Doce Mondego, Lda.;2111;Clientes c/c - gerais;C07;Pastelaria Doce Mondego, Lda.;675,56;
+4;02/11/2026;VND;FT FA2026/0975;Venda a Pastelaria Doce Mondego, Lda.;7111;Vendas - Higiene e Limpeza;;;;179,75
+4;02/11/2026;VND;FT FA2026/0975;Venda a Pastelaria Doce Mondego, Lda.;7112;Vendas - Alimentar HORECA;;;;395,74
+4;02/11/2026;VND;FT FA2026/0975;Venda a Pastelaria Doce Mondego, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;84,38
+4;02/11/2026;VND;FT FA2026/0975;Venda a Pastelaria Doce Mondego, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;5,88
+4;02/11/2026;VND;FT FA2026/0975;Venda a Pastelaria Doce Mondego, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;9,81
+4;02/11/2026;VND;FT FA2026/0975;Venda a Pastelaria Doce Mondego, Lda.;611;Custo das mercadorias vendidas;;;392,04;
+4;02/11/2026;VND;FT FA2026/0975;Venda a Pastelaria Doce Mondego, Lda.;321;Mercadorias em armazém;;;;392,04
+5;02/11/2026;VND;FT FA2026/0976;Venda a Bar Esplanada do Cais, Lda.;2111;Clientes c/c - gerais;C09;Bar Esplanada do Cais, Lda.;848,17;
+5;02/11/2026;VND;FT FA2026/0976;Venda a Bar Esplanada do Cais, Lda.;7111;Vendas - Higiene e Limpeza;;;;195,49
+5;02/11/2026;VND;FT FA2026/0976;Venda a Bar Esplanada do Cais, Lda.;7112;Vendas - Alimentar HORECA;;;;527,97
+5;02/11/2026;VND;FT FA2026/0976;Venda a Bar Esplanada do Cais, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;105,75
+5;02/11/2026;VND;FT FA2026/0976;Venda a Bar Esplanada do Cais, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;5,82
+5;02/11/2026;VND;FT FA2026/0976;Venda a Bar Esplanada do Cais, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;13,14
+5;02/11/2026;VND;FT FA2026/0976;Venda a Bar Esplanada do Cais, Lda.;611;Custo das mercadorias vendidas;;;495,19;
+5;02/11/2026;VND;FT FA2026/0976;Venda a Bar Esplanada do Cais, Lda.;321;Mercadorias em armazém;;;;495,19
+6;02/11/2026;VND;FT FA2026/0977;Venda a Hostel Rota do Atlântico, Lda.;2111;Clientes c/c - gerais;C12;Hostel Rota do Atlântico, Lda.;405,90;
+6;02/11/2026;VND;FT FA2026/0977;Venda a Hostel Rota do Atlântico, Lda.;721;Prestações de serviços - Manutenção;;;;330,00
+6;02/11/2026;VND;FT FA2026/0977;Venda a Hostel Rota do Atlântico, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;75,90
+7;02/11/2026;VND;FT FA2026/0978;Venda a Hotel Termal Ribeira Fria, S.A.;2111;Clientes c/c - gerais;C14;Hotel Termal Ribeira Fria, S.A.;1414,50;
+7;02/11/2026;VND;FT FA2026/0978;Venda a Hotel Termal Ribeira Fria, S.A.;721;Prestações de serviços - Manutenção;;;;1150,00
+7;02/11/2026;VND;FT FA2026/0978;Venda a Hotel Termal Ribeira Fria, S.A.;24331;IVA liquidado - taxa normal 23 %;;;;264,50
+8;02/11/2026;VND;FT FA2026/0979;Venda a Refeitório Industrial Metalis, Lda.;2111;Clientes c/c - gerais;C15;Refeitório Industrial Metalis, Lda.;2721,40;
+8;02/11/2026;VND;FT FA2026/0979;Venda a Refeitório Industrial Metalis, Lda.;7111;Vendas - Higiene e Limpeza;;;;1040,94
+8;02/11/2026;VND;FT FA2026/0979;Venda a Refeitório Industrial Metalis, Lda.;7112;Vendas - Alimentar HORECA;;;;1359,47
+8;02/11/2026;VND;FT FA2026/0979;Venda a Refeitório Industrial Metalis, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;239,42
+8;02/11/2026;VND;FT FA2026/0979;Venda a Refeitório Industrial Metalis, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;81,57
+8;02/11/2026;VND;FT FA2026/0979;Venda a Refeitório Industrial Metalis, Lda.;611;Custo das mercadorias vendidas;;;1862,29;
+8;02/11/2026;VND;FT FA2026/0979;Venda a Refeitório Industrial Metalis, Lda.;321;Mercadorias em armazém;;;;1862,29
+9;02/11/2026;VND;FT FA2026/0980;Venda a Padaria Trigo Dourado, Lda.;2111;Clientes c/c - gerais;C17;Padaria Trigo Dourado, Lda.;890,73;
+9;02/11/2026;VND;FT FA2026/0980;Venda a Padaria Trigo Dourado, Lda.;7111;Vendas - Higiene e Limpeza;;;;257,24
+9;02/11/2026;VND;FT FA2026/0980;Venda a Padaria Trigo Dourado, Lda.;7112;Vendas - Alimentar HORECA;;;;499,31
+9;02/11/2026;VND;FT FA2026/0980;Venda a Padaria Trigo Dourado, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;116,93
+9;02/11/2026;VND;FT FA2026/0980;Venda a Padaria Trigo Dourado, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;4,39
+9;02/11/2026;VND;FT FA2026/0980;Venda a Padaria Trigo Dourado, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;12,86
+9;02/11/2026;VND;FT FA2026/0980;Venda a Padaria Trigo Dourado, Lda.;611;Custo das mercadorias vendidas;;;515,62;
+9;02/11/2026;VND;FT FA2026/0980;Venda a Padaria Trigo Dourado, Lda.;321;Mercadorias em armazém;;;;515,62
+10;02/11/2026;VND;FT FA2026/0981;Venda a Hotel Quinta das Sobreiras, Lda.;2111;Clientes c/c - gerais;C21;Hotel Quinta das Sobreiras, Lda.;2647,33;
+10;02/11/2026;VND;FT FA2026/0981;Venda a Hotel Quinta das Sobreiras, Lda.;7111;Vendas - Higiene e Limpeza;;;;1252,84
+10;02/11/2026;VND;FT FA2026/0981;Venda a Hotel Quinta das Sobreiras, Lda.;7112;Vendas - Alimentar HORECA;;;;709,66
+10;02/11/2026;VND;FT FA2026/0981;Venda a Hotel Quinta das Sobreiras, Lda.;721;Prestações de serviços - Manutenção;;;;254,27
+10;02/11/2026;VND;FT FA2026/0981;Venda a Hotel Quinta das Sobreiras, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;381,97
+10;02/11/2026;VND;FT FA2026/0981;Venda a Hotel Quinta das Sobreiras, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;28,27
+10;02/11/2026;VND;FT FA2026/0981;Venda a Hotel Quinta das Sobreiras, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;20,32
+10;02/11/2026;VND;FT FA2026/0981;Venda a Hotel Quinta das Sobreiras, Lda.;611;Custo das mercadorias vendidas;;;1288,25;
+10;02/11/2026;VND;FT FA2026/0981;Venda a Hotel Quinta das Sobreiras, Lda.;321;Mercadorias em armazém;;;;1288,25
+11;02/11/2026;VND;FT FA2026/0982;Venda a Hotel Quinta das Sobreiras, Lda.;2111;Clientes c/c - gerais;C21;Hotel Quinta das Sobreiras, Lda.;1365,30;
+11;02/11/2026;VND;FT FA2026/0982;Venda a Hotel Quinta das Sobreiras, Lda.;721;Prestações de serviços - Manutenção;;;;1110,00
+11;02/11/2026;VND;FT FA2026/0982;Venda a Hotel Quinta das Sobreiras, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;255,30
+12;02/11/2026;CMP;FT A2026/443;Mercadorias - Água engarrafada - Águas da Fonte Serrana, S.A.;321;Mercadorias em armazém;;;6280,22;
+12;02/11/2026;CMP;FT A2026/443;Mercadorias - Água engarrafada - Águas da Fonte Serrana, S.A.;24321;IVA dedutível - existências;;;376,81;
+12;02/11/2026;CMP;FT A2026/443;Mercadorias - Água engarrafada - Águas da Fonte Serrana, S.A.;2211;Fornecedores c/c - gerais;F04;Águas da Fonte Serrana, S.A.;;6657,03
+13;02/11/2026;CMP;F 2026/504;Mercadorias - Café em grão e cafetaria - Torrefação Grão Nobre, Lda.;321;Mercadorias em armazém;;;3293,57;
+13;02/11/2026;CMP;F 2026/504;Mercadorias - Café em grão e cafetaria - Torrefação Grão Nobre, Lda.;24321;IVA dedutível - existências;;;757,52;
+13;02/11/2026;CMP;F 2026/504;Mercadorias - Café em grão e cafetaria - Torrefação Grão Nobre, Lda.;2211;Fornecedores c/c - gerais;F07;Torrefação Grão Nobre, Lda.;;4051,09
+14;02/11/2026;CMP;F 2026/714;Renda armazém e escritório 11/2026 (isenta, art. 9.º CIVA) - Imobiliária Quinta do Engenho, Lda.;6261;Rendas e alugueres;;;4200,00;
+14;02/11/2026;CMP;F 2026/714;Renda armazém e escritório 11/2026 (isenta, art. 9.º CIVA) - Imobiliária Quinta do Engenho, Lda.;2211;Fornecedores c/c - gerais;F15;Imobiliária Quinta do Engenho, Lda.;;4200,00
+15;02/11/2026;CMP;FT A2026/764;Renting 2 viaturas comerciais 11/2026 - Renting Alvor Frota, S.A.;6261;Rendas e alugueres;;;1150,00;
+15;02/11/2026;CMP;FT A2026/764;Renting 2 viaturas comerciais 11/2026 - Renting Alvor Frota, S.A.;24323;IVA dedutível - outros bens e serviços;;;264,50;
+15;02/11/2026;CMP;FT A2026/764;Renting 2 viaturas comerciais 11/2026 - Renting Alvor Frota, S.A.;2211;Fornecedores c/c - gerais;F16;Renting Alvor Frota, S.A.;;1414,50
+16;02/11/2026;CMP;FT A2026/1099;Serviço de alarme e vigilância 11/2026 - Alarmes Sentinela Centro, Lda.;6223;Vigilância e segurança;;;95,00;
+16;02/11/2026;CMP;FT A2026/1099;Serviço de alarme e vigilância 11/2026 - Alarmes Sentinela Centro, Lda.;24323;IVA dedutível - outros bens e serviços;;;21,85;
+16;02/11/2026;CMP;FT A2026/1099;Serviço de alarme e vigilância 11/2026 - Alarmes Sentinela Centro, Lda.;2211;Fornecedores c/c - gerais;F24;Alarmes Sentinela Centro, Lda.;;116,85
+17;02/11/2026;BCO1;REC FT 0852;Recebimento Colégio Pinhal Manso, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1936,32;
+17;02/11/2026;BCO1;REC FT 0852;Recebimento Colégio Pinhal Manso, Lda.;2111;Clientes c/c - gerais;C05;Colégio Pinhal Manso, Lda.;;1936,32
+18;02/11/2026;BCO1;REC FT 0925;Recebimento Cafetaria Ponte Nova, Unipessoal Lda.;1201;Depósitos à ordem - Banco Ondina;;;256,54;
+18;02/11/2026;BCO1;REC FT 0925;Recebimento Cafetaria Ponte Nova, Unipessoal Lda.;2111;Clientes c/c - gerais;C06;Cafetaria Ponte Nova, Unipessoal Lda.;;256,54
+19;02/11/2026;BCO1;REC FT 0861;Recebimento Pastelaria Doce Mondego, Lda.;1201;Depósitos à ordem - Banco Ondina;;;857,33;
+19;02/11/2026;BCO1;REC FT 0861;Recebimento Pastelaria Doce Mondego, Lda.;2111;Clientes c/c - gerais;C07;Pastelaria Doce Mondego, Lda.;;857,33
+20;02/11/2026;BCO1;REC FT 0773;Recebimento Hotel Termal Ribeira Fria, S.A.;1201;Depósitos à ordem - Banco Ondina;;;3832,22;
+20;02/11/2026;BCO1;REC FT 0773;Recebimento Hotel Termal Ribeira Fria, S.A.;2111;Clientes c/c - gerais;C14;Hotel Termal Ribeira Fria, S.A.;;3832,22
+21;02/11/2026;BCO1;REC FT 0746;Recebimento Refeitório Industrial Metalis, Lda.;1201;Depósitos à ordem - Banco Ondina;;;4205,20;
+21;02/11/2026;BCO1;REC FT 0746;Recebimento Refeitório Industrial Metalis, Lda.;2111;Clientes c/c - gerais;C15;Refeitório Industrial Metalis, Lda.;;4205,20
+22;02/11/2026;BCO1;REC FT 0917;Recebimento Centro de Estudos Saber Mais, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1316,96;
+22;02/11/2026;BCO1;REC FT 0917;Recebimento Centro de Estudos Saber Mais, Lda.;2111;Clientes c/c - gerais;C20;Centro de Estudos Saber Mais, Lda.;;1316,96
+23;02/11/2026;BCO1;REC FT 0906;Recebimento Snack-Bar O Petisco, Unipessoal Lda.;1201;Depósitos à ordem - Banco Ondina;;;557,42;
+23;02/11/2026;BCO1;REC FT 0906;Recebimento Snack-Bar O Petisco, Unipessoal Lda.;2111;Clientes c/c - gerais;C22;Snack-Bar O Petisco, Unipessoal Lda.;;557,42
+24;02/11/2026;BCO1;REC FT 0845;Recebimento Alojamento Casa do Largo, Lda.;1201;Depósitos à ordem - Banco Ondina;;;885,39;
+24;02/11/2026;BCO1;REC FT 0845;Recebimento Alojamento Casa do Largo, Lda.;2111;Clientes c/c - gerais;C24;Alojamento Casa do Largo, Lda.;;885,39
+25;02/11/2026;BCO1;REC FT 0796;Recebimento Cervejaria Âncora Dourada, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1145,60;
+25;02/11/2026;BCO1;REC FT 0796;Recebimento Cervejaria Âncora Dourada, Lda.;2111;Clientes c/c - gerais;C25;Cervejaria Âncora Dourada, Lda.;;1145,60
+26;02/11/2026;BCO1;PAG F 2026/714;Pagamento Imobiliária Quinta do Engenho, Lda.;2211;Fornecedores c/c - gerais;F15;Imobiliária Quinta do Engenho, Lda.;4200,00;
+26;02/11/2026;BCO1;PAG F 2026/714;Pagamento Imobiliária Quinta do Engenho, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;4200,00
+27;03/11/2026;VND;FT FA2026/0983;Venda a Hotel Miradouro do Lis, Lda.;2111;Clientes c/c - gerais;C02;Hotel Miradouro do Lis, Lda.;2198,40;
+27;03/11/2026;VND;FT FA2026/0983;Venda a Hotel Miradouro do Lis, Lda.;7111;Vendas - Higiene e Limpeza;;;;1019,11
+27;03/11/2026;VND;FT FA2026/0983;Venda a Hotel Miradouro do Lis, Lda.;7112;Vendas - Alimentar HORECA;;;;631,79
+27;03/11/2026;VND;FT FA2026/0983;Venda a Hotel Miradouro do Lis, Lda.;721;Prestações de serviços - Manutenção;;;;192,69
+27;03/11/2026;VND;FT FA2026/0983;Venda a Hotel Miradouro do Lis, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;310,61
+27;03/11/2026;VND;FT FA2026/0983;Venda a Hotel Miradouro do Lis, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;27,15
+27;03/11/2026;VND;FT FA2026/0983;Venda a Hotel Miradouro do Lis, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;17,05
+27;03/11/2026;VND;FT FA2026/0983;Venda a Hotel Miradouro do Lis, Lda.;611;Custo das mercadorias vendidas;;;1090,82;
+27;03/11/2026;VND;FT FA2026/0983;Venda a Hotel Miradouro do Lis, Lda.;321;Mercadorias em armazém;;;;1090,82
+28;03/11/2026;VND;FT FA2026/0984;Venda a Restaurante Maré Viva, Lda.;2111;Clientes c/c - gerais;C18;Restaurante Maré Viva, Lda.;1288,25;
+28;03/11/2026;VND;FT FA2026/0984;Venda a Restaurante Maré Viva, Lda.;7111;Vendas - Higiene e Limpeza;;;;437,14
+28;03/11/2026;VND;FT FA2026/0984;Venda a Restaurante Maré Viva, Lda.;7112;Vendas - Alimentar HORECA;;;;672,71
+28;03/11/2026;VND;FT FA2026/0984;Venda a Restaurante Maré Viva, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;129,66
+28;03/11/2026;VND;FT FA2026/0984;Venda a Restaurante Maré Viva, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;29,66
+28;03/11/2026;VND;FT FA2026/0984;Venda a Restaurante Maré Viva, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;19,08
+28;03/11/2026;VND;FT FA2026/0984;Venda a Restaurante Maré Viva, Lda.;611;Custo das mercadorias vendidas;;;766,34;
+28;03/11/2026;VND;FT FA2026/0984;Venda a Restaurante Maré Viva, Lda.;321;Mercadorias em armazém;;;;766,34
+29;03/11/2026;VND;FT FA2026/0985;Venda a Hotel Quinta das Sobreiras, Lda.;2111;Clientes c/c - gerais;C21;Hotel Quinta das Sobreiras, Lda.;5338,20;
+29;03/11/2026;VND;FT FA2026/0985;Venda a Hotel Quinta das Sobreiras, Lda.;7113;Vendas - Equipamentos;;;;4340,00
+29;03/11/2026;VND;FT FA2026/0985;Venda a Hotel Quinta das Sobreiras, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;998,20
+29;03/11/2026;VND;FT FA2026/0985;Venda a Hotel Quinta das Sobreiras, Lda.;611;Custo das mercadorias vendidas;;;2569,20;
+29;03/11/2026;VND;FT FA2026/0985;Venda a Hotel Quinta das Sobreiras, Lda.;321;Mercadorias em armazém;;;;2569,20
+30;03/11/2026;VND;FT FA2026/0986;Venda a Snack-Bar O Petisco, Unipessoal Lda.;2111;Clientes c/c - gerais;C22;Snack-Bar O Petisco, Unipessoal Lda.;597,01;
+30;03/11/2026;VND;FT FA2026/0986;Venda a Snack-Bar O Petisco, Unipessoal Lda.;7111;Vendas - Higiene e Limpeza;;;;134,90
+30;03/11/2026;VND;FT FA2026/0986;Venda a Snack-Bar O Petisco, Unipessoal Lda.;7112;Vendas - Alimentar HORECA;;;;375,56
+30;03/11/2026;VND;FT FA2026/0986;Venda a Snack-Bar O Petisco, Unipessoal Lda.;24331;IVA liquidado - taxa normal 23 %;;;;72,49
+30;03/11/2026;VND;FT FA2026/0986;Venda a Snack-Bar O Petisco, Unipessoal Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;4,34
+30;03/11/2026;VND;FT FA2026/0986;Venda a Snack-Bar O Petisco, Unipessoal Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;9,72
+30;03/11/2026;VND;FT FA2026/0986;Venda a Snack-Bar O Petisco, Unipessoal Lda.;611;Custo das mercadorias vendidas;;;348,89;
+30;03/11/2026;VND;FT FA2026/0986;Venda a Snack-Bar O Petisco, Unipessoal Lda.;321;Mercadorias em armazém;;;;348,89
+31;03/11/2026;VND;FT FA2026/0987;Venda a Cervejaria Âncora Dourada, Lda.;2111;Clientes c/c - gerais;C25;Cervejaria Âncora Dourada, Lda.;1130,81;
+31;03/11/2026;VND;FT FA2026/0987;Venda a Cervejaria Âncora Dourada, Lda.;7111;Vendas - Higiene e Limpeza;;;;454,38
+31;03/11/2026;VND;FT FA2026/0987;Venda a Cervejaria Âncora Dourada, Lda.;7112;Vendas - Alimentar HORECA;;;;509,15
+31;03/11/2026;VND;FT FA2026/0987;Venda a Cervejaria Âncora Dourada, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;136,25
+31;03/11/2026;VND;FT FA2026/0987;Venda a Cervejaria Âncora Dourada, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;16,27
+31;03/11/2026;VND;FT FA2026/0987;Venda a Cervejaria Âncora Dourada, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;14,76
+31;03/11/2026;VND;FT FA2026/0987;Venda a Cervejaria Âncora Dourada, Lda.;611;Custo das mercadorias vendidas;;;652,83;
+31;03/11/2026;VND;FT FA2026/0987;Venda a Cervejaria Âncora Dourada, Lda.;321;Mercadorias em armazém;;;;652,83
+32;03/11/2026;CMP;FAC 2026/679;Comunicações fixas e móveis 11/2026 - Telcomar Comunicações, S.A.;6262;Comunicação;;;389,00;
+32;03/11/2026;CMP;FAC 2026/679;Comunicações fixas e móveis 11/2026 - Telcomar Comunicações, S.A.;24323;IVA dedutível - outros bens e serviços;;;89,47;
+32;03/11/2026;CMP;FAC 2026/679;Comunicações fixas e móveis 11/2026 - Telcomar Comunicações, S.A.;2211;Fornecedores c/c - gerais;F13;Telcomar Comunicações, S.A.;;478,47
+33;03/11/2026;CMP;FAC 2026/759;Prémio anual seguros multirriscos, frota e AT, apólice 01/11/2026 a 31/10/2027 - Seguradora Atlântida Proteção, S.A.;6263;Seguros;;;3840,00;
+33;03/11/2026;CMP;FAC 2026/759;Prémio anual seguros multirriscos, frota e AT, apólice 01/11/2026 a 31/10/2027 - Seguradora Atlântida Proteção, S.A.;2211;Fornecedores c/c - gerais;F17;Seguradora Atlântida Proteção, S.A.;;3840,00
+34;03/11/2026;BCO1;REC FT 0876;Recebimento Hotel Miradouro do Lis, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1340,70;
+34;03/11/2026;BCO1;REC FT 0876;Recebimento Hotel Miradouro do Lis, Lda.;2111;Clientes c/c - gerais;C02;Hotel Miradouro do Lis, Lda.;;1340,70
+35;03/11/2026;BCO1;REC FT 0840;Recebimento Restaurante Brasa & Sal, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1852,27;
+35;03/11/2026;BCO1;REC FT 0840;Recebimento Restaurante Brasa & Sal, Lda.;2111;Clientes c/c - gerais;C13;Restaurante Brasa & Sal, Lda.;;1852,27
+36;03/11/2026;BCO1;REC FT 0874;Recebimento Lavandaria Bolha Branca, Lda.;1201;Depósitos à ordem - Banco Ondina;;;2115,74;
+36;03/11/2026;BCO1;REC FT 0874;Recebimento Lavandaria Bolha Branca, Lda.;2111;Clientes c/c - gerais;C23;Lavandaria Bolha Branca, Lda.;;2115,74
+37;03/11/2026;BCO1;TRF INT;Transferência interna Banco Ondina para Caixa Rocio;1202;Depósitos à ordem - Caixa Rocio;;;5000,00;
+37;03/11/2026;BCO1;TRF INT;Transferência interna Banco Ondina para Caixa Rocio;1201;Depósitos à ordem - Banco Ondina;;;;5000,00
+38;04/11/2026;VND;FT FA2026/0988;Venda a Bar Esplanada do Cais, Lda.;2111;Clientes c/c - gerais;C09;Bar Esplanada do Cais, Lda.;830,10;
+38;04/11/2026;VND;FT FA2026/0988;Venda a Bar Esplanada do Cais, Lda.;7111;Vendas - Higiene e Limpeza;;;;216,52
+38;04/11/2026;VND;FT FA2026/0988;Venda a Bar Esplanada do Cais, Lda.;7112;Vendas - Alimentar HORECA;;;;498,07
+38;04/11/2026;VND;FT FA2026/0988;Venda a Bar Esplanada do Cais, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;95,77
+38;04/11/2026;VND;FT FA2026/0988;Venda a Bar Esplanada do Cais, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;3,43
+38;04/11/2026;VND;FT FA2026/0988;Venda a Bar Esplanada do Cais, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;16,31
+38;04/11/2026;VND;FT FA2026/0988;Venda a Bar Esplanada do Cais, Lda.;611;Custo das mercadorias vendidas;;;495,07;
+38;04/11/2026;VND;FT FA2026/0988;Venda a Bar Esplanada do Cais, Lda.;321;Mercadorias em armazém;;;;495,07
+39;04/11/2026;VND;FT FA2026/0989;Venda a Hostel Rota do Atlântico, Lda.;2111;Clientes c/c - gerais;C12;Hostel Rota do Atlântico, Lda.;1111,75;
+39;04/11/2026;VND;FT FA2026/0989;Venda a Hostel Rota do Atlântico, Lda.;7111;Vendas - Higiene e Limpeza;;;;564,82
+39;04/11/2026;VND;FT FA2026/0989;Venda a Hostel Rota do Atlântico, Lda.;7112;Vendas - Alimentar HORECA;;;;267,82
+39;04/11/2026;VND;FT FA2026/0989;Venda a Hostel Rota do Atlântico, Lda.;721;Prestações de serviços - Manutenção;;;;95,76
+39;04/11/2026;VND;FT FA2026/0989;Venda a Hostel Rota do Atlântico, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;166,73
+39;04/11/2026;VND;FT FA2026/0989;Venda a Hostel Rota do Atlântico, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;8,19
+39;04/11/2026;VND;FT FA2026/0989;Venda a Hostel Rota do Atlântico, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;8,43
+39;04/11/2026;VND;FT FA2026/0989;Venda a Hostel Rota do Atlântico, Lda.;611;Custo das mercadorias vendidas;;;547,58;
+39;04/11/2026;VND;FT FA2026/0989;Venda a Hostel Rota do Atlântico, Lda.;321;Mercadorias em armazém;;;;547,58
+40;04/11/2026;VND;FT FA2026/0990;Venda a Restaurante Brasa & Sal, Lda.;2111;Clientes c/c - gerais;C13;Restaurante Brasa & Sal, Lda.;1505,90;
+40;04/11/2026;VND;FT FA2026/0990;Venda a Restaurante Brasa & Sal, Lda.;7111;Vendas - Higiene e Limpeza;;;;510,35
+40;04/11/2026;VND;FT FA2026/0990;Venda a Restaurante Brasa & Sal, Lda.;7112;Vendas - Alimentar HORECA;;;;785,84
+40;04/11/2026;VND;FT FA2026/0990;Venda a Restaurante Brasa & Sal, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;159,21
+40;04/11/2026;VND;FT FA2026/0990;Venda a Restaurante Brasa & Sal, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;26,49
+40;04/11/2026;VND;FT FA2026/0990;Venda a Restaurante Brasa & Sal, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;24,01
+40;04/11/2026;VND;FT FA2026/0990;Venda a Restaurante Brasa & Sal, Lda.;611;Custo das mercadorias vendidas;;;893,67;
+40;04/11/2026;VND;FT FA2026/0990;Venda a Restaurante Brasa & Sal, Lda.;321;Mercadorias em armazém;;;;893,67
+41;04/11/2026;VND;FT FA2026/0991;Venda a Hotel Termal Ribeira Fria, S.A.;2111;Clientes c/c - gerais;C14;Hotel Termal Ribeira Fria, S.A.;2413,04;
+41;04/11/2026;VND;FT FA2026/0991;Venda a Hotel Termal Ribeira Fria, S.A.;7111;Vendas - Higiene e Limpeza;;;;1129,52
+41;04/11/2026;VND;FT FA2026/0991;Venda a Hotel Termal Ribeira Fria, S.A.;7112;Vendas - Alimentar HORECA;;;;686,46
+41;04/11/2026;VND;FT FA2026/0991;Venda a Hotel Termal Ribeira Fria, S.A.;721;Prestações de serviços - Manutenção;;;;205,43
+41;04/11/2026;VND;FT FA2026/0991;Venda a Hotel Termal Ribeira Fria, S.A.;24331;IVA liquidado - taxa normal 23 %;;;;348,18
+41;04/11/2026;VND;FT FA2026/0991;Venda a Hotel Termal Ribeira Fria, S.A.;24332;IVA liquidado - taxa intermédia 13 %;;;;24,14
+41;04/11/2026;VND;FT FA2026/0991;Venda a Hotel Termal Ribeira Fria, S.A.;24333;IVA liquidado - taxa reduzida 6 %;;;;19,31
+41;04/11/2026;VND;FT FA2026/0991;Venda a Hotel Termal Ribeira Fria, S.A.;611;Custo das mercadorias vendidas;;;1197,78;
+41;04/11/2026;VND;FT FA2026/0991;Venda a Hotel Termal Ribeira Fria, S.A.;321;Mercadorias em armazém;;;;1197,78
+42;04/11/2026;VND;FT FA2026/0992;Venda a Cervejaria Âncora Dourada, Lda.;2111;Clientes c/c - gerais;C25;Cervejaria Âncora Dourada, Lda.;1027,88;
+42;04/11/2026;VND;FT FA2026/0992;Venda a Cervejaria Âncora Dourada, Lda.;7111;Vendas - Higiene e Limpeza;;;;342,34
+42;04/11/2026;VND;FT FA2026/0992;Venda a Cervejaria Âncora Dourada, Lda.;7112;Vendas - Alimentar HORECA;;;;545,43
+42;04/11/2026;VND;FT FA2026/0992;Venda a Cervejaria Âncora Dourada, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;100,94
+42;04/11/2026;VND;FT FA2026/0992;Venda a Cervejaria Âncora Dourada, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;22,73
+42;04/11/2026;VND;FT FA2026/0992;Venda a Cervejaria Âncora Dourada, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;16,44
+42;04/11/2026;VND;FT FA2026/0992;Venda a Cervejaria Âncora Dourada, Lda.;611;Custo das mercadorias vendidas;;;612,42;
+42;04/11/2026;VND;FT FA2026/0992;Venda a Cervejaria Âncora Dourada, Lda.;321;Mercadorias em armazém;;;;612,42
+43;04/11/2026;CMP;FT 2026A/442;Mercadorias - Vinhos - Vinhos Encosta Real, Lda.;321;Mercadorias em armazém;;;3104,63;
+43;04/11/2026;CMP;FT 2026A/442;Mercadorias - Vinhos - Vinhos Encosta Real, Lda.;24321;IVA dedutível - existências;;;403,60;
+43;04/11/2026;CMP;FT 2026A/442;Mercadorias - Vinhos - Vinhos Encosta Real, Lda.;2211;Fornecedores c/c - gerais;F06;Vinhos Encosta Real, Lda.;;3508,23
+44;04/11/2026;BCO1;REC FT 0912, FT 0944;Recebimento Cafetaria Ponte Nova, Unipessoal Lda.;1201;Depósitos à ordem - Banco Ondina;;;462,11;
+44;04/11/2026;BCO1;REC FT 0912, FT 0944;Recebimento Cafetaria Ponte Nova, Unipessoal Lda.;2111;Clientes c/c - gerais;C06;Cafetaria Ponte Nova, Unipessoal Lda.;;462,11
+45;04/11/2026;BCO1;REC FT 0784;Recebimento Hotel Termal Ribeira Fria, S.A.;1201;Depósitos à ordem - Banco Ondina;;;3023,52;
+45;04/11/2026;BCO1;REC FT 0784;Recebimento Hotel Termal Ribeira Fria, S.A.;2111;Clientes c/c - gerais;C14;Hotel Termal Ribeira Fria, S.A.;;3023,52
+46;05/11/2026;VND;FT FA2026/0993;Venda a Hotel Miradouro do Lis, Lda.;2111;Clientes c/c - gerais;C02;Hotel Miradouro do Lis, Lda.;2388,89;
+46;05/11/2026;VND;FT FA2026/0993;Venda a Hotel Miradouro do Lis, Lda.;7111;Vendas - Higiene e Limpeza;;;;1150,44
+46;05/11/2026;VND;FT FA2026/0993;Venda a Hotel Miradouro do Lis, Lda.;7112;Vendas - Alimentar HORECA;;;;540,31
+46;05/11/2026;VND;FT FA2026/0993;Venda a Hotel Miradouro do Lis, Lda.;721;Prestações de serviços - Manutenção;;;;294,16
+46;05/11/2026;VND;FT FA2026/0993;Venda a Hotel Miradouro do Lis, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;370,82
+46;05/11/2026;VND;FT FA2026/0993;Venda a Hotel Miradouro do Lis, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;20,06
+46;05/11/2026;VND;FT FA2026/0993;Venda a Hotel Miradouro do Lis, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;13,10
+46;05/11/2026;VND;FT FA2026/0993;Venda a Hotel Miradouro do Lis, Lda.;611;Custo das mercadorias vendidas;;;1094,04;
+46;05/11/2026;VND;FT FA2026/0993;Venda a Hotel Miradouro do Lis, Lda.;321;Mercadorias em armazém;;;;1094,04
+47;05/11/2026;VND;FT FA2026/0994;Venda a Ginásio ForçaViva, Lda.;2111;Clientes c/c - gerais;C11;Ginásio ForçaViva, Lda.;1080,33;
+47;05/11/2026;VND;FT FA2026/0994;Venda a Ginásio ForçaViva, Lda.;7111;Vendas - Higiene e Limpeza;;;;878,32
+47;05/11/2026;VND;FT FA2026/0994;Venda a Ginásio ForçaViva, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;202,01
+47;05/11/2026;VND;FT FA2026/0994;Venda a Ginásio ForçaViva, Lda.;611;Custo das mercadorias vendidas;;;553,96;
+47;05/11/2026;VND;FT FA2026/0994;Venda a Ginásio ForçaViva, Lda.;321;Mercadorias em armazém;;;;553,96
+48;05/11/2026;VND;FT FA2026/0995;Venda a Restaurante Brasa & Sal, Lda.;2111;Clientes c/c - gerais;C13;Restaurante Brasa & Sal, Lda.;1558,67;
+48;05/11/2026;VND;FT FA2026/0995;Venda a Restaurante Brasa & Sal, Lda.;7111;Vendas - Higiene e Limpeza;;;;595,77
+48;05/11/2026;VND;FT FA2026/0995;Venda a Restaurante Brasa & Sal, Lda.;7112;Vendas - Alimentar HORECA;;;;742,96
+48;05/11/2026;VND;FT FA2026/0995;Venda a Restaurante Brasa & Sal, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;162,08
+48;05/11/2026;VND;FT FA2026/0995;Venda a Restaurante Brasa & Sal, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;36,81
+48;05/11/2026;VND;FT FA2026/0995;Venda a Restaurante Brasa & Sal, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;21,05
+48;05/11/2026;VND;FT FA2026/0995;Venda a Restaurante Brasa & Sal, Lda.;611;Custo das mercadorias vendidas;;;917,24;
+48;05/11/2026;VND;FT FA2026/0995;Venda a Restaurante Brasa & Sal, Lda.;321;Mercadorias em armazém;;;;917,24
+49;05/11/2026;CMP;FT 2026A/999;Material de escritório e consumíveis de impressão - Bit&Byte Informática, Lda.;6233;Material de escritório;;;95,00;
+49;05/11/2026;CMP;FT 2026A/999;Material de escritório e consumíveis de impressão - Bit&Byte Informática, Lda.;24323;IVA dedutível - outros bens e serviços;;;21,85;
+49;05/11/2026;CMP;FT 2026A/999;Material de escritório e consumíveis de impressão - Bit&Byte Informática, Lda.;2211;Fornecedores c/c - gerais;F22;Bit&Byte Informática, Lda.;;116,85
+50;05/11/2026;BCO1;REC FT 0846;Recebimento Colégio Pinhal Manso, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1747,12;
+50;05/11/2026;BCO1;REC FT 0846;Recebimento Colégio Pinhal Manso, Lda.;2111;Clientes c/c - gerais;C05;Colégio Pinhal Manso, Lda.;;1747,12
+51;05/11/2026;BCO1;REC FT 0770;Recebimento Refeitório Industrial Metalis, Lda.;1201;Depósitos à ordem - Banco Ondina;;;3778,51;
+51;05/11/2026;BCO1;REC FT 0770;Recebimento Refeitório Industrial Metalis, Lda.;2111;Clientes c/c - gerais;C15;Refeitório Industrial Metalis, Lda.;;3778,51
+52;05/11/2026;BCO1;REC FT 0864;Recebimento Padaria Trigo Dourado, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1030,28;
+52;05/11/2026;BCO1;REC FT 0864;Recebimento Padaria Trigo Dourado, Lda.;2111;Clientes c/c - gerais;C17;Padaria Trigo Dourado, Lda.;;1030,28
+53;05/11/2026;BCO1;REC FT 0829;Recebimento Hotel Quinta das Sobreiras, Lda.;1201;Depósitos à ordem - Banco Ondina;;;2355,68;
+53;05/11/2026;BCO1;REC FT 0829;Recebimento Hotel Quinta das Sobreiras, Lda.;2111;Clientes c/c - gerais;C21;Hotel Quinta das Sobreiras, Lda.;;2355,68
+54;05/11/2026;BCO1;REC FT 0942;Recebimento Snack-Bar O Petisco, Unipessoal Lda.;1201;Depósitos à ordem - Banco Ondina;;;574,31;
+54;05/11/2026;BCO1;REC FT 0942;Recebimento Snack-Bar O Petisco, Unipessoal Lda.;2111;Clientes c/c - gerais;C22;Snack-Bar O Petisco, Unipessoal Lda.;;574,31
+55;05/11/2026;BCO1;PAG FT 2026A/999;Pagamento Bit&Byte Informática, Lda.;2211;Fornecedores c/c - gerais;F22;Bit&Byte Informática, Lda.;116,85;
+55;05/11/2026;BCO1;PAG FT 2026A/999;Pagamento Bit&Byte Informática, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;116,85
+56;05/11/2026;BCO2;PAG FT A2026/764;Pagamento Renting Alvor Frota, S.A.;2211;Fornecedores c/c - gerais;F16;Renting Alvor Frota, S.A.;1414,50;
+56;05/11/2026;BCO2;PAG FT A2026/764;Pagamento Renting Alvor Frota, S.A.;1202;Depósitos à ordem - Caixa Rocio;;;;1414,50
+57;05/11/2026;BCO2;PAG FAC 2026/759;Pagamento Seguradora Atlântida Proteção, S.A.;2211;Fornecedores c/c - gerais;F17;Seguradora Atlântida Proteção, S.A.;3840,00;
+57;05/11/2026;BCO2;PAG FAC 2026/759;Pagamento Seguradora Atlântida Proteção, S.A.;1202;Depósitos à ordem - Caixa Rocio;;;;3840,00
+58;06/11/2026;VND;FT FA2026/0996;Venda a Grupo Hoteleiro Atalaia, S.A.;2111;Clientes c/c - gerais;C01;Grupo Hoteleiro Atalaia, S.A.;3706,03;
+58;06/11/2026;VND;FT FA2026/0996;Venda a Grupo Hoteleiro Atalaia, S.A.;7111;Vendas - Higiene e Limpeza;;;;1938,87
+58;06/11/2026;VND;FT FA2026/0996;Venda a Grupo Hoteleiro Atalaia, S.A.;7112;Vendas - Alimentar HORECA;;;;911,91
+58;06/11/2026;VND;FT FA2026/0996;Venda a Grupo Hoteleiro Atalaia, S.A.;721;Prestações de serviços - Manutenção;;;;251,74
+58;06/11/2026;VND;FT FA2026/0996;Venda a Grupo Hoteleiro Atalaia, S.A.;24331;IVA liquidado - taxa normal 23 %;;;;543,31
+58;06/11/2026;VND;FT FA2026/0996;Venda a Grupo Hoteleiro Atalaia, S.A.;24332;IVA liquidado - taxa intermédia 13 %;;;;29,31
+58;06/11/2026;VND;FT FA2026/0996;Venda a Grupo Hoteleiro Atalaia, S.A.;24333;IVA liquidado - taxa reduzida 6 %;;;;30,89
+58;06/11/2026;VND;FT FA2026/0996;Venda a Grupo Hoteleiro Atalaia, S.A.;611;Custo das mercadorias vendidas;;;2131,69;
+58;06/11/2026;VND;FT FA2026/0996;Venda a Grupo Hoteleiro Atalaia, S.A.;321;Mercadorias em armazém;;;;2131,69
+59;06/11/2026;VND;FT FA2026/0997;Venda a Hotel Miradouro do Lis, Lda.;2111;Clientes c/c - gerais;C02;Hotel Miradouro do Lis, Lda.;2429,29;
+59;06/11/2026;VND;FT FA2026/0997;Venda a Hotel Miradouro do Lis, Lda.;7111;Vendas - Higiene e Limpeza;;;;1112,10
+59;06/11/2026;VND;FT FA2026/0997;Venda a Hotel Miradouro do Lis, Lda.;7112;Vendas - Alimentar HORECA;;;;690,76
+59;06/11/2026;VND;FT FA2026/0997;Venda a Hotel Miradouro do Lis, Lda.;721;Prestações de serviços - Manutenção;;;;235,93
+59;06/11/2026;VND;FT FA2026/0997;Venda a Hotel Miradouro do Lis, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;343,12
+59;06/11/2026;VND;FT FA2026/0997;Venda a Hotel Miradouro do Lis, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;27,04
+59;06/11/2026;VND;FT FA2026/0997;Venda a Hotel Miradouro do Lis, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;20,34
+59;06/11/2026;VND;FT FA2026/0997;Venda a Hotel Miradouro do Lis, Lda.;611;Custo das mercadorias vendidas;;;1188,54;
+59;06/11/2026;VND;FT FA2026/0997;Venda a Hotel Miradouro do Lis, Lda.;321;Mercadorias em armazém;;;;1188,54
+60;06/11/2026;VND;FT FA2026/0998;Venda a Restaurante O Lagar Velho, Lda.;2111;Clientes c/c - gerais;C03;Restaurante O Lagar Velho, Lda.;1011,87;
+60;06/11/2026;VND;FT FA2026/0998;Venda a Restaurante O Lagar Velho, Lda.;7111;Vendas - Higiene e Limpeza;;;;370,46
+60;06/11/2026;VND;FT FA2026/0998;Venda a Restaurante O Lagar Velho, Lda.;7112;Vendas - Alimentar HORECA;;;;499,51
+60;06/11/2026;VND;FT FA2026/0998;Venda a Restaurante O Lagar Velho, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;110,01
+60;06/11/2026;VND;FT FA2026/0998;Venda a Restaurante O Lagar Velho, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;15,57
+60;06/11/2026;VND;FT FA2026/0998;Venda a Restaurante O Lagar Velho, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;16,32
+60;06/11/2026;VND;FT FA2026/0998;Venda a Restaurante O Lagar Velho, Lda.;611;Custo das mercadorias vendidas;;;594,46;
+60;06/11/2026;VND;FT FA2026/0998;Venda a Restaurante O Lagar Velho, Lda.;321;Mercadorias em armazém;;;;594,46
+61;06/11/2026;VND;FT FA2026/0999;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;2111;Clientes c/c - gerais;C06;Cafetaria Ponte Nova, Unipessoal Lda.;292,45;
+61;06/11/2026;VND;FT FA2026/0999;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;7111;Vendas - Higiene e Limpeza;;;;76,31
+61;06/11/2026;VND;FT FA2026/0999;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;7112;Vendas - Alimentar HORECA;;;;172,70
+61;06/11/2026;VND;FT FA2026/0999;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24331;IVA liquidado - taxa normal 23 %;;;;37,53
+61;06/11/2026;VND;FT FA2026/0999;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;1,41
+61;06/11/2026;VND;FT FA2026/0999;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;4,50
+61;06/11/2026;VND;FT FA2026/0999;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;611;Custo das mercadorias vendidas;;;168,97;
+61;06/11/2026;VND;FT FA2026/0999;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;321;Mercadorias em armazém;;;;168,97
+62;06/11/2026;VND;FT FA2026/1000;Venda a Condomínio Torres do Liz;2111;Clientes c/c - gerais;C16;Condomínio Torres do Liz;1597,35;
+62;06/11/2026;VND;FT FA2026/1000;Venda a Condomínio Torres do Liz;7111;Vendas - Higiene e Limpeza;;;;1298,66
+62;06/11/2026;VND;FT FA2026/1000;Venda a Condomínio Torres do Liz;24331;IVA liquidado - taxa normal 23 %;;;;298,69
+62;06/11/2026;VND;FT FA2026/1000;Venda a Condomínio Torres do Liz;611;Custo das mercadorias vendidas;;;808,74;
+62;06/11/2026;VND;FT FA2026/1000;Venda a Condomínio Torres do Liz;321;Mercadorias em armazém;;;;808,74
+63;06/11/2026;VND;FT FA2026/1001;Venda a Restaurante Maré Viva, Lda.;2111;Clientes c/c - gerais;C18;Restaurante Maré Viva, Lda.;1138,05;
+63;06/11/2026;VND;FT FA2026/1001;Venda a Restaurante Maré Viva, Lda.;7111;Vendas - Higiene e Limpeza;;;;397,89
+63;06/11/2026;VND;FT FA2026/1001;Venda a Restaurante Maré Viva, Lda.;7112;Vendas - Alimentar HORECA;;;;581,51
+63;06/11/2026;VND;FT FA2026/1001;Venda a Restaurante Maré Viva, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;117,60
+63;06/11/2026;VND;FT FA2026/1001;Venda a Restaurante Maré Viva, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;24,07
+63;06/11/2026;VND;FT FA2026/1001;Venda a Restaurante Maré Viva, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;16,98
+63;06/11/2026;VND;FT FA2026/1001;Venda a Restaurante Maré Viva, Lda.;611;Custo das mercadorias vendidas;;;676,10;
+63;06/11/2026;VND;FT FA2026/1001;Venda a Restaurante Maré Viva, Lda.;321;Mercadorias em armazém;;;;676,10
+64;06/11/2026;BCO1;REC FT 0897;Recebimento Clínica Dentária Sorriso Alto, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1548,64;
+64;06/11/2026;BCO1;REC FT 0897;Recebimento Clínica Dentária Sorriso Alto, Lda.;2111;Clientes c/c - gerais;C04;Clínica Dentária Sorriso Alto, Lda.;;1548,64
+65;06/11/2026;BCO1;REC FT 0869;Recebimento Colégio Pinhal Manso, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1970,48;
+65;06/11/2026;BCO1;REC FT 0869;Recebimento Colégio Pinhal Manso, Lda.;2111;Clientes c/c - gerais;C05;Colégio Pinhal Manso, Lda.;;1970,48
+66;06/11/2026;BCO1;REC FT 0878;Recebimento Hostel Rota do Atlântico, Lda.;1201;Depósitos à ordem - Banco Ondina;;;405,90;
+66;06/11/2026;BCO1;REC FT 0878;Recebimento Hostel Rota do Atlântico, Lda.;2111;Clientes c/c - gerais;C12;Hostel Rota do Atlântico, Lda.;;405,90
+67;06/11/2026;BCO1;REC FT 0817;Recebimento Cervejaria Âncora Dourada, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1140,27;
+67;06/11/2026;BCO1;REC FT 0817;Recebimento Cervejaria Âncora Dourada, Lda.;2111;Clientes c/c - gerais;C25;Cervejaria Âncora Dourada, Lda.;;1140,27
+68;06/11/2026;BCO1;PAG FAC 2026/281;Pagamento Químicos Ferreira & Filhos, Lda.;2211;Fornecedores c/c - gerais;F01;Químicos Ferreira & Filhos, Lda.;11144,75;
+68;06/11/2026;BCO1;PAG FAC 2026/281;Pagamento Químicos Ferreira & Filhos, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;11144,75
+69;06/11/2026;BCO1;PAG FT 2026A/354, FT 2026A/359;Pagamento PapelNobre Descartáveis, S.A.;2211;Fornecedores c/c - gerais;F02;PapelNobre Descartáveis, S.A.;17763,64;
+69;06/11/2026;BCO1;PAG FT 2026A/354, FT 2026A/359;Pagamento PapelNobre Descartáveis, S.A.;1201;Depósitos à ordem - Banco Ondina;;;;17763,64
+70;06/11/2026;BCO1;PAG F 2026/369;Pagamento Dosiquímica Portugal, Lda.;2211;Fornecedores c/c - gerais;F03;Dosiquímica Portugal, Lda.;4955,50;
+70;06/11/2026;BCO1;PAG F 2026/369;Pagamento Dosiquímica Portugal, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;4955,50
+71;06/11/2026;BCO1;PAG FT 2026A/438;Pagamento Vinhos Encosta Real, Lda.;2211;Fornecedores c/c - gerais;F06;Vinhos Encosta Real, Lda.;3845,64;
+71;06/11/2026;BCO1;PAG FT 2026A/438;Pagamento Vinhos Encosta Real, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;3845,64
+72;06/11/2026;BCO1;FS cartão;Alojamento comercial E06, visita a cliente em Lisboa - Alojamento Tejo Azul (fatura simplificada);6251;Deslocações e estadas;;;142,00;
+72;06/11/2026;BCO1;FS cartão;Alojamento comercial E06, visita a cliente em Lisboa - Alojamento Tejo Azul (fatura simplificada);1201;Depósitos à ordem - Banco Ondina;;;;142,00
+73;09/11/2026;VND;FT FA2026/1002;Venda a Grupo Hoteleiro Atalaia, S.A.;2111;Clientes c/c - gerais;C01;Grupo Hoteleiro Atalaia, S.A.;3189,74;
+73;09/11/2026;VND;FT FA2026/1002;Venda a Grupo Hoteleiro Atalaia, S.A.;7111;Vendas - Higiene e Limpeza;;;;1401,55
+73;09/11/2026;VND;FT FA2026/1002;Venda a Grupo Hoteleiro Atalaia, S.A.;7112;Vendas - Alimentar HORECA;;;;863,04
+73;09/11/2026;VND;FT FA2026/1002;Venda a Grupo Hoteleiro Atalaia, S.A.;721;Prestações de serviços - Manutenção;;;;403,19
+73;09/11/2026;VND;FT FA2026/1002;Venda a Grupo Hoteleiro Atalaia, S.A.;24331;IVA liquidado - taxa normal 23 %;;;;464,30
+73;09/11/2026;VND;FT FA2026/1002;Venda a Grupo Hoteleiro Atalaia, S.A.;24332;IVA liquidado - taxa intermédia 13 %;;;;34,76
+73;09/11/2026;VND;FT FA2026/1002;Venda a Grupo Hoteleiro Atalaia, S.A.;24333;IVA liquidado - taxa reduzida 6 %;;;;22,90
+73;09/11/2026;VND;FT FA2026/1002;Venda a Grupo Hoteleiro Atalaia, S.A.;611;Custo das mercadorias vendidas;;;1700,50;
+73;09/11/2026;VND;FT FA2026/1002;Venda a Grupo Hoteleiro Atalaia, S.A.;321;Mercadorias em armazém;;;;1700,50
+74;09/11/2026;VND;FT FA2026/1003;Venda a Restaurante O Lagar Velho, Lda.;2111;Clientes c/c - gerais;C03;Restaurante O Lagar Velho, Lda.;835,39;
+74;09/11/2026;VND;FT FA2026/1003;Venda a Restaurante O Lagar Velho, Lda.;7111;Vendas - Higiene e Limpeza;;;;279,95
+74;09/11/2026;VND;FT FA2026/1003;Venda a Restaurante O Lagar Velho, Lda.;7112;Vendas - Alimentar HORECA;;;;439,53
+74;09/11/2026;VND;FT FA2026/1003;Venda a Restaurante O Lagar Velho, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;85,76
+74;09/11/2026;VND;FT FA2026/1003;Venda a Restaurante O Lagar Velho, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;17,37
+74;09/11/2026;VND;FT FA2026/1003;Venda a Restaurante O Lagar Velho, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;12,78
+74;09/11/2026;VND;FT FA2026/1003;Venda a Restaurante O Lagar Velho, Lda.;611;Custo das mercadorias vendidas;;;496,16;
+74;09/11/2026;VND;FT FA2026/1003;Venda a Restaurante O Lagar Velho, Lda.;321;Mercadorias em armazém;;;;496,16
+75;09/11/2026;VND;FT FA2026/1004;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;2111;Clientes c/c - gerais;C06;Cafetaria Ponte Nova, Unipessoal Lda.;290,09;
+75;09/11/2026;VND;FT FA2026/1004;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;7111;Vendas - Higiene e Limpeza;;;;69,95
+75;09/11/2026;VND;FT FA2026/1004;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;7112;Vendas - Alimentar HORECA;;;;177,92
+75;09/11/2026;VND;FT FA2026/1004;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24331;IVA liquidado - taxa normal 23 %;;;;35,61
+75;09/11/2026;VND;FT FA2026/1004;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;1,90
+75;09/11/2026;VND;FT FA2026/1004;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;4,71
+75;09/11/2026;VND;FT FA2026/1004;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;611;Custo das mercadorias vendidas;;;169,75;
+75;09/11/2026;VND;FT FA2026/1004;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;321;Mercadorias em armazém;;;;169,75
+76;09/11/2026;VND;FT FA2026/1005;Venda a Hostel Rota do Atlântico, Lda.;2111;Clientes c/c - gerais;C12;Hostel Rota do Atlântico, Lda.;1214,37;
+76;09/11/2026;VND;FT FA2026/1005;Venda a Hostel Rota do Atlântico, Lda.;7111;Vendas - Higiene e Limpeza;;;;660,33
+76;09/11/2026;VND;FT FA2026/1005;Venda a Hostel Rota do Atlântico, Lda.;7112;Vendas - Alimentar HORECA;;;;270,19
+76;09/11/2026;VND;FT FA2026/1005;Venda a Hostel Rota do Atlântico, Lda.;721;Prestações de serviços - Manutenção;;;;80,50
+76;09/11/2026;VND;FT FA2026/1005;Venda a Hostel Rota do Atlântico, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;185,74
+76;09/11/2026;VND;FT FA2026/1005;Venda a Hostel Rota do Atlântico, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;10,03
+76;09/11/2026;VND;FT FA2026/1005;Venda a Hostel Rota do Atlântico, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;7,58
+76;09/11/2026;VND;FT FA2026/1005;Venda a Hostel Rota do Atlântico, Lda.;611;Custo das mercadorias vendidas;;;607,09;
+76;09/11/2026;VND;FT FA2026/1005;Venda a Hostel Rota do Atlântico, Lda.;321;Mercadorias em armazém;;;;607,09
+77;09/11/2026;VND;FT FA2026/1006;Venda a Alojamento Casa do Largo, Lda.;2111;Clientes c/c - gerais;C24;Alojamento Casa do Largo, Lda.;982,30;
+77;09/11/2026;VND;FT FA2026/1006;Venda a Alojamento Casa do Largo, Lda.;7111;Vendas - Higiene e Limpeza;;;;798,62
+77;09/11/2026;VND;FT FA2026/1006;Venda a Alojamento Casa do Largo, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;183,68
+77;09/11/2026;VND;FT FA2026/1006;Venda a Alojamento Casa do Largo, Lda.;611;Custo das mercadorias vendidas;;;498,96;
+77;09/11/2026;VND;FT FA2026/1006;Venda a Alojamento Casa do Largo, Lda.;321;Mercadorias em armazém;;;;498,96
+78;09/11/2026;CMP;FT 2026A/446;Mercadorias - Vinhos - Vinhos Encosta Real, Lda.;321;Mercadorias em armazém;;;3885,89;
+78;09/11/2026;CMP;FT 2026A/446;Mercadorias - Vinhos - Vinhos Encosta Real, Lda.;24321;IVA dedutível - existências;;;505,17;
+78;09/11/2026;CMP;FT 2026A/446;Mercadorias - Vinhos - Vinhos Encosta Real, Lda.;2211;Fornecedores c/c - gerais;F06;Vinhos Encosta Real, Lda.;;4391,06
+79;09/11/2026;BCO1;REC FT 0871, FT 0883;Recebimento Hotel Miradouro do Lis, Lda.;1201;Depósitos à ordem - Banco Ondina;;;4638,20;
+79;09/11/2026;BCO1;REC FT 0871, FT 0883;Recebimento Hotel Miradouro do Lis, Lda.;2111;Clientes c/c - gerais;C02;Hotel Miradouro do Lis, Lda.;;4638,20
+80;09/11/2026;BCO1;REC FT 0911;Recebimento Clínica Dentária Sorriso Alto, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1623,28;
+80;09/11/2026;BCO1;REC FT 0911;Recebimento Clínica Dentária Sorriso Alto, Lda.;2111;Clientes c/c - gerais;C04;Clínica Dentária Sorriso Alto, Lda.;;1623,28
+81;09/11/2026;BCO1;REC FT 0933;Recebimento Cafetaria Ponte Nova, Unipessoal Lda.;1201;Depósitos à ordem - Banco Ondina;;;246,27;
+81;09/11/2026;BCO1;REC FT 0933;Recebimento Cafetaria Ponte Nova, Unipessoal Lda.;2111;Clientes c/c - gerais;C06;Cafetaria Ponte Nova, Unipessoal Lda.;;246,27
+82;09/11/2026;BCO1;REC FT 0779;Recebimento Hotel Termal Ribeira Fria, S.A.;1201;Depósitos à ordem - Banco Ondina;;;1795,80;
+82;09/11/2026;BCO1;REC FT 0779;Recebimento Hotel Termal Ribeira Fria, S.A.;2111;Clientes c/c - gerais;C14;Hotel Termal Ribeira Fria, S.A.;;1795,80
+83;09/11/2026;BCO1;REC FT 0752, FT 0764;Recebimento Refeitório Industrial Metalis, Lda.;1201;Depósitos à ordem - Banco Ondina;;;7238,76;
+83;09/11/2026;BCO1;REC FT 0752, FT 0764;Recebimento Refeitório Industrial Metalis, Lda.;2111;Clientes c/c - gerais;C15;Refeitório Industrial Metalis, Lda.;;7238,76
+84;09/11/2026;BCO1;PAG FT 2026A/722;Pagamento Combustíveis Serrano Frota, Lda.;2211;Fornecedores c/c - gerais;F14;Combustíveis Serrano Frota, Lda.;3419,40;
+84;09/11/2026;BCO1;PAG FT 2026A/722;Pagamento Combustíveis Serrano Frota, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;3419,40
+85;09/11/2026;BCO1;PAG FT A2026/1099;Pagamento Alarmes Sentinela Centro, Lda.;2211;Fornecedores c/c - gerais;F24;Alarmes Sentinela Centro, Lda.;116,85;
+85;09/11/2026;BCO1;PAG FT A2026/1099;Pagamento Alarmes Sentinela Centro, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;116,85
+86;10/11/2026;VND;FT FA2026/1007;Venda a Restaurante O Lagar Velho, Lda.;2111;Clientes c/c - gerais;C03;Restaurante O Lagar Velho, Lda.;840,44;
+86;10/11/2026;VND;FT FA2026/1007;Venda a Restaurante O Lagar Velho, Lda.;7111;Vendas - Higiene e Limpeza;;;;278,72
+86;10/11/2026;VND;FT FA2026/1007;Venda a Restaurante O Lagar Velho, Lda.;7112;Vendas - Alimentar HORECA;;;;443,12
+86;10/11/2026;VND;FT FA2026/1007;Venda a Restaurante O Lagar Velho, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;86,53
+86;10/11/2026;VND;FT FA2026/1007;Venda a Restaurante O Lagar Velho, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;21,05
+86;10/11/2026;VND;FT FA2026/1007;Venda a Restaurante O Lagar Velho, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;11,02
+86;10/11/2026;VND;FT FA2026/1007;Venda a Restaurante O Lagar Velho, Lda.;611;Custo das mercadorias vendidas;;;493,80;
+86;10/11/2026;VND;FT FA2026/1007;Venda a Restaurante O Lagar Velho, Lda.;321;Mercadorias em armazém;;;;493,80
+87;10/11/2026;VND;FT FA2026/1008;Venda a Clínica Dentária Sorriso Alto, Lda.;2111;Clientes c/c - gerais;C04;Clínica Dentária Sorriso Alto, Lda.;1493,26;
+87;10/11/2026;VND;FT FA2026/1008;Venda a Clínica Dentária Sorriso Alto, Lda.;7111;Vendas - Higiene e Limpeza;;;;961,59
+87;10/11/2026;VND;FT FA2026/1008;Venda a Clínica Dentária Sorriso Alto, Lda.;721;Prestações de serviços - Manutenção;;;;252,44
+87;10/11/2026;VND;FT FA2026/1008;Venda a Clínica Dentária Sorriso Alto, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;279,23
+87;10/11/2026;VND;FT FA2026/1008;Venda a Clínica Dentária Sorriso Alto, Lda.;611;Custo das mercadorias vendidas;;;604,14;
+87;10/11/2026;VND;FT FA2026/1008;Venda a Clínica Dentária Sorriso Alto, Lda.;321;Mercadorias em armazém;;;;604,14
+88;10/11/2026;VND;FT FA2026/1009;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;2111;Clientes c/c - gerais;C06;Cafetaria Ponte Nova, Unipessoal Lda.;303,05;
+88;10/11/2026;VND;FT FA2026/1009;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;7111;Vendas - Higiene e Limpeza;;;;73,36
+88;10/11/2026;VND;FT FA2026/1009;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;7112;Vendas - Alimentar HORECA;;;;186,31
+88;10/11/2026;VND;FT FA2026/1009;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24331;IVA liquidado - taxa normal 23 %;;;;36,79
+88;10/11/2026;VND;FT FA2026/1009;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;1,14
+88;10/11/2026;VND;FT FA2026/1009;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;5,45
+88;10/11/2026;VND;FT FA2026/1009;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;611;Custo das mercadorias vendidas;;;178,09;
+88;10/11/2026;VND;FT FA2026/1009;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;321;Mercadorias em armazém;;;;178,09
+89;10/11/2026;VND;FT FA2026/1010;Venda a Hotel Termal Ribeira Fria, S.A.;2111;Clientes c/c - gerais;C14;Hotel Termal Ribeira Fria, S.A.;2362,60;
+89;10/11/2026;VND;FT FA2026/1010;Venda a Hotel Termal Ribeira Fria, S.A.;7111;Vendas - Higiene e Limpeza;;;;1072,05
+89;10/11/2026;VND;FT FA2026/1010;Venda a Hotel Termal Ribeira Fria, S.A.;7112;Vendas - Alimentar HORECA;;;;616,12
+89;10/11/2026;VND;FT FA2026/1010;Venda a Hotel Termal Ribeira Fria, S.A.;721;Prestações de serviços - Manutenção;;;;286,22
+89;10/11/2026;VND;FT FA2026/1010;Venda a Hotel Termal Ribeira Fria, S.A.;24331;IVA liquidado - taxa normal 23 %;;;;346,00
+89;10/11/2026;VND;FT FA2026/1010;Venda a Hotel Termal Ribeira Fria, S.A.;24332;IVA liquidado - taxa intermédia 13 %;;;;26,01
+89;10/11/2026;VND;FT FA2026/1010;Venda a Hotel Termal Ribeira Fria, S.A.;24333;IVA liquidado - taxa reduzida 6 %;;;;16,20
+89;10/11/2026;VND;FT FA2026/1010;Venda a Hotel Termal Ribeira Fria, S.A.;611;Custo das mercadorias vendidas;;;1114,33;
+89;10/11/2026;VND;FT FA2026/1010;Venda a Hotel Termal Ribeira Fria, S.A.;321;Mercadorias em armazém;;;;1114,33
+90;10/11/2026;VND;FT FA2026/1011;Venda a Centro de Estudos Saber Mais, Lda.;2111;Clientes c/c - gerais;C20;Centro de Estudos Saber Mais, Lda.;977,31;
+90;10/11/2026;VND;FT FA2026/1011;Venda a Centro de Estudos Saber Mais, Lda.;7111;Vendas - Higiene e Limpeza;;;;794,56
+90;10/11/2026;VND;FT FA2026/1011;Venda a Centro de Estudos Saber Mais, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;182,75
+90;10/11/2026;VND;FT FA2026/1011;Venda a Centro de Estudos Saber Mais, Lda.;611;Custo das mercadorias vendidas;;;490,29;
+90;10/11/2026;VND;FT FA2026/1011;Venda a Centro de Estudos Saber Mais, Lda.;321;Mercadorias em armazém;;;;490,29
+91;10/11/2026;VND;FT FA2026/1012;Venda a Hotel Quinta das Sobreiras, Lda.;2111;Clientes c/c - gerais;C21;Hotel Quinta das Sobreiras, Lda.;2402,00;
+91;10/11/2026;VND;FT FA2026/1012;Venda a Hotel Quinta das Sobreiras, Lda.;7111;Vendas - Higiene e Limpeza;;;;1095,89
+91;10/11/2026;VND;FT FA2026/1012;Venda a Hotel Quinta das Sobreiras, Lda.;7112;Vendas - Alimentar HORECA;;;;667,28
+91;10/11/2026;VND;FT FA2026/1012;Venda a Hotel Quinta das Sobreiras, Lda.;721;Prestações de serviços - Manutenção;;;;245,66
+91;10/11/2026;VND;FT FA2026/1012;Venda a Hotel Quinta das Sobreiras, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;347,24
+91;10/11/2026;VND;FT FA2026/1012;Venda a Hotel Quinta das Sobreiras, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;29,69
+91;10/11/2026;VND;FT FA2026/1012;Venda a Hotel Quinta das Sobreiras, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;16,24
+91;10/11/2026;VND;FT FA2026/1012;Venda a Hotel Quinta das Sobreiras, Lda.;611;Custo das mercadorias vendidas;;;1167,53;
+91;10/11/2026;VND;FT FA2026/1012;Venda a Hotel Quinta das Sobreiras, Lda.;321;Mercadorias em armazém;;;;1167,53
+92;10/11/2026;VND;FT FA2026/1013;Venda a Lavandaria Bolha Branca, Lda.;2111;Clientes c/c - gerais;C23;Lavandaria Bolha Branca, Lda.;1280,41;
+92;10/11/2026;VND;FT FA2026/1013;Venda a Lavandaria Bolha Branca, Lda.;7111;Vendas - Higiene e Limpeza;;;;990,25
+92;10/11/2026;VND;FT FA2026/1013;Venda a Lavandaria Bolha Branca, Lda.;721;Prestações de serviços - Manutenção;;;;50,73
+92;10/11/2026;VND;FT FA2026/1013;Venda a Lavandaria Bolha Branca, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;239,43
+92;10/11/2026;VND;FT FA2026/1013;Venda a Lavandaria Bolha Branca, Lda.;611;Custo das mercadorias vendidas;;;604,66;
+92;10/11/2026;VND;FT FA2026/1013;Venda a Lavandaria Bolha Branca, Lda.;321;Mercadorias em armazém;;;;604,66
+93;10/11/2026;CMP;FT A2026/629;Fornecimento de água 11/2026 - AquaRegião Abastecimento, S.A.;6243;Água;;;127,40;
+93;10/11/2026;CMP;FT A2026/629;Fornecimento de água 11/2026 - AquaRegião Abastecimento, S.A.;24323;IVA dedutível - outros bens e serviços;;;7,64;
+93;10/11/2026;CMP;FT A2026/629;Fornecimento de água 11/2026 - AquaRegião Abastecimento, S.A.;2211;Fornecedores c/c - gerais;F12;AquaRegião Abastecimento, S.A.;;135,04
+94;10/11/2026;BCO1;REC FT 0709, FT 0712, FT 0722, FT 0723, FT 0740;Recebimento Grupo Hoteleiro Atalaia, S.A.;1201;Depósitos à ordem - Banco Ondina;;;29906,44;
+94;10/11/2026;BCO1;REC FT 0709, FT 0712, FT 0722, FT 0723, FT 0740;Recebimento Grupo Hoteleiro Atalaia, S.A.;2111;Clientes c/c - gerais;C01;Grupo Hoteleiro Atalaia, S.A.;;29906,44
+95;10/11/2026;BCO1;REC FT 0857;Recebimento Colégio Pinhal Manso, Lda.;1201;Depósitos à ordem - Banco Ondina;;;2119,51;
+95;10/11/2026;BCO1;REC FT 0857;Recebimento Colégio Pinhal Manso, Lda.;2111;Clientes c/c - gerais;C05;Colégio Pinhal Manso, Lda.;;2119,51
+96;10/11/2026;BCO1;REC FT 0947;Recebimento Cafetaria Ponte Nova, Unipessoal Lda.;1201;Depósitos à ordem - Banco Ondina;;;274,46;
+96;10/11/2026;BCO1;REC FT 0947;Recebimento Cafetaria Ponte Nova, Unipessoal Lda.;2111;Clientes c/c - gerais;C06;Cafetaria Ponte Nova, Unipessoal Lda.;;274,46
+97;10/11/2026;BCO1;REC FT 0790, FT 0794;Recebimento Lar Residencial Vale Sereno, IPSS;1201;Depósitos à ordem - Banco Ondina;;;5325,96;
+97;10/11/2026;BCO1;REC FT 0790, FT 0794;Recebimento Lar Residencial Vale Sereno, IPSS;2111;Clientes c/c - gerais;C08;Lar Residencial Vale Sereno, IPSS;;5325,96
+98;10/11/2026;BCO1;REC FT 0873;Recebimento Restaurante Brasa & Sal, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1753,69;
+98;10/11/2026;BCO1;REC FT 0873;Recebimento Restaurante Brasa & Sal, Lda.;2111;Clientes c/c - gerais;C13;Restaurante Brasa & Sal, Lda.;;1753,69
+99;10/11/2026;BCO1;REC FT 0785;Recebimento Refeitório Industrial Metalis, Lda.;1201;Depósitos à ordem - Banco Ondina;;;3000,59;
+99;10/11/2026;BCO1;REC FT 0785;Recebimento Refeitório Industrial Metalis, Lda.;2111;Clientes c/c - gerais;C15;Refeitório Industrial Metalis, Lda.;;3000,59
+100;10/11/2026;BCO1;REC FT 0865;Recebimento Restaurante Maré Viva, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1454,07;
+100;10/11/2026;BCO1;REC FT 0865;Recebimento Restaurante Maré Viva, Lda.;2111;Clientes c/c - gerais;C18;Restaurante Maré Viva, Lda.;;1454,07
+101;10/11/2026;BCO1;REC FT 0843;Recebimento Hotel Quinta das Sobreiras, Lda.;1201;Depósitos à ordem - Banco Ondina;;;2433,00;
+101;10/11/2026;BCO1;REC FT 0843;Recebimento Hotel Quinta das Sobreiras, Lda.;2111;Clientes c/c - gerais;C21;Hotel Quinta das Sobreiras, Lda.;;2433,00
+102;11/11/2026;VND;FT FA2026/1014;Venda a Hotel Miradouro do Lis, Lda.;2111;Clientes c/c - gerais;C02;Hotel Miradouro do Lis, Lda.;2429,51;
+102;11/11/2026;VND;FT FA2026/1014;Venda a Hotel Miradouro do Lis, Lda.;7111;Vendas - Higiene e Limpeza;;;;1239,50
+102;11/11/2026;VND;FT FA2026/1014;Venda a Hotel Miradouro do Lis, Lda.;7112;Vendas - Alimentar HORECA;;;;539,14
+102;11/11/2026;VND;FT FA2026/1014;Venda a Hotel Miradouro do Lis, Lda.;721;Prestações de serviços - Manutenção;;;;247,24
+102;11/11/2026;VND;FT FA2026/1014;Venda a Hotel Miradouro do Lis, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;367,35
+102;11/11/2026;VND;FT FA2026/1014;Venda a Hotel Miradouro do Lis, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;19,61
+102;11/11/2026;VND;FT FA2026/1014;Venda a Hotel Miradouro do Lis, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;16,67
+102;11/11/2026;VND;FT FA2026/1014;Venda a Hotel Miradouro do Lis, Lda.;611;Custo das mercadorias vendidas;;;1174,84;
+102;11/11/2026;VND;FT FA2026/1014;Venda a Hotel Miradouro do Lis, Lda.;321;Mercadorias em armazém;;;;1174,84
+103;11/11/2026;VND;FT FA2026/1015;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;2111;Clientes c/c - gerais;C06;Cafetaria Ponte Nova, Unipessoal Lda.;279,97;
+103;11/11/2026;VND;FT FA2026/1015;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;7111;Vendas - Higiene e Limpeza;;;;69,79
+103;11/11/2026;VND;FT FA2026/1015;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;7112;Vendas - Alimentar HORECA;;;;167,02
+103;11/11/2026;VND;FT FA2026/1015;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24331;IVA liquidado - taxa normal 23 %;;;;38,06
+103;11/11/2026;VND;FT FA2026/1015;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;1,52
+103;11/11/2026;VND;FT FA2026/1015;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;3,58
+103;11/11/2026;VND;FT FA2026/1015;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;611;Custo das mercadorias vendidas;;;160,58;
+103;11/11/2026;VND;FT FA2026/1015;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;321;Mercadorias em armazém;;;;160,58
+104;11/11/2026;VND;FT FA2026/1016;Venda a Ginásio ForçaViva, Lda.;2111;Clientes c/c - gerais;C11;Ginásio ForçaViva, Lda.;1221,55;
+104;11/11/2026;VND;FT FA2026/1016;Venda a Ginásio ForçaViva, Lda.;7111;Vendas - Higiene e Limpeza;;;;993,13
+104;11/11/2026;VND;FT FA2026/1016;Venda a Ginásio ForçaViva, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;228,42
+104;11/11/2026;VND;FT FA2026/1016;Venda a Ginásio ForçaViva, Lda.;611;Custo das mercadorias vendidas;;;616,55;
+104;11/11/2026;VND;FT FA2026/1016;Venda a Ginásio ForçaViva, Lda.;321;Mercadorias em armazém;;;;616,55
+105;11/11/2026;VND;FT FA2026/1017;Venda a Hotel Quinta das Sobreiras, Lda.;2111;Clientes c/c - gerais;C21;Hotel Quinta das Sobreiras, Lda.;2509,81;
+105;11/11/2026;VND;FT FA2026/1017;Venda a Hotel Quinta das Sobreiras, Lda.;7111;Vendas - Higiene e Limpeza;;;;1257,70
+105;11/11/2026;VND;FT FA2026/1017;Venda a Hotel Quinta das Sobreiras, Lda.;7112;Vendas - Alimentar HORECA;;;;608,99
+105;11/11/2026;VND;FT FA2026/1017;Venda a Hotel Quinta das Sobreiras, Lda.;721;Prestações de serviços - Manutenção;;;;227,82
+105;11/11/2026;VND;FT FA2026/1017;Venda a Hotel Quinta das Sobreiras, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;371,80
+105;11/11/2026;VND;FT FA2026/1017;Venda a Hotel Quinta das Sobreiras, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;27,53
+105;11/11/2026;VND;FT FA2026/1017;Venda a Hotel Quinta das Sobreiras, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;15,97
+105;11/11/2026;VND;FT FA2026/1017;Venda a Hotel Quinta das Sobreiras, Lda.;611;Custo das mercadorias vendidas;;;1216,71;
+105;11/11/2026;VND;FT FA2026/1017;Venda a Hotel Quinta das Sobreiras, Lda.;321;Mercadorias em armazém;;;;1216,71
+106;11/11/2026;VND;FT FA2026/1018;Venda a Snack-Bar O Petisco, Unipessoal Lda.;2111;Clientes c/c - gerais;C22;Snack-Bar O Petisco, Unipessoal Lda.;616,64;
+106;11/11/2026;VND;FT FA2026/1018;Venda a Snack-Bar O Petisco, Unipessoal Lda.;7111;Vendas - Higiene e Limpeza;;;;152,73
+106;11/11/2026;VND;FT FA2026/1018;Venda a Snack-Bar O Petisco, Unipessoal Lda.;7112;Vendas - Alimentar HORECA;;;;371,34
+106;11/11/2026;VND;FT FA2026/1018;Venda a Snack-Bar O Petisco, Unipessoal Lda.;24331;IVA liquidado - taxa normal 23 %;;;;80,10
+106;11/11/2026;VND;FT FA2026/1018;Venda a Snack-Bar O Petisco, Unipessoal Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;3,57
+106;11/11/2026;VND;FT FA2026/1018;Venda a Snack-Bar O Petisco, Unipessoal Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;8,90
+106;11/11/2026;VND;FT FA2026/1018;Venda a Snack-Bar O Petisco, Unipessoal Lda.;611;Custo das mercadorias vendidas;;;356,85;
+106;11/11/2026;VND;FT FA2026/1018;Venda a Snack-Bar O Petisco, Unipessoal Lda.;321;Mercadorias em armazém;;;;356,85
+107;11/11/2026;CMP;FAC 2026/305;Mercadorias - Químicos de limpeza profissional - Químicos Ferreira & Filhos, Lda.;321;Mercadorias em armazém;;;7318,16;
+107;11/11/2026;CMP;FAC 2026/305;Mercadorias - Químicos de limpeza profissional - Químicos Ferreira & Filhos, Lda.;24321;IVA dedutível - existências;;;1683,18;
+107;11/11/2026;CMP;FAC 2026/305;Mercadorias - Químicos de limpeza profissional - Químicos Ferreira & Filhos, Lda.;2211;Fornecedores c/c - gerais;F01;Químicos Ferreira & Filhos, Lda.;;9001,34
+108;11/11/2026;CMP;F 2026/509;Mercadorias - Café em grão e cafetaria - Torrefação Grão Nobre, Lda.;321;Mercadorias em armazém;;;3507,33;
+108;11/11/2026;CMP;F 2026/509;Mercadorias - Café em grão e cafetaria - Torrefação Grão Nobre, Lda.;24321;IVA dedutível - existências;;;806,69;
+108;11/11/2026;CMP;F 2026/509;Mercadorias - Café em grão e cafetaria - Torrefação Grão Nobre, Lda.;2211;Fornecedores c/c - gerais;F07;Torrefação Grão Nobre, Lda.;;4314,02
+109;11/11/2026;CMP;FT A2026/488;Mercadorias - Máquinas de lavar loiça e doseadores - Equipotec Máquinas Hotelaria, Lda.;321;Mercadorias em armazém;;;1940,95;
+109;11/11/2026;CMP;FT A2026/488;Mercadorias - Máquinas de lavar loiça e doseadores - Equipotec Máquinas Hotelaria, Lda.;24321;IVA dedutível - existências;;;446,42;
+109;11/11/2026;CMP;FT A2026/488;Mercadorias - Máquinas de lavar loiça e doseadores - Equipotec Máquinas Hotelaria, Lda.;2211;Fornecedores c/c - gerais;F08;Equipotec Máquinas Hotelaria, Lda.;;2387,37
+110;11/11/2026;BCO1;REC FT 0893;Recebimento Hostel Rota do Atlântico, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1166,19;
+110;11/11/2026;BCO1;REC FT 0893;Recebimento Hostel Rota do Atlântico, Lda.;2111;Clientes c/c - gerais;C12;Hostel Rota do Atlântico, Lda.;;1166,19
+111;11/11/2026;BCO1;REC FT 0885;Recebimento Restaurante Brasa & Sal, Lda.;1201;Depósitos à ordem - Banco Ondina;;;4218,90;
+111;11/11/2026;BCO1;REC FT 0885;Recebimento Restaurante Brasa & Sal, Lda.;2111;Clientes c/c - gerais;C13;Restaurante Brasa & Sal, Lda.;;4218,90
+112;12/11/2026;VND;FT FA2026/1019;Venda a Grupo Hoteleiro Atalaia, S.A.;2111;Clientes c/c - gerais;C01;Grupo Hoteleiro Atalaia, S.A.;4321,43;
+112;12/11/2026;VND;FT FA2026/1019;Venda a Grupo Hoteleiro Atalaia, S.A.;7111;Vendas - Higiene e Limpeza;;;;2208,18
+112;12/11/2026;VND;FT FA2026/1019;Venda a Grupo Hoteleiro Atalaia, S.A.;7112;Vendas - Alimentar HORECA;;;;989,59
+112;12/11/2026;VND;FT FA2026/1019;Venda a Grupo Hoteleiro Atalaia, S.A.;721;Prestações de serviços - Manutenção;;;;398,58
+112;12/11/2026;VND;FT FA2026/1019;Venda a Grupo Hoteleiro Atalaia, S.A.;24331;IVA liquidado - taxa normal 23 %;;;;662,58
+112;12/11/2026;VND;FT FA2026/1019;Venda a Grupo Hoteleiro Atalaia, S.A.;24332;IVA liquidado - taxa intermédia 13 %;;;;36,34
+112;12/11/2026;VND;FT FA2026/1019;Venda a Grupo Hoteleiro Atalaia, S.A.;24333;IVA liquidado - taxa reduzida 6 %;;;;26,16
+112;12/11/2026;VND;FT FA2026/1019;Venda a Grupo Hoteleiro Atalaia, S.A.;611;Custo das mercadorias vendidas;;;2370,67;
+112;12/11/2026;VND;FT FA2026/1019;Venda a Grupo Hoteleiro Atalaia, S.A.;321;Mercadorias em armazém;;;;2370,67
+113;12/11/2026;VND;FT FA2026/1020;Venda a Colégio Pinhal Manso, Lda.;2111;Clientes c/c - gerais;C05;Colégio Pinhal Manso, Lda.;1536,63;
+113;12/11/2026;VND;FT FA2026/1020;Venda a Colégio Pinhal Manso, Lda.;7111;Vendas - Higiene e Limpeza;;;;662,81
+113;12/11/2026;VND;FT FA2026/1020;Venda a Colégio Pinhal Manso, Lda.;7112;Vendas - Alimentar HORECA;;;;680,54
+113;12/11/2026;VND;FT FA2026/1020;Venda a Colégio Pinhal Manso, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;152,45
+113;12/11/2026;VND;FT FA2026/1020;Venda a Colégio Pinhal Manso, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;40,83
+113;12/11/2026;VND;FT FA2026/1020;Venda a Colégio Pinhal Manso, Lda.;611;Custo das mercadorias vendidas;;;948,84;
+113;12/11/2026;VND;FT FA2026/1020;Venda a Colégio Pinhal Manso, Lda.;321;Mercadorias em armazém;;;;948,84
+114;12/11/2026;CMP;FT A2026/881;Reparação de caixa de velocidades da carrinha 41-XZ-07 - Oficina Auto Rodas do Lis, Lda.;6222;Publicidade e propaganda;;;1860,00;
+114;12/11/2026;CMP;FT A2026/881;Reparação de caixa de velocidades da carrinha 41-XZ-07 - Oficina Auto Rodas do Lis, Lda.;24323;IVA dedutível - outros bens e serviços;;;427,80;
+114;12/11/2026;CMP;FT A2026/881;Reparação de caixa de velocidades da carrinha 41-XZ-07 - Oficina Auto Rodas do Lis, Lda.;2211;Fornecedores c/c - gerais;F20;Oficina Auto Rodas do Lis, Lda.;;2287,80
+115;12/11/2026;BCO1;REC FT 0870;Recebimento Restaurante Brasa & Sal, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1705,20;
+115;12/11/2026;BCO1;REC FT 0870;Recebimento Restaurante Brasa & Sal, Lda.;2111;Clientes c/c - gerais;C13;Restaurante Brasa & Sal, Lda.;;1705,20
+116;12/11/2026;BCO1;REC FT 0802;Recebimento Hotel Termal Ribeira Fria, S.A.;1201;Depósitos à ordem - Banco Ondina;;;3292,29;
+116;12/11/2026;BCO1;REC FT 0802;Recebimento Hotel Termal Ribeira Fria, S.A.;2111;Clientes c/c - gerais;C14;Hotel Termal Ribeira Fria, S.A.;;3292,29
+117;12/11/2026;BCO1;REC FT 0928;Recebimento Condomínio Torres do Liz;1201;Depósitos à ordem - Banco Ondina;;;1936,71;
+117;12/11/2026;BCO1;REC FT 0928;Recebimento Condomínio Torres do Liz;2111;Clientes c/c - gerais;C16;Condomínio Torres do Liz;;1936,71
+118;12/11/2026;BCO1;REC FT 0918;Recebimento Lavandaria Bolha Branca, Lda.;1201;Depósitos à ordem - Banco Ondina;;;2398,60;
+118;12/11/2026;BCO1;REC FT 0918;Recebimento Lavandaria Bolha Branca, Lda.;2111;Clientes c/c - gerais;C23;Lavandaria Bolha Branca, Lda.;;2398,60
+119;13/11/2026;VND;FT FA2026/1021;Venda a Hotel Termal Ribeira Fria, S.A.;2111;Clientes c/c - gerais;C14;Hotel Termal Ribeira Fria, S.A.;2615,07;
+119;13/11/2026;VND;FT FA2026/1021;Venda a Hotel Termal Ribeira Fria, S.A.;7111;Vendas - Higiene e Limpeza;;;;1238,85
+119;13/11/2026;VND;FT FA2026/1021;Venda a Hotel Termal Ribeira Fria, S.A.;7112;Vendas - Alimentar HORECA;;;;667,95
+119;13/11/2026;VND;FT FA2026/1021;Venda a Hotel Termal Ribeira Fria, S.A.;721;Prestações de serviços - Manutenção;;;;279,71
+119;13/11/2026;VND;FT FA2026/1021;Venda a Hotel Termal Ribeira Fria, S.A.;24331;IVA liquidado - taxa normal 23 %;;;;383,41
+119;13/11/2026;VND;FT FA2026/1021;Venda a Hotel Termal Ribeira Fria, S.A.;24332;IVA liquidado - taxa intermédia 13 %;;;;25,96
+119;13/11/2026;VND;FT FA2026/1021;Venda a Hotel Termal Ribeira Fria, S.A.;24333;IVA liquidado - taxa reduzida 6 %;;;;19,19
+119;13/11/2026;VND;FT FA2026/1021;Venda a Hotel Termal Ribeira Fria, S.A.;611;Custo das mercadorias vendidas;;;1262,92;
+119;13/11/2026;VND;FT FA2026/1021;Venda a Hotel Termal Ribeira Fria, S.A.;321;Mercadorias em armazém;;;;1262,92
+120;13/11/2026;CMP;FAC 2026/309;Mercadorias - Químicos de limpeza profissional - Químicos Ferreira & Filhos, Lda.;321;Mercadorias em armazém;;;7586,28;
+120;13/11/2026;CMP;FAC 2026/309;Mercadorias - Químicos de limpeza profissional - Químicos Ferreira & Filhos, Lda.;24321;IVA dedutível - existências;;;1744,84;
+120;13/11/2026;CMP;FAC 2026/309;Mercadorias - Químicos de limpeza profissional - Químicos Ferreira & Filhos, Lda.;2211;Fornecedores c/c - gerais;F01;Químicos Ferreira & Filhos, Lda.;;9331,12
+121;13/11/2026;CMP;FAC 2026/380;Mercadorias - Conservas e leguminosas - Conservas Mar Salgado, Lda.;321;Mercadorias em armazém;;;7198,35;
+121;13/11/2026;CMP;FAC 2026/380;Mercadorias - Conservas e leguminosas - Conservas Mar Salgado, Lda.;24321;IVA dedutível - existências;;;431,90;
+121;13/11/2026;CMP;FAC 2026/380;Mercadorias - Conservas e leguminosas - Conservas Mar Salgado, Lda.;2211;Fornecedores c/c - gerais;F05;Conservas Mar Salgado, Lda.;;7630,25
+122;13/11/2026;BCO1;REC FT 0853;Recebimento Hotel Quinta das Sobreiras, Lda.;1201;Depósitos à ordem - Banco Ondina;;;2324,45;
+122;13/11/2026;BCO1;REC FT 0853;Recebimento Hotel Quinta das Sobreiras, Lda.;2111;Clientes c/c - gerais;C21;Hotel Quinta das Sobreiras, Lda.;;2324,45
+123;13/11/2026;BCO1;REC FT 0907;Recebimento Lavandaria Bolha Branca, Lda.;1201;Depósitos à ordem - Banco Ondina;;;2267,91;
+123;13/11/2026;BCO1;REC FT 0907;Recebimento Lavandaria Bolha Branca, Lda.;2111;Clientes c/c - gerais;C23;Lavandaria Bolha Branca, Lda.;;2267,91
+124;13/11/2026;BCO1;PAG FAC 2026/285;Pagamento Químicos Ferreira & Filhos, Lda.;2211;Fornecedores c/c - gerais;F01;Químicos Ferreira & Filhos, Lda.;11551,83;
+124;13/11/2026;BCO1;PAG FAC 2026/285;Pagamento Químicos Ferreira & Filhos, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;11551,83
+125;13/11/2026;BCO1;PAG FT 2026A/364;Pagamento PapelNobre Descartáveis, S.A.;2211;Fornecedores c/c - gerais;F02;PapelNobre Descartáveis, S.A.;7558,57;
+125;13/11/2026;BCO1;PAG FT 2026A/364;Pagamento PapelNobre Descartáveis, S.A.;1201;Depósitos à ordem - Banco Ondina;;;;7558,57
+126;13/11/2026;BCO1;PAG FT A2026/429;Pagamento Águas da Fonte Serrana, S.A.;2211;Fornecedores c/c - gerais;F04;Águas da Fonte Serrana, S.A.;7425,83;
+126;13/11/2026;BCO1;PAG FT A2026/429;Pagamento Águas da Fonte Serrana, S.A.;1201;Depósitos à ordem - Banco Ondina;;;;7425,83
+127;13/11/2026;BCO1;PAG FAC 2026/530;Pagamento Utensílios Pro Horeca, Lda.;2211;Fornecedores c/c - gerais;F09;Utensílios Pro Horeca, Lda.;3339,17;
+127;13/11/2026;BCO1;PAG FAC 2026/530;Pagamento Utensílios Pro Horeca, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;3339,17
+128;13/11/2026;BCO1;PAG FAC 2026/530;Pagamento Utensílios Pro Horeca, Lda.;2211;Fornecedores c/c - gerais;F09;Utensílios Pro Horeca, Lda.;3339,17;
+128;13/11/2026;BCO1;PAG FAC 2026/530;Pagamento Utensílios Pro Horeca, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;3339,17
+129;13/11/2026;BCO1;PAG FT 2026A/858;Pagamento Gabinete Contas Certas, Lda.;2211;Fornecedores c/c - gerais;F18;Gabinete Contas Certas, Lda.;799,50;
+129;13/11/2026;BCO1;PAG FT 2026A/858;Pagamento Gabinete Contas Certas, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;799,50
+130;13/11/2026;BCO1;PAG FAC 2026/945;Pagamento Criativa Comunicação Visual, Lda.;2211;Fornecedores c/c - gerais;F21;Criativa Comunicação Visual, Lda.;467,40;
+130;13/11/2026;BCO1;PAG FAC 2026/945;Pagamento Criativa Comunicação Visual, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;467,40
+131;13/11/2026;BCO1;FS cartão;Portes de correio registado (cartas de cobrança) - CTT, correio registado;6268;Outros serviços (comissões bancárias e portes);;;18,60;
+131;13/11/2026;BCO1;FS cartão;Portes de correio registado (cartas de cobrança) - CTT, correio registado;1201;Depósitos à ordem - Banco Ondina;;;;18,60
+132;16/11/2026;VND;FT FA2026/1022;Venda a Hotel Quinta das Sobreiras, Lda.;2111;Clientes c/c - gerais;C21;Hotel Quinta das Sobreiras, Lda.;2830,86;
+132;16/11/2026;VND;FT FA2026/1022;Venda a Hotel Quinta das Sobreiras, Lda.;7111;Vendas - Higiene e Limpeza;;;;1466,35
+132;16/11/2026;VND;FT FA2026/1022;Venda a Hotel Quinta das Sobreiras, Lda.;7112;Vendas - Alimentar HORECA;;;;612,10
+132;16/11/2026;VND;FT FA2026/1022;Venda a Hotel Quinta das Sobreiras, Lda.;721;Prestações de serviços - Manutenção;;;;277,61
+132;16/11/2026;VND;FT FA2026/1022;Venda a Hotel Quinta das Sobreiras, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;435,23
+132;16/11/2026;VND;FT FA2026/1022;Venda a Hotel Quinta das Sobreiras, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;21,82
+132;16/11/2026;VND;FT FA2026/1022;Venda a Hotel Quinta das Sobreiras, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;17,75
+132;16/11/2026;VND;FT FA2026/1022;Venda a Hotel Quinta das Sobreiras, Lda.;611;Custo das mercadorias vendidas;;;1356,55;
+132;16/11/2026;VND;FT FA2026/1022;Venda a Hotel Quinta das Sobreiras, Lda.;321;Mercadorias em armazém;;;;1356,55
+133;16/11/2026;CMP;FT 2026A/379;Mercadorias - Papel e descartáveis - PapelNobre Descartáveis, S.A.;321;Mercadorias em armazém;;;6772,18;
+133;16/11/2026;CMP;FT 2026A/379;Mercadorias - Papel e descartáveis - PapelNobre Descartáveis, S.A.;24321;IVA dedutível - existências;;;1557,60;
+133;16/11/2026;CMP;FT 2026A/379;Mercadorias - Papel e descartáveis - PapelNobre Descartáveis, S.A.;2211;Fornecedores c/c - gerais;F02;PapelNobre Descartáveis, S.A.;;8329,78
+134;16/11/2026;CMP;F 2026/579;Eletricidade armazém, período 15/10 a 14/11 - Energia Lumiar, S.A.;6241;Eletricidade;;;890,00;
+134;16/11/2026;CMP;F 2026/579;Eletricidade armazém, período 15/10 a 14/11 - Energia Lumiar, S.A.;24323;IVA dedutível - outros bens e serviços;;;204,70;
+134;16/11/2026;CMP;F 2026/579;Eletricidade armazém, período 15/10 a 14/11 - Energia Lumiar, S.A.;2211;Fornecedores c/c - gerais;F11;Energia Lumiar, S.A.;;1094,70
+135;16/11/2026;CMP;FAC 2026/949;Publicidade e redes sociais 11/2026 - Criativa Comunicação Visual, Lda.;6222;Publicidade e propaganda;;;380,00;
+135;16/11/2026;CMP;FAC 2026/949;Publicidade e redes sociais 11/2026 - Criativa Comunicação Visual, Lda.;24323;IVA dedutível - outros bens e serviços;;;87,40;
+135;16/11/2026;CMP;FAC 2026/949;Publicidade e redes sociais 11/2026 - Criativa Comunicação Visual, Lda.;2211;Fornecedores c/c - gerais;F21;Criativa Comunicação Visual, Lda.;;467,40
+136;16/11/2026;BCO1;REC FT 0903;Recebimento Hotel Miradouro do Lis, Lda.;1201;Depósitos à ordem - Banco Ondina;;;2292,96;
+136;16/11/2026;BCO1;REC FT 0903;Recebimento Hotel Miradouro do Lis, Lda.;2111;Clientes c/c - gerais;C02;Hotel Miradouro do Lis, Lda.;;2292,96
+137;16/11/2026;BCO1;REC FT 0884;Recebimento Colégio Pinhal Manso, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1609,55;
+137;16/11/2026;BCO1;REC FT 0884;Recebimento Colégio Pinhal Manso, Lda.;2111;Clientes c/c - gerais;C05;Colégio Pinhal Manso, Lda.;;1609,55
+138;16/11/2026;BCO1;REC FT 0926;Recebimento Nortelógica Escritórios, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1596,39;
+138;16/11/2026;BCO1;REC FT 0926;Recebimento Nortelógica Escritórios, Lda.;2111;Clientes c/c - gerais;C10;Nortelógica Escritórios, Lda.;;1596,39
+139;16/11/2026;BCO1;REC FT 0904;Recebimento Ginásio ForçaViva, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1249,13;
+139;16/11/2026;BCO1;REC FT 0904;Recebimento Ginásio ForçaViva, Lda.;2111;Clientes c/c - gerais;C11;Ginásio ForçaViva, Lda.;;1249,13
+140;16/11/2026;BCO1;REC FT 0900;Recebimento Hostel Rota do Atlântico, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1215,29;
+140;16/11/2026;BCO1;REC FT 0900;Recebimento Hostel Rota do Atlântico, Lda.;2111;Clientes c/c - gerais;C12;Hostel Rota do Atlântico, Lda.;;1215,29
+141;16/11/2026;BCO1;REC FT 0894;Recebimento Restaurante Brasa & Sal, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1655,99;
+141;16/11/2026;BCO1;REC FT 0894;Recebimento Restaurante Brasa & Sal, Lda.;2111;Clientes c/c - gerais;C13;Restaurante Brasa & Sal, Lda.;;1655,99
+142;16/11/2026;BCO1;REC FT 0905;Recebimento Restaurante Maré Viva, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1156,26;
+142;16/11/2026;BCO1;REC FT 0905;Recebimento Restaurante Maré Viva, Lda.;2111;Clientes c/c - gerais;C18;Restaurante Maré Viva, Lda.;;1156,26
+143;16/11/2026;BCO1;PAG FAC 2026/679;Pagamento Telcomar Comunicações, S.A.;2211;Fornecedores c/c - gerais;F13;Telcomar Comunicações, S.A.;478,47;
+143;16/11/2026;BCO1;PAG FAC 2026/679;Pagamento Telcomar Comunicações, S.A.;1201;Depósitos à ordem - Banco Ondina;;;;478,47
+144;17/11/2026;VND;FT FA2026/1023;Venda a Grupo Hoteleiro Atalaia, S.A.;2111;Clientes c/c - gerais;C01;Grupo Hoteleiro Atalaia, S.A.;3862,55;
+144;17/11/2026;VND;FT FA2026/1023;Venda a Grupo Hoteleiro Atalaia, S.A.;7111;Vendas - Higiene e Limpeza;;;;1990,49
+144;17/11/2026;VND;FT FA2026/1023;Venda a Grupo Hoteleiro Atalaia, S.A.;7112;Vendas - Alimentar HORECA;;;;800,99
+144;17/11/2026;VND;FT FA2026/1023;Venda a Grupo Hoteleiro Atalaia, S.A.;721;Prestações de serviços - Manutenção;;;;423,57
+144;17/11/2026;VND;FT FA2026/1023;Venda a Grupo Hoteleiro Atalaia, S.A.;24331;IVA liquidado - taxa normal 23 %;;;;593,34
+144;17/11/2026;VND;FT FA2026/1023;Venda a Grupo Hoteleiro Atalaia, S.A.;24332;IVA liquidado - taxa intermédia 13 %;;;;29,78
+144;17/11/2026;VND;FT FA2026/1023;Venda a Grupo Hoteleiro Atalaia, S.A.;24333;IVA liquidado - taxa reduzida 6 %;;;;24,38
+144;17/11/2026;VND;FT FA2026/1023;Venda a Grupo Hoteleiro Atalaia, S.A.;611;Custo das mercadorias vendidas;;;2053,58;
+144;17/11/2026;VND;FT FA2026/1023;Venda a Grupo Hoteleiro Atalaia, S.A.;321;Mercadorias em armazém;;;;2053,58
+145;17/11/2026;VND;FT FA2026/1024;Venda a Hotel Miradouro do Lis, Lda.;2111;Clientes c/c - gerais;C02;Hotel Miradouro do Lis, Lda.;1820,40;
+145;17/11/2026;VND;FT FA2026/1024;Venda a Hotel Miradouro do Lis, Lda.;7113;Vendas - Equipamentos;;;;1480,00
+145;17/11/2026;VND;FT FA2026/1024;Venda a Hotel Miradouro do Lis, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;340,40
+145;17/11/2026;VND;FT FA2026/1024;Venda a Hotel Miradouro do Lis, Lda.;611;Custo das mercadorias vendidas;;;917,60;
+145;17/11/2026;VND;FT FA2026/1024;Venda a Hotel Miradouro do Lis, Lda.;321;Mercadorias em armazém;;;;917,60
+146;17/11/2026;VND;FT FA2026/1025;Venda a Restaurante Brasa & Sal, Lda.;2111;Clientes c/c - gerais;C13;Restaurante Brasa & Sal, Lda.;1363,84;
+146;17/11/2026;VND;FT FA2026/1025;Venda a Restaurante Brasa & Sal, Lda.;7111;Vendas - Higiene e Limpeza;;;;457,60
+146;17/11/2026;VND;FT FA2026/1025;Venda a Restaurante Brasa & Sal, Lda.;7112;Vendas - Alimentar HORECA;;;;720,91
+146;17/11/2026;VND;FT FA2026/1025;Venda a Restaurante Brasa & Sal, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;134,93
+146;17/11/2026;VND;FT FA2026/1025;Venda a Restaurante Brasa & Sal, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;27,66
+146;17/11/2026;VND;FT FA2026/1025;Venda a Restaurante Brasa & Sal, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;22,74
+146;17/11/2026;VND;FT FA2026/1025;Venda a Restaurante Brasa & Sal, Lda.;611;Custo das mercadorias vendidas;;;812,66;
+146;17/11/2026;VND;FT FA2026/1025;Venda a Restaurante Brasa & Sal, Lda.;321;Mercadorias em armazém;;;;812,66
+147;17/11/2026;VND;FT FA2026/1026;Venda a Lavandaria Bolha Branca, Lda.;2111;Clientes c/c - gerais;C23;Lavandaria Bolha Branca, Lda.;1598,02;
+147;17/11/2026;VND;FT FA2026/1026;Venda a Lavandaria Bolha Branca, Lda.;7111;Vendas - Higiene e Limpeza;;;;1251,27
+147;17/11/2026;VND;FT FA2026/1026;Venda a Lavandaria Bolha Branca, Lda.;721;Prestações de serviços - Manutenção;;;;47,93
+147;17/11/2026;VND;FT FA2026/1026;Venda a Lavandaria Bolha Branca, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;298,82
+147;17/11/2026;VND;FT FA2026/1026;Venda a Lavandaria Bolha Branca, Lda.;611;Custo das mercadorias vendidas;;;759,59;
+147;17/11/2026;VND;FT FA2026/1026;Venda a Lavandaria Bolha Branca, Lda.;321;Mercadorias em armazém;;;;759,59
+148;17/11/2026;VND;FT FA2026/1027;Venda a Alojamento Casa do Largo, Lda.;2111;Clientes c/c - gerais;C24;Alojamento Casa do Largo, Lda.;934,57;
+148;17/11/2026;VND;FT FA2026/1027;Venda a Alojamento Casa do Largo, Lda.;7111;Vendas - Higiene e Limpeza;;;;759,81
+148;17/11/2026;VND;FT FA2026/1027;Venda a Alojamento Casa do Largo, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;174,76
+148;17/11/2026;VND;FT FA2026/1027;Venda a Alojamento Casa do Largo, Lda.;611;Custo das mercadorias vendidas;;;477,22;
+148;17/11/2026;VND;FT FA2026/1027;Venda a Alojamento Casa do Largo, Lda.;321;Mercadorias em armazém;;;;477,22
+149;17/11/2026;CMP;FAC 2026/383;Mercadorias - Conservas e leguminosas - Conservas Mar Salgado, Lda.;321;Mercadorias em armazém;;;5065,87;
+149;17/11/2026;CMP;FAC 2026/383;Mercadorias - Conservas e leguminosas - Conservas Mar Salgado, Lda.;24321;IVA dedutível - existências;;;303,95;
+149;17/11/2026;CMP;FAC 2026/383;Mercadorias - Conservas e leguminosas - Conservas Mar Salgado, Lda.;2211;Fornecedores c/c - gerais;F05;Conservas Mar Salgado, Lda.;;5369,82
+150;17/11/2026;CMP;F 2026/381;Mercadorias - Higiene pessoal e consumíveis de doseadores - Dosiquímica Portugal, Lda.;321;Mercadorias em armazém;;;3906,73;
+150;17/11/2026;CMP;F 2026/381;Mercadorias - Higiene pessoal e consumíveis de doseadores - Dosiquímica Portugal, Lda.;24321;IVA dedutível - existências;;;898,55;
+150;17/11/2026;CMP;F 2026/381;Mercadorias - Higiene pessoal e consumíveis de doseadores - Dosiquímica Portugal, Lda.;2211;Fornecedores c/c - gerais;F03;Dosiquímica Portugal, Lda.;;4805,28
+151;17/11/2026;BCO1;REC FT 0966;Recebimento Cafetaria Ponte Nova, Unipessoal Lda.;1201;Depósitos à ordem - Banco Ondina;;;269,87;
+151;17/11/2026;BCO1;REC FT 0966;Recebimento Cafetaria Ponte Nova, Unipessoal Lda.;2111;Clientes c/c - gerais;C06;Cafetaria Ponte Nova, Unipessoal Lda.;;269,87
+152;17/11/2026;BCO1;REC FT 0815;Recebimento Hotel Termal Ribeira Fria, S.A.;1201;Depósitos à ordem - Banco Ondina;;;3813,00;
+152;17/11/2026;BCO1;REC FT 0815;Recebimento Hotel Termal Ribeira Fria, S.A.;2111;Clientes c/c - gerais;C14;Hotel Termal Ribeira Fria, S.A.;;3813,00
+153;17/11/2026;BCO1;REC FT 0799;Recebimento Refeitório Industrial Metalis, Lda.;1201;Depósitos à ordem - Banco Ondina;;;3430,25;
+153;17/11/2026;BCO1;REC FT 0799;Recebimento Refeitório Industrial Metalis, Lda.;2111;Clientes c/c - gerais;C15;Refeitório Industrial Metalis, Lda.;;3430,25
+154;17/11/2026;BCO1;REC FT 0895;Recebimento Restaurante Maré Viva, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1288,74;
+154;17/11/2026;BCO1;REC FT 0895;Recebimento Restaurante Maré Viva, Lda.;2111;Clientes c/c - gerais;C18;Restaurante Maré Viva, Lda.;;1288,74
+155;18/11/2026;VND;FT FA2026/1028;Venda a Hotel Miradouro do Lis, Lda.;2111;Clientes c/c - gerais;C02;Hotel Miradouro do Lis, Lda.;2408,68;
+155;18/11/2026;VND;FT FA2026/1028;Venda a Hotel Miradouro do Lis, Lda.;7111;Vendas - Higiene e Limpeza;;;;1206,48
+155;18/11/2026;VND;FT FA2026/1028;Venda a Hotel Miradouro do Lis, Lda.;7112;Vendas - Alimentar HORECA;;;;631,63
+155;18/11/2026;VND;FT FA2026/1028;Venda a Hotel Miradouro do Lis, Lda.;721;Prestações de serviços - Manutenção;;;;179,32
+155;18/11/2026;VND;FT FA2026/1028;Venda a Hotel Miradouro do Lis, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;348,01
+155;18/11/2026;VND;FT FA2026/1028;Venda a Hotel Miradouro do Lis, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;24,10
+155;18/11/2026;VND;FT FA2026/1028;Venda a Hotel Miradouro do Lis, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;19,14
+155;18/11/2026;VND;FT FA2026/1028;Venda a Hotel Miradouro do Lis, Lda.;611;Custo das mercadorias vendidas;;;1212,45;
+155;18/11/2026;VND;FT FA2026/1028;Venda a Hotel Miradouro do Lis, Lda.;321;Mercadorias em armazém;;;;1212,45
+156;18/11/2026;VND;FT FA2026/1029;Venda a Restaurante O Lagar Velho, Lda.;2111;Clientes c/c - gerais;C03;Restaurante O Lagar Velho, Lda.;1009,26;
+156;18/11/2026;VND;FT FA2026/1029;Venda a Restaurante O Lagar Velho, Lda.;7111;Vendas - Higiene e Limpeza;;;;357,84
+156;18/11/2026;VND;FT FA2026/1029;Venda a Restaurante O Lagar Velho, Lda.;7112;Vendas - Alimentar HORECA;;;;506,84
+156;18/11/2026;VND;FT FA2026/1029;Venda a Restaurante O Lagar Velho, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;110,17
+156;18/11/2026;VND;FT FA2026/1029;Venda a Restaurante O Lagar Velho, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;20,92
+156;18/11/2026;VND;FT FA2026/1029;Venda a Restaurante O Lagar Velho, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;13,49
+156;18/11/2026;VND;FT FA2026/1029;Venda a Restaurante O Lagar Velho, Lda.;611;Custo das mercadorias vendidas;;;587,13;
+156;18/11/2026;VND;FT FA2026/1029;Venda a Restaurante O Lagar Velho, Lda.;321;Mercadorias em armazém;;;;587,13
+157;18/11/2026;VND;FT FA2026/1030;Venda a Clínica Dentária Sorriso Alto, Lda.;2111;Clientes c/c - gerais;C04;Clínica Dentária Sorriso Alto, Lda.;1331,09;
+157;18/11/2026;VND;FT FA2026/1030;Venda a Clínica Dentária Sorriso Alto, Lda.;7111;Vendas - Higiene e Limpeza;;;;881,01
+157;18/11/2026;VND;FT FA2026/1030;Venda a Clínica Dentária Sorriso Alto, Lda.;721;Prestações de serviços - Manutenção;;;;201,18
+157;18/11/2026;VND;FT FA2026/1030;Venda a Clínica Dentária Sorriso Alto, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;248,90
+157;18/11/2026;VND;FT FA2026/1030;Venda a Clínica Dentária Sorriso Alto, Lda.;611;Custo das mercadorias vendidas;;;542,40;
+157;18/11/2026;VND;FT FA2026/1030;Venda a Clínica Dentária Sorriso Alto, Lda.;321;Mercadorias em armazém;;;;542,40
+158;18/11/2026;VND;FT FA2026/1031;Venda a Colégio Pinhal Manso, Lda.;2111;Clientes c/c - gerais;C05;Colégio Pinhal Manso, Lda.;1596,28;
+158;18/11/2026;VND;FT FA2026/1031;Venda a Colégio Pinhal Manso, Lda.;7111;Vendas - Higiene e Limpeza;;;;507,55
+158;18/11/2026;VND;FT FA2026/1031;Venda a Colégio Pinhal Manso, Lda.;7112;Vendas - Alimentar HORECA;;;;916,97
+158;18/11/2026;VND;FT FA2026/1031;Venda a Colégio Pinhal Manso, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;116,74
+158;18/11/2026;VND;FT FA2026/1031;Venda a Colégio Pinhal Manso, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;55,02
+158;18/11/2026;VND;FT FA2026/1031;Venda a Colégio Pinhal Manso, Lda.;611;Custo das mercadorias vendidas;;;1033,97;
+158;18/11/2026;VND;FT FA2026/1031;Venda a Colégio Pinhal Manso, Lda.;321;Mercadorias em armazém;;;;1033,97
+159;18/11/2026;VND;FT FA2026/1032;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;2111;Clientes c/c - gerais;C06;Cafetaria Ponte Nova, Unipessoal Lda.;248,12;
+159;18/11/2026;VND;FT FA2026/1032;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;7111;Vendas - Higiene e Limpeza;;;;58,30
+159;18/11/2026;VND;FT FA2026/1032;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;7112;Vendas - Alimentar HORECA;;;;154,52
+159;18/11/2026;VND;FT FA2026/1032;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24331;IVA liquidado - taxa normal 23 %;;;;29,23
+159;18/11/2026;VND;FT FA2026/1032;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;1,73
+159;18/11/2026;VND;FT FA2026/1032;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;4,34
+159;18/11/2026;VND;FT FA2026/1032;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;611;Custo das mercadorias vendidas;;;146,41;
+159;18/11/2026;VND;FT FA2026/1032;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;321;Mercadorias em armazém;;;;146,41
+160;18/11/2026;VND;FT FA2026/1033;Venda a Hotel Termal Ribeira Fria, S.A.;2111;Clientes c/c - gerais;C14;Hotel Termal Ribeira Fria, S.A.;2529,17;
+160;18/11/2026;VND;FT FA2026/1033;Venda a Hotel Termal Ribeira Fria, S.A.;7111;Vendas - Higiene e Limpeza;;;;1391,84
+160;18/11/2026;VND;FT FA2026/1033;Venda a Hotel Termal Ribeira Fria, S.A.;7112;Vendas - Alimentar HORECA;;;;546,49
+160;18/11/2026;VND;FT FA2026/1033;Venda a Hotel Termal Ribeira Fria, S.A.;721;Prestações de serviços - Manutenção;;;;172,28
+160;18/11/2026;VND;FT FA2026/1033;Venda a Hotel Termal Ribeira Fria, S.A.;24331;IVA liquidado - taxa normal 23 %;;;;382,70
+160;18/11/2026;VND;FT FA2026/1033;Venda a Hotel Termal Ribeira Fria, S.A.;24332;IVA liquidado - taxa intermédia 13 %;;;;16,82
+160;18/11/2026;VND;FT FA2026/1033;Venda a Hotel Termal Ribeira Fria, S.A.;24333;IVA liquidado - taxa reduzida 6 %;;;;19,04
+160;18/11/2026;VND;FT FA2026/1033;Venda a Hotel Termal Ribeira Fria, S.A.;611;Custo das mercadorias vendidas;;;1266,66;
+160;18/11/2026;VND;FT FA2026/1033;Venda a Hotel Termal Ribeira Fria, S.A.;321;Mercadorias em armazém;;;;1266,66
+161;18/11/2026;VND;FT FA2026/1034;Venda a Refeitório Industrial Metalis, Lda.;2111;Clientes c/c - gerais;C15;Refeitório Industrial Metalis, Lda.;2663,18;
+161;18/11/2026;VND;FT FA2026/1034;Venda a Refeitório Industrial Metalis, Lda.;7111;Vendas - Higiene e Limpeza;;;;1193,39
+161;18/11/2026;VND;FT FA2026/1034;Venda a Refeitório Industrial Metalis, Lda.;7112;Vendas - Alimentar HORECA;;;;1127,65
+161;18/11/2026;VND;FT FA2026/1034;Venda a Refeitório Industrial Metalis, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;274,48
+161;18/11/2026;VND;FT FA2026/1034;Venda a Refeitório Industrial Metalis, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;67,66
+161;18/11/2026;VND;FT FA2026/1034;Venda a Refeitório Industrial Metalis, Lda.;611;Custo das mercadorias vendidas;;;1776,66;
+161;18/11/2026;VND;FT FA2026/1034;Venda a Refeitório Industrial Metalis, Lda.;321;Mercadorias em armazém;;;;1776,66
+162;18/11/2026;BCO1;REC FT 0891;Recebimento Colégio Pinhal Manso, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1615,36;
+162;18/11/2026;BCO1;REC FT 0891;Recebimento Colégio Pinhal Manso, Lda.;2111;Clientes c/c - gerais;C05;Colégio Pinhal Manso, Lda.;;1615,36
+163;18/11/2026;BCO1;TRF INT;Transferência interna Banco Ondina para Caixa Rocio;1202;Depósitos à ordem - Caixa Rocio;;;10000,00;
+163;18/11/2026;BCO1;TRF INT;Transferência interna Banco Ondina para Caixa Rocio;1201;Depósitos à ordem - Banco Ondina;;;;10000,00
+164;19/11/2026;VND;FT FA2026/1035;Venda a Pastelaria Doce Mondego, Lda.;2111;Clientes c/c - gerais;C07;Pastelaria Doce Mondego, Lda.;782,79;
+164;19/11/2026;VND;FT FA2026/1035;Venda a Pastelaria Doce Mondego, Lda.;7111;Vendas - Higiene e Limpeza;;;;177,89
+164;19/11/2026;VND;FT FA2026/1035;Venda a Pastelaria Doce Mondego, Lda.;7112;Vendas - Alimentar HORECA;;;;485,08
+164;19/11/2026;VND;FT FA2026/1035;Venda a Pastelaria Doce Mondego, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;105,60
+164;19/11/2026;VND;FT FA2026/1035;Venda a Pastelaria Doce Mondego, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;3,70
+164;19/11/2026;VND;FT FA2026/1035;Venda a Pastelaria Doce Mondego, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;10,52
+164;19/11/2026;VND;FT FA2026/1035;Venda a Pastelaria Doce Mondego, Lda.;611;Custo das mercadorias vendidas;;;449,90;
+164;19/11/2026;VND;FT FA2026/1035;Venda a Pastelaria Doce Mondego, Lda.;321;Mercadorias em armazém;;;;449,90
+165;19/11/2026;VND;FT FA2026/1036;Venda a Lar Residencial Vale Sereno, IPSS;2111;Clientes c/c - gerais;C08;Lar Residencial Vale Sereno, IPSS;2721,50;
+165;19/11/2026;VND;FT FA2026/1036;Venda a Lar Residencial Vale Sereno, IPSS;7111;Vendas - Higiene e Limpeza;;;;1589,15
+165;19/11/2026;VND;FT FA2026/1036;Venda a Lar Residencial Vale Sereno, IPSS;7112;Vendas - Alimentar HORECA;;;;723,44
+165;19/11/2026;VND;FT FA2026/1036;Venda a Lar Residencial Vale Sereno, IPSS;24331;IVA liquidado - taxa normal 23 %;;;;365,50
+165;19/11/2026;VND;FT FA2026/1036;Venda a Lar Residencial Vale Sereno, IPSS;24333;IVA liquidado - taxa reduzida 6 %;;;;43,41
+165;19/11/2026;VND;FT FA2026/1036;Venda a Lar Residencial Vale Sereno, IPSS;611;Custo das mercadorias vendidas;;;1545,77;
+165;19/11/2026;VND;FT FA2026/1036;Venda a Lar Residencial Vale Sereno, IPSS;321;Mercadorias em armazém;;;;1545,77
+166;19/11/2026;VND;FT FA2026/1037;Venda a Hotel Termal Ribeira Fria, S.A.;2111;Clientes c/c - gerais;C14;Hotel Termal Ribeira Fria, S.A.;2278,85;
+166;19/11/2026;VND;FT FA2026/1037;Venda a Hotel Termal Ribeira Fria, S.A.;7111;Vendas - Higiene e Limpeza;;;;1065,44
+166;19/11/2026;VND;FT FA2026/1037;Venda a Hotel Termal Ribeira Fria, S.A.;7112;Vendas - Alimentar HORECA;;;;630,11
+166;19/11/2026;VND;FT FA2026/1037;Venda a Hotel Termal Ribeira Fria, S.A.;721;Prestações de serviços - Manutenção;;;;213,44
+166;19/11/2026;VND;FT FA2026/1037;Venda a Hotel Termal Ribeira Fria, S.A.;24331;IVA liquidado - taxa normal 23 %;;;;331,42
+166;19/11/2026;VND;FT FA2026/1037;Venda a Hotel Termal Ribeira Fria, S.A.;24332;IVA liquidado - taxa intermédia 13 %;;;;19,24
+166;19/11/2026;VND;FT FA2026/1037;Venda a Hotel Termal Ribeira Fria, S.A.;24333;IVA liquidado - taxa reduzida 6 %;;;;19,20
+166;19/11/2026;VND;FT FA2026/1037;Venda a Hotel Termal Ribeira Fria, S.A.;611;Custo das mercadorias vendidas;;;1116,76;
+166;19/11/2026;VND;FT FA2026/1037;Venda a Hotel Termal Ribeira Fria, S.A.;321;Mercadorias em armazém;;;;1116,76
+167;19/11/2026;VND;FT FA2026/1038;Venda a Refeitório Industrial Metalis, Lda.;2111;Clientes c/c - gerais;C15;Refeitório Industrial Metalis, Lda.;3218,09;
+167;19/11/2026;VND;FT FA2026/1038;Venda a Refeitório Industrial Metalis, Lda.;7111;Vendas - Higiene e Limpeza;;;;1053,72
+167;19/11/2026;VND;FT FA2026/1038;Venda a Refeitório Industrial Metalis, Lda.;7112;Vendas - Alimentar HORECA;;;;1813,22
+167;19/11/2026;VND;FT FA2026/1038;Venda a Refeitório Industrial Metalis, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;242,36
+167;19/11/2026;VND;FT FA2026/1038;Venda a Refeitório Industrial Metalis, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;108,79
+167;19/11/2026;VND;FT FA2026/1038;Venda a Refeitório Industrial Metalis, Lda.;611;Custo das mercadorias vendidas;;;2249,26;
+167;19/11/2026;VND;FT FA2026/1038;Venda a Refeitório Industrial Metalis, Lda.;321;Mercadorias em armazém;;;;2249,26
+168;19/11/2026;CMP;FT A2026/450;Mercadorias - Água engarrafada - Águas da Fonte Serrana, S.A.;321;Mercadorias em armazém;;;7334,94;
+168;19/11/2026;CMP;FT A2026/450;Mercadorias - Água engarrafada - Águas da Fonte Serrana, S.A.;24321;IVA dedutível - existências;;;1687,04;
+168;19/11/2026;CMP;FT A2026/450;Mercadorias - Água engarrafada - Águas da Fonte Serrana, S.A.;2211;Fornecedores c/c - gerais;F04;Águas da Fonte Serrana, S.A.;;9021,98
+169;19/11/2026;BCO1;REC FT 0827;Recebimento Hotel Termal Ribeira Fria, S.A.;1201;Depósitos à ordem - Banco Ondina;;;3254,82;
+169;19/11/2026;BCO1;REC FT 0827;Recebimento Hotel Termal Ribeira Fria, S.A.;2111;Clientes c/c - gerais;C14;Hotel Termal Ribeira Fria, S.A.;;3254,82
+170;19/11/2026;BCO1;REC FT 0803;Recebimento Refeitório Industrial Metalis, Lda.;1201;Depósitos à ordem - Banco Ondina;;;3717,64;
+170;19/11/2026;BCO1;REC FT 0803;Recebimento Refeitório Industrial Metalis, Lda.;2111;Clientes c/c - gerais;C15;Refeitório Industrial Metalis, Lda.;;3717,64
+171;19/11/2026;BCO1;REC FT 0880;Recebimento Hotel Quinta das Sobreiras, Lda.;1201;Depósitos à ordem - Banco Ondina;;;2370,69;
+171;19/11/2026;BCO1;REC FT 0880;Recebimento Hotel Quinta das Sobreiras, Lda.;2111;Clientes c/c - gerais;C21;Hotel Quinta das Sobreiras, Lda.;;2370,69
+172;19/11/2026;BCO1;FS cartão;Jantar com administração do Grupo Hoteleiro Atalaia - Tasca do Largo (fatura simplificada);6251;Deslocações e estadas;;;164,96;
+172;19/11/2026;BCO1;FS cartão;Jantar com administração do Grupo Hoteleiro Atalaia - Tasca do Largo (fatura simplificada);24323;IVA dedutível - outros bens e serviços;;;21,44;
+172;19/11/2026;BCO1;FS cartão;Jantar com administração do Grupo Hoteleiro Atalaia - Tasca do Largo (fatura simplificada);1201;Depósitos à ordem - Banco Ondina;;;;186,40
+173;19/11/2026;BCO2;DMR SS 10/2026;Pagamento contribuições Segurança Social outubro;245;Contribuições para a Segurança Social;;;6628,23;
+173;19/11/2026;BCO2;DMR SS 10/2026;Pagamento contribuições Segurança Social outubro;1202;Depósitos à ordem - Caixa Rocio;;;;6628,23
+174;19/11/2026;BCO2;DMR AT 10/2026;Pagamento retenções de IRS outubro;242;Retenção de impostos sobre rendimentos (IRS);;;2195,90;
+174;19/11/2026;BCO2;DMR AT 10/2026;Pagamento retenções de IRS outubro;1202;Depósitos à ordem - Caixa Rocio;;;;2195,90
+175;20/11/2026;VND;FT FA2026/1039;Venda a Colégio Pinhal Manso, Lda.;2111;Clientes c/c - gerais;C05;Colégio Pinhal Manso, Lda.;1472,21;
+175;20/11/2026;VND;FT FA2026/1039;Venda a Colégio Pinhal Manso, Lda.;7111;Vendas - Higiene e Limpeza;;;;552,63
+175;20/11/2026;VND;FT FA2026/1039;Venda a Colégio Pinhal Manso, Lda.;7112;Vendas - Alimentar HORECA;;;;747,62
+175;20/11/2026;VND;FT FA2026/1039;Venda a Colégio Pinhal Manso, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;127,10
+175;20/11/2026;VND;FT FA2026/1039;Venda a Colégio Pinhal Manso, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;44,86
+175;20/11/2026;VND;FT FA2026/1039;Venda a Colégio Pinhal Manso, Lda.;611;Custo das mercadorias vendidas;;;934,01;
+175;20/11/2026;VND;FT FA2026/1039;Venda a Colégio Pinhal Manso, Lda.;321;Mercadorias em armazém;;;;934,01
+176;20/11/2026;VND;FT FA2026/1040;Venda a Refeitório Industrial Metalis, Lda.;2111;Clientes c/c - gerais;C15;Refeitório Industrial Metalis, Lda.;2959,21;
+176;20/11/2026;VND;FT FA2026/1040;Venda a Refeitório Industrial Metalis, Lda.;7111;Vendas - Higiene e Limpeza;;;;949,63
+176;20/11/2026;VND;FT FA2026/1040;Venda a Refeitório Industrial Metalis, Lda.;7112;Vendas - Alimentar HORECA;;;;1689,78
+176;20/11/2026;VND;FT FA2026/1040;Venda a Refeitório Industrial Metalis, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;218,41
+176;20/11/2026;VND;FT FA2026/1040;Venda a Refeitório Industrial Metalis, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;101,39
+176;20/11/2026;VND;FT FA2026/1040;Venda a Refeitório Industrial Metalis, Lda.;611;Custo das mercadorias vendidas;;;2076,69;
+176;20/11/2026;VND;FT FA2026/1040;Venda a Refeitório Industrial Metalis, Lda.;321;Mercadorias em armazém;;;;2076,69
+177;20/11/2026;VND;FT FA2026/1041;Venda a Restaurante Maré Viva, Lda.;2111;Clientes c/c - gerais;C18;Restaurante Maré Viva, Lda.;1153,38;
+177;20/11/2026;VND;FT FA2026/1041;Venda a Restaurante Maré Viva, Lda.;7111;Vendas - Higiene e Limpeza;;;;435,69
+177;20/11/2026;VND;FT FA2026/1041;Venda a Restaurante Maré Viva, Lda.;7112;Vendas - Alimentar HORECA;;;;549,36
+177;20/11/2026;VND;FT FA2026/1041;Venda a Restaurante Maré Viva, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;132,80
+177;20/11/2026;VND;FT FA2026/1041;Venda a Restaurante Maré Viva, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;20,56
+177;20/11/2026;VND;FT FA2026/1041;Venda a Restaurante Maré Viva, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;14,97
+177;20/11/2026;VND;FT FA2026/1041;Venda a Restaurante Maré Viva, Lda.;611;Custo das mercadorias vendidas;;;667,11;
+177;20/11/2026;VND;FT FA2026/1041;Venda a Restaurante Maré Viva, Lda.;321;Mercadorias em armazém;;;;667,11
+178;20/11/2026;CMP;FAC 2026/537;Mercadorias - Carrinhos e utensílios profissionais - Utensílios Pro Horeca, Lda.;321;Mercadorias em armazém;;;1829,30;
+178;20/11/2026;CMP;FAC 2026/537;Mercadorias - Carrinhos e utensílios profissionais - Utensílios Pro Horeca, Lda.;24321;IVA dedutível - existências;;;420,74;
+178;20/11/2026;CMP;FAC 2026/537;Mercadorias - Carrinhos e utensílios profissionais - Utensílios Pro Horeca, Lda.;2211;Fornecedores c/c - gerais;F09;Utensílios Pro Horeca, Lda.;;2250,04
+179;20/11/2026;CMP;F 2026/837;Consultoria de migração do ERP para nova versão (fase 1) - Nuvem Lógica Software, Lda.;6221;Trabalhos especializados;;;4800,00;
+179;20/11/2026;CMP;F 2026/837;Consultoria de migração do ERP para nova versão (fase 1) - Nuvem Lógica Software, Lda.;24323;IVA dedutível - outros bens e serviços;;;1104,00;
+179;20/11/2026;CMP;F 2026/837;Consultoria de migração do ERP para nova versão (fase 1) - Nuvem Lógica Software, Lda.;2211;Fornecedores c/c - gerais;F19;Nuvem Lógica Software, Lda.;;5904,00
+180;20/11/2026;BCO1;REC FT 0898;Recebimento Colégio Pinhal Manso, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1567,33;
+180;20/11/2026;BCO1;REC FT 0898;Recebimento Colégio Pinhal Manso, Lda.;2111;Clientes c/c - gerais;C05;Colégio Pinhal Manso, Lda.;;1567,33
+181;20/11/2026;BCO1;REC FT 0901;Recebimento Restaurante Brasa & Sal, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1810,60;
+181;20/11/2026;BCO1;REC FT 0901;Recebimento Restaurante Brasa & Sal, Lda.;2111;Clientes c/c - gerais;C13;Restaurante Brasa & Sal, Lda.;;1810,60
+182;20/11/2026;BCO1;REC FT 0929;Recebimento Padaria Trigo Dourado, Lda.;1201;Depósitos à ordem - Banco Ondina;;;975,45;
+182;20/11/2026;BCO1;REC FT 0929;Recebimento Padaria Trigo Dourado, Lda.;2111;Clientes c/c - gerais;C17;Padaria Trigo Dourado, Lda.;;975,45
+183;20/11/2026;BCO1;PAG FAC 2026/289;Pagamento Químicos Ferreira & Filhos, Lda.;2211;Fornecedores c/c - gerais;F01;Químicos Ferreira & Filhos, Lda.;8803,47;
+183;20/11/2026;BCO1;PAG FAC 2026/289;Pagamento Químicos Ferreira & Filhos, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;8803,47
+184;20/11/2026;BCO1;PAG F 2026/375;Pagamento Dosiquímica Portugal, Lda.;2211;Fornecedores c/c - gerais;F03;Dosiquímica Portugal, Lda.;4614,26;
+184;20/11/2026;BCO1;PAG F 2026/375;Pagamento Dosiquímica Portugal, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;4614,26
+185;20/11/2026;BCO1;PAG FT A2026/436;Pagamento Águas da Fonte Serrana, S.A.;2211;Fornecedores c/c - gerais;F04;Águas da Fonte Serrana, S.A.;7636,35;
+185;20/11/2026;BCO1;PAG FT A2026/436;Pagamento Águas da Fonte Serrana, S.A.;1201;Depósitos à ordem - Banco Ondina;;;;7636,35
+186;20/11/2026;BCO1;PAG F 2026/494;Pagamento Torrefação Grão Nobre, Lda.;2211;Fornecedores c/c - gerais;F07;Torrefação Grão Nobre, Lda.;4388,39;
+186;20/11/2026;BCO1;PAG F 2026/494;Pagamento Torrefação Grão Nobre, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;4388,39
+187;20/11/2026;BCO1;PAG FT A2026/629;Pagamento AquaRegião Abastecimento, S.A.;2211;Fornecedores c/c - gerais;F12;AquaRegião Abastecimento, S.A.;135,04;
+187;20/11/2026;BCO1;PAG FT A2026/629;Pagamento AquaRegião Abastecimento, S.A.;1201;Depósitos à ordem - Banco Ondina;;;;135,04
+188;23/11/2026;VND;FT FA2026/1042;Venda a Grupo Hoteleiro Atalaia, S.A.;2111;Clientes c/c - gerais;C01;Grupo Hoteleiro Atalaia, S.A.;3889,70;
+188;23/11/2026;VND;FT FA2026/1042;Venda a Grupo Hoteleiro Atalaia, S.A.;7111;Vendas - Higiene e Limpeza;;;;2029,54
+188;23/11/2026;VND;FT FA2026/1042;Venda a Grupo Hoteleiro Atalaia, S.A.;7112;Vendas - Alimentar HORECA;;;;879,65
+188;23/11/2026;VND;FT FA2026/1042;Venda a Grupo Hoteleiro Atalaia, S.A.;721;Prestações de serviços - Manutenção;;;;330,11
+188;23/11/2026;VND;FT FA2026/1042;Venda a Grupo Hoteleiro Atalaia, S.A.;24331;IVA liquidado - taxa normal 23 %;;;;593,28
+188;23/11/2026;VND;FT FA2026/1042;Venda a Grupo Hoteleiro Atalaia, S.A.;24332;IVA liquidado - taxa intermédia 13 %;;;;32,56
+188;23/11/2026;VND;FT FA2026/1042;Venda a Grupo Hoteleiro Atalaia, S.A.;24333;IVA liquidado - taxa reduzida 6 %;;;;24,56
+188;23/11/2026;VND;FT FA2026/1042;Venda a Grupo Hoteleiro Atalaia, S.A.;611;Custo das mercadorias vendidas;;;2163,17;
+188;23/11/2026;VND;FT FA2026/1042;Venda a Grupo Hoteleiro Atalaia, S.A.;321;Mercadorias em armazém;;;;2163,17
+189;23/11/2026;CMP;FT 2026A/384;Mercadorias - Papel e descartáveis - PapelNobre Descartáveis, S.A.;321;Mercadorias em armazém;;;7216,55;
+189;23/11/2026;CMP;FT 2026A/384;Mercadorias - Papel e descartáveis - PapelNobre Descartáveis, S.A.;24321;IVA dedutível - existências;;;1659,81;
+189;23/11/2026;CMP;FT 2026A/384;Mercadorias - Papel e descartáveis - PapelNobre Descartáveis, S.A.;2211;Fornecedores c/c - gerais;F02;PapelNobre Descartáveis, S.A.;;8876,36
+190;23/11/2026;BCO1;REC FT 0919;Recebimento Colégio Pinhal Manso, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1584,30;
+190;23/11/2026;BCO1;REC FT 0919;Recebimento Colégio Pinhal Manso, Lda.;2111;Clientes c/c - gerais;C05;Colégio Pinhal Manso, Lda.;;1584,30
+191;23/11/2026;BCO1;REC FT 0999, FT 1004;Recebimento Cafetaria Ponte Nova, Unipessoal Lda.;1201;Depósitos à ordem - Banco Ondina;;;582,54;
+191;23/11/2026;BCO1;REC FT 0999, FT 1004;Recebimento Cafetaria Ponte Nova, Unipessoal Lda.;2111;Clientes c/c - gerais;C06;Cafetaria Ponte Nova, Unipessoal Lda.;;582,54
+192;23/11/2026;BCO1;REC FT 0938, FT 0945;Recebimento Pastelaria Doce Mondego, Lda.;1201;Depósitos à ordem - Banco Ondina;;;2111,33;
+192;23/11/2026;BCO1;REC FT 0938, FT 0945;Recebimento Pastelaria Doce Mondego, Lda.;2111;Clientes c/c - gerais;C07;Pastelaria Doce Mondego, Lda.;;2111,33
+193;23/11/2026;BCO1;REC FT 0952;Recebimento Padaria Trigo Dourado, Lda.;1201;Depósitos à ordem - Banco Ondina;;;880,85;
+193;23/11/2026;BCO1;REC FT 0952;Recebimento Padaria Trigo Dourado, Lda.;2111;Clientes c/c - gerais;C17;Padaria Trigo Dourado, Lda.;;880,85
+194;23/11/2026;BCO1;REC FT 0866, FT 0881, FT 0889;Recebimento Hotel Quinta das Sobreiras, Lda.;1201;Depósitos à ordem - Banco Ondina;;;6734,56;
+194;23/11/2026;BCO1;REC FT 0866, FT 0881, FT 0889;Recebimento Hotel Quinta das Sobreiras, Lda.;2111;Clientes c/c - gerais;C21;Hotel Quinta das Sobreiras, Lda.;;6734,56
+195;24/11/2026;VND;FT FA2026/1043;Venda a Grupo Hoteleiro Atalaia, S.A.;2111;Clientes c/c - gerais;C01;Grupo Hoteleiro Atalaia, S.A.;3374,78;
+195;24/11/2026;VND;FT FA2026/1043;Venda a Grupo Hoteleiro Atalaia, S.A.;7111;Vendas - Higiene e Limpeza;;;;1630,33
+195;24/11/2026;VND;FT FA2026/1043;Venda a Grupo Hoteleiro Atalaia, S.A.;7112;Vendas - Alimentar HORECA;;;;912,55
+195;24/11/2026;VND;FT FA2026/1043;Venda a Grupo Hoteleiro Atalaia, S.A.;721;Prestações de serviços - Manutenção;;;;286,18
+195;24/11/2026;VND;FT FA2026/1043;Venda a Grupo Hoteleiro Atalaia, S.A.;24331;IVA liquidado - taxa normal 23 %;;;;479,44
+195;24/11/2026;VND;FT FA2026/1043;Venda a Grupo Hoteleiro Atalaia, S.A.;24332;IVA liquidado - taxa intermédia 13 %;;;;40,14
+195;24/11/2026;VND;FT FA2026/1043;Venda a Grupo Hoteleiro Atalaia, S.A.;24333;IVA liquidado - taxa reduzida 6 %;;;;26,14
+195;24/11/2026;VND;FT FA2026/1043;Venda a Grupo Hoteleiro Atalaia, S.A.;611;Custo das mercadorias vendidas;;;1903,56;
+195;24/11/2026;VND;FT FA2026/1043;Venda a Grupo Hoteleiro Atalaia, S.A.;321;Mercadorias em armazém;;;;1903,56
+196;24/11/2026;VND;FT FA2026/1044;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;2111;Clientes c/c - gerais;C06;Cafetaria Ponte Nova, Unipessoal Lda.;246,05;
+196;24/11/2026;VND;FT FA2026/1044;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;7111;Vendas - Higiene e Limpeza;;;;62,73
+196;24/11/2026;VND;FT FA2026/1044;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;7112;Vendas - Alimentar HORECA;;;;145,66
+196;24/11/2026;VND;FT FA2026/1044;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24331;IVA liquidado - taxa normal 23 %;;;;32,58
+196;24/11/2026;VND;FT FA2026/1044;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;1,99
+196;24/11/2026;VND;FT FA2026/1044;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;3,09
+196;24/11/2026;VND;FT FA2026/1044;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;611;Custo das mercadorias vendidas;;;141,40;
+196;24/11/2026;VND;FT FA2026/1044;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;321;Mercadorias em armazém;;;;141,40
+197;24/11/2026;VND;FT FA2026/1045;Venda a Pastelaria Doce Mondego, Lda.;2111;Clientes c/c - gerais;C07;Pastelaria Doce Mondego, Lda.;877,76;
+197;24/11/2026;VND;FT FA2026/1045;Venda a Pastelaria Doce Mondego, Lda.;7111;Vendas - Higiene e Limpeza;;;;195,68
+197;24/11/2026;VND;FT FA2026/1045;Venda a Pastelaria Doce Mondego, Lda.;7112;Vendas - Alimentar HORECA;;;;555,17
+197;24/11/2026;VND;FT FA2026/1045;Venda a Pastelaria Doce Mondego, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;108,08
+197;24/11/2026;VND;FT FA2026/1045;Venda a Pastelaria Doce Mondego, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;3,67
+197;24/11/2026;VND;FT FA2026/1045;Venda a Pastelaria Doce Mondego, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;15,16
+197;24/11/2026;VND;FT FA2026/1045;Venda a Pastelaria Doce Mondego, Lda.;611;Custo das mercadorias vendidas;;;513,71;
+197;24/11/2026;VND;FT FA2026/1045;Venda a Pastelaria Doce Mondego, Lda.;321;Mercadorias em armazém;;;;513,71
+198;24/11/2026;VND;FT FA2026/1046;Venda a Refeitório Industrial Metalis, Lda.;2111;Clientes c/c - gerais;C15;Refeitório Industrial Metalis, Lda.;2948,00;
+198;24/11/2026;VND;FT FA2026/1046;Venda a Refeitório Industrial Metalis, Lda.;7111;Vendas - Higiene e Limpeza;;;;939,44
+198;24/11/2026;VND;FT FA2026/1046;Venda a Refeitório Industrial Metalis, Lda.;7112;Vendas - Alimentar HORECA;;;;1691,03
+198;24/11/2026;VND;FT FA2026/1046;Venda a Refeitório Industrial Metalis, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;216,07
+198;24/11/2026;VND;FT FA2026/1046;Venda a Refeitório Industrial Metalis, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;101,46
+198;24/11/2026;VND;FT FA2026/1046;Venda a Refeitório Industrial Metalis, Lda.;611;Custo das mercadorias vendidas;;;2067,55;
+198;24/11/2026;VND;FT FA2026/1046;Venda a Refeitório Industrial Metalis, Lda.;321;Mercadorias em armazém;;;;2067,55
+199;24/11/2026;VND;FT FA2026/1047;Venda a Padaria Trigo Dourado, Lda.;2111;Clientes c/c - gerais;C17;Padaria Trigo Dourado, Lda.;798,44;
+199;24/11/2026;VND;FT FA2026/1047;Venda a Padaria Trigo Dourado, Lda.;7111;Vendas - Higiene e Limpeza;;;;201,01
+199;24/11/2026;VND;FT FA2026/1047;Venda a Padaria Trigo Dourado, Lda.;7112;Vendas - Alimentar HORECA;;;;481,47
+199;24/11/2026;VND;FT FA2026/1047;Venda a Padaria Trigo Dourado, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;98,00
+199;24/11/2026;VND;FT FA2026/1047;Venda a Padaria Trigo Dourado, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;4,78
+199;24/11/2026;VND;FT FA2026/1047;Venda a Padaria Trigo Dourado, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;13,18
+199;24/11/2026;VND;FT FA2026/1047;Venda a Padaria Trigo Dourado, Lda.;611;Custo das mercadorias vendidas;;;468,51;
+199;24/11/2026;VND;FT FA2026/1047;Venda a Padaria Trigo Dourado, Lda.;321;Mercadorias em armazém;;;;468,51
+200;24/11/2026;VND;FT FA2026/1048;Venda a Restaurante Maré Viva, Lda.;2111;Clientes c/c - gerais;C18;Restaurante Maré Viva, Lda.;1095,24;
+200;24/11/2026;VND;FT FA2026/1048;Venda a Restaurante Maré Viva, Lda.;7111;Vendas - Higiene e Limpeza;;;;385,53
+200;24/11/2026;VND;FT FA2026/1048;Venda a Restaurante Maré Viva, Lda.;7112;Vendas - Alimentar HORECA;;;;557,00
+200;24/11/2026;VND;FT FA2026/1048;Venda a Restaurante Maré Viva, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;114,97
+200;24/11/2026;VND;FT FA2026/1048;Venda a Restaurante Maré Viva, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;20,76
+200;24/11/2026;VND;FT FA2026/1048;Venda a Restaurante Maré Viva, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;16,98
+200;24/11/2026;VND;FT FA2026/1048;Venda a Restaurante Maré Viva, Lda.;611;Custo das mercadorias vendidas;;;647,82;
+200;24/11/2026;VND;FT FA2026/1048;Venda a Restaurante Maré Viva, Lda.;321;Mercadorias em armazém;;;;647,82
+201;24/11/2026;VND;FT FA2026/1049;Venda a Snack-Bar O Petisco, Unipessoal Lda.;2111;Clientes c/c - gerais;C22;Snack-Bar O Petisco, Unipessoal Lda.;563,58;
+201;24/11/2026;VND;FT FA2026/1049;Venda a Snack-Bar O Petisco, Unipessoal Lda.;7111;Vendas - Higiene e Limpeza;;;;140,26
+201;24/11/2026;VND;FT FA2026/1049;Venda a Snack-Bar O Petisco, Unipessoal Lda.;7112;Vendas - Alimentar HORECA;;;;344,87
+201;24/11/2026;VND;FT FA2026/1049;Venda a Snack-Bar O Petisco, Unipessoal Lda.;24331;IVA liquidado - taxa normal 23 %;;;;63,63
+201;24/11/2026;VND;FT FA2026/1049;Venda a Snack-Bar O Petisco, Unipessoal Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;4,30
+201;24/11/2026;VND;FT FA2026/1049;Venda a Snack-Bar O Petisco, Unipessoal Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;10,52
+201;24/11/2026;VND;FT FA2026/1049;Venda a Snack-Bar O Petisco, Unipessoal Lda.;611;Custo das mercadorias vendidas;;;335,16;
+201;24/11/2026;VND;FT FA2026/1049;Venda a Snack-Bar O Petisco, Unipessoal Lda.;321;Mercadorias em armazém;;;;335,16
+202;24/11/2026;VND;FT FA2026/1050;Venda a Lavandaria Bolha Branca, Lda.;2111;Clientes c/c - gerais;C23;Lavandaria Bolha Branca, Lda.;1243,15;
+202;24/11/2026;VND;FT FA2026/1050;Venda a Lavandaria Bolha Branca, Lda.;7111;Vendas - Higiene e Limpeza;;;;936,68
+202;24/11/2026;VND;FT FA2026/1050;Venda a Lavandaria Bolha Branca, Lda.;721;Prestações de serviços - Manutenção;;;;74,01
+202;24/11/2026;VND;FT FA2026/1050;Venda a Lavandaria Bolha Branca, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;232,46
+202;24/11/2026;VND;FT FA2026/1050;Venda a Lavandaria Bolha Branca, Lda.;611;Custo das mercadorias vendidas;;;569,15;
+202;24/11/2026;VND;FT FA2026/1050;Venda a Lavandaria Bolha Branca, Lda.;321;Mercadorias em armazém;;;;569,15
+203;24/11/2026;CMP;FT 2026A/389;Mercadorias - Papel e descartáveis - PapelNobre Descartáveis, S.A.;321;Mercadorias em armazém;;;5215,69;
+203;24/11/2026;CMP;FT 2026A/389;Mercadorias - Papel e descartáveis - PapelNobre Descartáveis, S.A.;24321;IVA dedutível - existências;;;1199,61;
+203;24/11/2026;CMP;FT 2026A/389;Mercadorias - Papel e descartáveis - PapelNobre Descartáveis, S.A.;2211;Fornecedores c/c - gerais;F02;PapelNobre Descartáveis, S.A.;;6415,30
+204;24/11/2026;BCO1;REC FT 0841;Recebimento Hotel Termal Ribeira Fria, S.A.;1201;Depósitos à ordem - Banco Ondina;;;3361,32;
+204;24/11/2026;BCO1;REC FT 0841;Recebimento Hotel Termal Ribeira Fria, S.A.;2111;Clientes c/c - gerais;C14;Hotel Termal Ribeira Fria, S.A.;;3361,32
+205;24/11/2026;BCO1;REC FT 0908;Recebimento Alojamento Casa do Largo, Lda.;1201;Depósitos à ordem - Banco Ondina;;;942,89;
+205;24/11/2026;BCO1;REC FT 0908;Recebimento Alojamento Casa do Largo, Lda.;2111;Clientes c/c - gerais;C24;Alojamento Casa do Largo, Lda.;;942,89
+206;24/11/2026;BCO1;FS cartão;Estacionamento reunião em Coimbra - Parque de estacionamento (fatura simplificada);6251;Deslocações e estadas;;;11,50;
+206;24/11/2026;BCO1;FS cartão;Estacionamento reunião em Coimbra - Parque de estacionamento (fatura simplificada);1201;Depósitos à ordem - Banco Ondina;;;;11,50
+207;25/11/2026;VND;FT FA2026/1051;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;2111;Clientes c/c - gerais;C06;Cafetaria Ponte Nova, Unipessoal Lda.;247,87;
+207;25/11/2026;VND;FT FA2026/1051;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;7111;Vendas - Higiene e Limpeza;;;;66,09
+207;25/11/2026;VND;FT FA2026/1051;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;7112;Vendas - Alimentar HORECA;;;;144,55
+207;25/11/2026;VND;FT FA2026/1051;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24331;IVA liquidado - taxa normal 23 %;;;;32,19
+207;25/11/2026;VND;FT FA2026/1051;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;1,48
+207;25/11/2026;VND;FT FA2026/1051;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;3,56
+207;25/11/2026;VND;FT FA2026/1051;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;611;Custo das mercadorias vendidas;;;142,82;
+207;25/11/2026;VND;FT FA2026/1051;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;321;Mercadorias em armazém;;;;142,82
+208;25/11/2026;VND;FT FA2026/1052;Venda a Lar Residencial Vale Sereno, IPSS;2111;Clientes c/c - gerais;C08;Lar Residencial Vale Sereno, IPSS;2613,59;
+208;25/11/2026;VND;FT FA2026/1052;Venda a Lar Residencial Vale Sereno, IPSS;7111;Vendas - Higiene e Limpeza;;;;1575,60
+208;25/11/2026;VND;FT FA2026/1052;Venda a Lar Residencial Vale Sereno, IPSS;7112;Vendas - Alimentar HORECA;;;;637,36
+208;25/11/2026;VND;FT FA2026/1052;Venda a Lar Residencial Vale Sereno, IPSS;24331;IVA liquidado - taxa normal 23 %;;;;362,39
+208;25/11/2026;VND;FT FA2026/1052;Venda a Lar Residencial Vale Sereno, IPSS;24333;IVA liquidado - taxa reduzida 6 %;;;;38,24
+208;25/11/2026;VND;FT FA2026/1052;Venda a Lar Residencial Vale Sereno, IPSS;611;Custo das mercadorias vendidas;;;1475,65;
+208;25/11/2026;VND;FT FA2026/1052;Venda a Lar Residencial Vale Sereno, IPSS;321;Mercadorias em armazém;;;;1475,65
+209;25/11/2026;VND;FT FA2026/1053;Venda a Hotel Quinta das Sobreiras, Lda.;2111;Clientes c/c - gerais;C21;Hotel Quinta das Sobreiras, Lda.;2599,21;
+209;25/11/2026;VND;FT FA2026/1053;Venda a Hotel Quinta das Sobreiras, Lda.;7111;Vendas - Higiene e Limpeza;;;;1274,97
+209;25/11/2026;VND;FT FA2026/1053;Venda a Hotel Quinta das Sobreiras, Lda.;7112;Vendas - Alimentar HORECA;;;;622,66
+209;25/11/2026;VND;FT FA2026/1053;Venda a Hotel Quinta das Sobreiras, Lda.;721;Prestações de serviços - Manutenção;;;;273,44
+209;25/11/2026;VND;FT FA2026/1053;Venda a Hotel Quinta das Sobreiras, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;387,51
+209;25/11/2026;VND;FT FA2026/1053;Venda a Hotel Quinta das Sobreiras, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;21,28
+209;25/11/2026;VND;FT FA2026/1053;Venda a Hotel Quinta das Sobreiras, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;19,35
+209;25/11/2026;VND;FT FA2026/1053;Venda a Hotel Quinta das Sobreiras, Lda.;611;Custo das mercadorias vendidas;;;1245,40;
+209;25/11/2026;VND;FT FA2026/1053;Venda a Hotel Quinta das Sobreiras, Lda.;321;Mercadorias em armazém;;;;1245,40
+210;25/11/2026;CMP;FAC 2026/313;Mercadorias - Químicos de limpeza profissional - Químicos Ferreira & Filhos, Lda.;321;Mercadorias em armazém;;;8010,94;
+210;25/11/2026;CMP;FAC 2026/313;Mercadorias - Químicos de limpeza profissional - Químicos Ferreira & Filhos, Lda.;24321;IVA dedutível - existências;;;1842,52;
+210;25/11/2026;CMP;FAC 2026/313;Mercadorias - Químicos de limpeza profissional - Químicos Ferreira & Filhos, Lda.;2211;Fornecedores c/c - gerais;F01;Químicos Ferreira & Filhos, Lda.;;9853,46
+211;25/11/2026;CMP;F 2026/387;Mercadorias - Higiene pessoal e consumíveis de doseadores - Dosiquímica Portugal, Lda.;321;Mercadorias em armazém;;;3788,53;
+211;25/11/2026;CMP;F 2026/387;Mercadorias - Higiene pessoal e consumíveis de doseadores - Dosiquímica Portugal, Lda.;24321;IVA dedutível - existências;;;871,36;
+211;25/11/2026;CMP;F 2026/387;Mercadorias - Higiene pessoal e consumíveis de doseadores - Dosiquímica Portugal, Lda.;2211;Fornecedores c/c - gerais;F03;Dosiquímica Portugal, Lda.;;4659,89
+212;25/11/2026;BCO1;REC FT 0768, FT 0771, FT 0776, FT 0782, FT 0789;Recebimento Grupo Hoteleiro Atalaia, S.A.;1201;Depósitos à ordem - Banco Ondina;;;23767,59;
+212;25/11/2026;BCO1;REC FT 0768, FT 0771, FT 0776, FT 0782, FT 0789;Recebimento Grupo Hoteleiro Atalaia, S.A.;2111;Clientes c/c - gerais;C01;Grupo Hoteleiro Atalaia, S.A.;;23767,59
+213;25/11/2026;BCO1;REC FT 0936;Recebimento Hotel Miradouro do Lis, Lda.;1201;Depósitos à ordem - Banco Ondina;;;2179,53;
+213;25/11/2026;BCO1;REC FT 0936;Recebimento Hotel Miradouro do Lis, Lda.;2111;Clientes c/c - gerais;C02;Hotel Miradouro do Lis, Lda.;;2179,53
+214;25/11/2026;BCO1;DP IVA 2026/09;Pagamento IVA de setembro de 2026;2436;IVA a pagar;;;11898,07;
+214;25/11/2026;BCO1;DP IVA 2026/09;Pagamento IVA de setembro de 2026;1201;Depósitos à ordem - Banco Ondina;;;;11898,07
+215;25/11/2026;BCO2;AV EMP 0098123;Prestação n.º 11 do empréstimo bancário (capital, juros e IS);2511;Financiamentos obtidos - empréstimo bancário;;;2500,00;
+215;25/11/2026;BCO2;AV EMP 0098123;Prestação n.º 11 do empréstimo bancário (capital, juros e IS);6911;Juros de financiamentos obtidos;;;437,50;
+215;25/11/2026;BCO2;AV EMP 0098123;Prestação n.º 11 do empréstimo bancário (capital, juros e IS);6812;Imposto do Selo;;;17,50;
+215;25/11/2026;BCO2;AV EMP 0098123;Prestação n.º 11 do empréstimo bancário (capital, juros e IS);1202;Depósitos à ordem - Caixa Rocio;;;;2955,00
+216;26/11/2026;VND;FT FA2026/1054;Venda a Grupo Hoteleiro Atalaia, S.A.;2111;Clientes c/c - gerais;C01;Grupo Hoteleiro Atalaia, S.A.;4244,11;
+216;26/11/2026;VND;FT FA2026/1054;Venda a Grupo Hoteleiro Atalaia, S.A.;7111;Vendas - Higiene e Limpeza;;;;2011,38
+216;26/11/2026;VND;FT FA2026/1054;Venda a Grupo Hoteleiro Atalaia, S.A.;7112;Vendas - Alimentar HORECA;;;;1110,70
+216;26/11/2026;VND;FT FA2026/1054;Venda a Grupo Hoteleiro Atalaia, S.A.;721;Prestações de serviços - Manutenção;;;;434,31
+216;26/11/2026;VND;FT FA2026/1054;Venda a Grupo Hoteleiro Atalaia, S.A.;24331;IVA liquidado - taxa normal 23 %;;;;610,67
+216;26/11/2026;VND;FT FA2026/1054;Venda a Grupo Hoteleiro Atalaia, S.A.;24332;IVA liquidado - taxa intermédia 13 %;;;;42,66
+216;26/11/2026;VND;FT FA2026/1054;Venda a Grupo Hoteleiro Atalaia, S.A.;24333;IVA liquidado - taxa reduzida 6 %;;;;34,39
+216;26/11/2026;VND;FT FA2026/1054;Venda a Grupo Hoteleiro Atalaia, S.A.;611;Custo das mercadorias vendidas;;;2336,48;
+216;26/11/2026;VND;FT FA2026/1054;Venda a Grupo Hoteleiro Atalaia, S.A.;321;Mercadorias em armazém;;;;2336,48
+217;26/11/2026;VND;FT FA2026/1055;Venda a Lar Residencial Vale Sereno, IPSS;2111;Clientes c/c - gerais;C08;Lar Residencial Vale Sereno, IPSS;2456,04;
+217;26/11/2026;VND;FT FA2026/1055;Venda a Lar Residencial Vale Sereno, IPSS;7111;Vendas - Higiene e Limpeza;;;;1378,60
+217;26/11/2026;VND;FT FA2026/1055;Venda a Lar Residencial Vale Sereno, IPSS;7112;Vendas - Alimentar HORECA;;;;717,32
+217;26/11/2026;VND;FT FA2026/1055;Venda a Lar Residencial Vale Sereno, IPSS;24331;IVA liquidado - taxa normal 23 %;;;;317,08
+217;26/11/2026;VND;FT FA2026/1055;Venda a Lar Residencial Vale Sereno, IPSS;24333;IVA liquidado - taxa reduzida 6 %;;;;43,04
+217;26/11/2026;VND;FT FA2026/1055;Venda a Lar Residencial Vale Sereno, IPSS;611;Custo das mercadorias vendidas;;;1416,79;
+217;26/11/2026;VND;FT FA2026/1055;Venda a Lar Residencial Vale Sereno, IPSS;321;Mercadorias em armazém;;;;1416,79
+218;26/11/2026;VND;FT FA2026/1056;Venda a Bar Esplanada do Cais, Lda.;2111;Clientes c/c - gerais;C09;Bar Esplanada do Cais, Lda.;910,87;
+218;26/11/2026;VND;FT FA2026/1056;Venda a Bar Esplanada do Cais, Lda.;7111;Vendas - Higiene e Limpeza;;;;218,32
+218;26/11/2026;VND;FT FA2026/1056;Venda a Bar Esplanada do Cais, Lda.;7112;Vendas - Alimentar HORECA;;;;555,43
+218;26/11/2026;VND;FT FA2026/1056;Venda a Bar Esplanada do Cais, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;118,92
+218;26/11/2026;VND;FT FA2026/1056;Venda a Bar Esplanada do Cais, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;5,19
+218;26/11/2026;VND;FT FA2026/1056;Venda a Bar Esplanada do Cais, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;13,01
+218;26/11/2026;VND;FT FA2026/1056;Venda a Bar Esplanada do Cais, Lda.;611;Custo das mercadorias vendidas;;;525,88;
+218;26/11/2026;VND;FT FA2026/1056;Venda a Bar Esplanada do Cais, Lda.;321;Mercadorias em armazém;;;;525,88
+219;26/11/2026;VND;FT FA2026/1057;Venda a Nortelógica Escritórios, Lda.;2111;Clientes c/c - gerais;C10;Nortelógica Escritórios, Lda.;1374,87;
+219;26/11/2026;VND;FT FA2026/1057;Venda a Nortelógica Escritórios, Lda.;7111;Vendas - Higiene e Limpeza;;;;1117,78
+219;26/11/2026;VND;FT FA2026/1057;Venda a Nortelógica Escritórios, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;257,09
+219;26/11/2026;VND;FT FA2026/1057;Venda a Nortelógica Escritórios, Lda.;611;Custo das mercadorias vendidas;;;696,97;
+219;26/11/2026;VND;FT FA2026/1057;Venda a Nortelógica Escritórios, Lda.;321;Mercadorias em armazém;;;;696,97
+220;26/11/2026;VND;FT FA2026/1058;Venda a Hostel Rota do Atlântico, Lda.;2111;Clientes c/c - gerais;C12;Hostel Rota do Atlântico, Lda.;1203,52;
+220;26/11/2026;VND;FT FA2026/1058;Venda a Hostel Rota do Atlântico, Lda.;7111;Vendas - Higiene e Limpeza;;;;597,48
+220;26/11/2026;VND;FT FA2026/1058;Venda a Hostel Rota do Atlântico, Lda.;7112;Vendas - Alimentar HORECA;;;;275,12
+220;26/11/2026;VND;FT FA2026/1058;Venda a Hostel Rota do Atlântico, Lda.;721;Prestações de serviços - Manutenção;;;;131,63
+220;26/11/2026;VND;FT FA2026/1058;Venda a Hostel Rota do Atlântico, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;178,68
+220;26/11/2026;VND;FT FA2026/1058;Venda a Hostel Rota do Atlântico, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;12,94
+220;26/11/2026;VND;FT FA2026/1058;Venda a Hostel Rota do Atlântico, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;7,67
+220;26/11/2026;VND;FT FA2026/1058;Venda a Hostel Rota do Atlântico, Lda.;611;Custo das mercadorias vendidas;;;568,40;
+220;26/11/2026;VND;FT FA2026/1058;Venda a Hostel Rota do Atlântico, Lda.;321;Mercadorias em armazém;;;;568,40
+221;26/11/2026;VND;FT FA2026/1059;Venda a Restaurante Brasa & Sal, Lda.;2111;Clientes c/c - gerais;C13;Restaurante Brasa & Sal, Lda.;1490,64;
+221;26/11/2026;VND;FT FA2026/1059;Venda a Restaurante Brasa & Sal, Lda.;7111;Vendas - Higiene e Limpeza;;;;495,07
+221;26/11/2026;VND;FT FA2026/1059;Venda a Restaurante Brasa & Sal, Lda.;7112;Vendas - Alimentar HORECA;;;;786,60
+221;26/11/2026;VND;FT FA2026/1059;Venda a Restaurante Brasa & Sal, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;152,08
+221;26/11/2026;VND;FT FA2026/1059;Venda a Restaurante Brasa & Sal, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;36,52
+221;26/11/2026;VND;FT FA2026/1059;Venda a Restaurante Brasa & Sal, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;20,37
+221;26/11/2026;VND;FT FA2026/1059;Venda a Restaurante Brasa & Sal, Lda.;611;Custo das mercadorias vendidas;;;879,93;
+221;26/11/2026;VND;FT FA2026/1059;Venda a Restaurante Brasa & Sal, Lda.;321;Mercadorias em armazém;;;;879,93
+222;26/11/2026;VND;FT FA2026/1060;Venda a Padaria Trigo Dourado, Lda.;2111;Clientes c/c - gerais;C17;Padaria Trigo Dourado, Lda.;970,39;
+222;26/11/2026;VND;FT FA2026/1060;Venda a Padaria Trigo Dourado, Lda.;7111;Vendas - Higiene e Limpeza;;;;224,51
+222;26/11/2026;VND;FT FA2026/1060;Venda a Padaria Trigo Dourado, Lda.;7112;Vendas - Alimentar HORECA;;;;605,10
+222;26/11/2026;VND;FT FA2026/1060;Venda a Padaria Trigo Dourado, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;119,12
+222;26/11/2026;VND;FT FA2026/1060;Venda a Padaria Trigo Dourado, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;5,49
+222;26/11/2026;VND;FT FA2026/1060;Venda a Padaria Trigo Dourado, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;16,17
+222;26/11/2026;VND;FT FA2026/1060;Venda a Padaria Trigo Dourado, Lda.;611;Custo das mercadorias vendidas;;;566,86;
+222;26/11/2026;VND;FT FA2026/1060;Venda a Padaria Trigo Dourado, Lda.;321;Mercadorias em armazém;;;;566,86
+223;26/11/2026;VND;FT FA2026/1061;Venda a Clínica Veterinária Quatro Patas, Lda.;2111;Clientes c/c - gerais;C19;Clínica Veterinária Quatro Patas, Lda.;1680,82;
+223;26/11/2026;VND;FT FA2026/1061;Venda a Clínica Veterinária Quatro Patas, Lda.;7111;Vendas - Higiene e Limpeza;;;;1064,49
+223;26/11/2026;VND;FT FA2026/1061;Venda a Clínica Veterinária Quatro Patas, Lda.;721;Prestações de serviços - Manutenção;;;;302,03
+223;26/11/2026;VND;FT FA2026/1061;Venda a Clínica Veterinária Quatro Patas, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;314,30
+223;26/11/2026;VND;FT FA2026/1061;Venda a Clínica Veterinária Quatro Patas, Lda.;611;Custo das mercadorias vendidas;;;659,06;
+223;26/11/2026;VND;FT FA2026/1061;Venda a Clínica Veterinária Quatro Patas, Lda.;321;Mercadorias em armazém;;;;659,06
+224;26/11/2026;CMP;FT 2026A/1004;Computador portátil para a área financeira (n.º série PX7-2291) - Bit&Byte Informática, Lda.;6233;Material de escritório;;;1150,00;
+224;26/11/2026;CMP;FT 2026A/1004;Computador portátil para a área financeira (n.º série PX7-2291) - Bit&Byte Informática, Lda.;24323;IVA dedutível - outros bens e serviços;;;264,50;
+224;26/11/2026;CMP;FT 2026A/1004;Computador portátil para a área financeira (n.º série PX7-2291) - Bit&Byte Informática, Lda.;2211;Fornecedores c/c - gerais;F22;Bit&Byte Informática, Lda.;;1414,50
+225;26/11/2026;BCO1;REC FT 0922;Recebimento Restaurante Brasa & Sal, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1727,88;
+225;26/11/2026;BCO1;REC FT 0922;Recebimento Restaurante Brasa & Sal, Lda.;2111;Clientes c/c - gerais;C13;Restaurante Brasa & Sal, Lda.;;1727,88
+226;26/11/2026;BCO1;REC FT 0856;Recebimento Hotel Termal Ribeira Fria, S.A.;1201;Depósitos à ordem - Banco Ondina;;;3234,19;
+226;26/11/2026;BCO1;REC FT 0856;Recebimento Hotel Termal Ribeira Fria, S.A.;2111;Clientes c/c - gerais;C14;Hotel Termal Ribeira Fria, S.A.;;3234,19
+227;26/11/2026;BCO1;REC FT 0986;Recebimento Snack-Bar O Petisco, Unipessoal Lda.;1201;Depósitos à ordem - Banco Ondina;;;597,01;
+227;26/11/2026;BCO1;REC FT 0986;Recebimento Snack-Bar O Petisco, Unipessoal Lda.;2111;Clientes c/c - gerais;C22;Snack-Bar O Petisco, Unipessoal Lda.;;597,01
+228;26/11/2026;BCO1;PAG FT 2026A/1004;Pagamento Bit&Byte Informática, Lda.;2211;Fornecedores c/c - gerais;F22;Bit&Byte Informática, Lda.;1414,50;
+228;26/11/2026;BCO1;PAG FT 2026A/1004;Pagamento Bit&Byte Informática, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;1414,50
+229;26/11/2026;BCO1;TRF INT;Transferência interna Banco Ondina para Caixa Rocio;1202;Depósitos à ordem - Caixa Rocio;;;20000,00;
+229;26/11/2026;BCO1;TRF INT;Transferência interna Banco Ondina para Caixa Rocio;1201;Depósitos à ordem - Banco Ondina;;;;20000,00
+230;27/11/2026;VND;FT FA2026/1062;Venda a Nortelógica Escritórios, Lda.;2111;Clientes c/c - gerais;C10;Nortelógica Escritórios, Lda.;1907,64;
+230;27/11/2026;VND;FT FA2026/1062;Venda a Nortelógica Escritórios, Lda.;7111;Vendas - Higiene e Limpeza;;;;1550,93
+230;27/11/2026;VND;FT FA2026/1062;Venda a Nortelógica Escritórios, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;356,71
+230;27/11/2026;VND;FT FA2026/1062;Venda a Nortelógica Escritórios, Lda.;611;Custo das mercadorias vendidas;;;967,52;
+230;27/11/2026;VND;FT FA2026/1062;Venda a Nortelógica Escritórios, Lda.;321;Mercadorias em armazém;;;;967,52
+231;27/11/2026;BCO1;PAG FT 2026A/369;Pagamento PapelNobre Descartáveis, S.A.;2211;Fornecedores c/c - gerais;F02;PapelNobre Descartáveis, S.A.;7725,25;
+231;27/11/2026;BCO1;PAG FT 2026A/369;Pagamento PapelNobre Descartáveis, S.A.;1201;Depósitos à ordem - Banco Ondina;;;;7725,25
+232;27/11/2026;BCO1;PAG FAC 2026/374, FAC 2026/377;Pagamento Conservas Mar Salgado, Lda.;2211;Fornecedores c/c - gerais;F05;Conservas Mar Salgado, Lda.;13387,34;
+232;27/11/2026;BCO1;PAG FAC 2026/374, FAC 2026/377;Pagamento Conservas Mar Salgado, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;13387,34
+233;27/11/2026;BCO1;CHQ 0004587;Pagamento Torrefação Grão Nobre, Lda. - cheque n.º 0004587;2211;Fornecedores c/c - gerais;F07;Torrefação Grão Nobre, Lda.;3873,64;
+233;27/11/2026;BCO1;CHQ 0004587;Pagamento Torrefação Grão Nobre, Lda. - cheque n.º 0004587;1201;Depósitos à ordem - Banco Ondina;;;;3873,64
+234;27/11/2026;BCO1;PAG FT A2026/482;Pagamento Equipotec Máquinas Hotelaria, Lda.;2211;Fornecedores c/c - gerais;F08;Equipotec Máquinas Hotelaria, Lda.;7078,24;
+234;27/11/2026;BCO1;PAG FT A2026/482;Pagamento Equipotec Máquinas Hotelaria, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;7078,24
+235;27/11/2026;BCO1;PAG FT 2026A/526;Pagamento Técnicos Associados Frio e Calor, Lda.;2211;Fornecedores c/c - gerais;F10;Técnicos Associados Frio e Calor, Lda.;4149,93;
+235;27/11/2026;BCO1;PAG FT 2026A/526;Pagamento Técnicos Associados Frio e Calor, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;4149,93
+236;27/11/2026;BCO1;PAG F 2026/579;Pagamento Energia Lumiar, S.A.;2211;Fornecedores c/c - gerais;F11;Energia Lumiar, S.A.;1094,70;
+236;27/11/2026;BCO1;PAG F 2026/579;Pagamento Energia Lumiar, S.A.;1201;Depósitos à ordem - Banco Ondina;;;;1094,70
+237;27/11/2026;BCO1;PAG FT A2026/881;Pagamento Oficina Auto Rodas do Lis, Lda.;2211;Fornecedores c/c - gerais;F20;Oficina Auto Rodas do Lis, Lda.;2287,80;
+237;27/11/2026;BCO1;PAG FT A2026/881;Pagamento Oficina Auto Rodas do Lis, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;2287,80
+238;27/11/2026;BCO1;PAG F 2026/1043;Pagamento Expresso Centro Transportes, Lda.;2211;Fornecedores c/c - gerais;F23;Expresso Centro Transportes, Lda.;569,49;
+238;27/11/2026;BCO1;PAG F 2026/1043;Pagamento Expresso Centro Transportes, Lda.;1201;Depósitos à ordem - Banco Ondina;;;;569,49
+239;27/11/2026;BCO2;PAG VENC 11/2026;Pagamento de vencimentos de novembro (12 transferências);2311;Remunerações a pagar - órgãos sociais;;;3779,00;
+239;27/11/2026;BCO2;PAG VENC 11/2026;Pagamento de vencimentos de novembro (12 transferências);2312;Remunerações a pagar - pessoal;;;11690,20;
+239;27/11/2026;BCO2;PAG VENC 11/2026;Pagamento de vencimentos de novembro (12 transferências);1202;Depósitos à ordem - Caixa Rocio;;;;15469,20
+240;27/11/2026;BCO2;CR 11/2026;Carregamento cartões refeição novembro (12 x 21 dias);632;Remunerações do pessoal;;;2419,20;
+240;27/11/2026;BCO2;CR 11/2026;Carregamento cartões refeição novembro (12 x 21 dias);1202;Depósitos à ordem - Caixa Rocio;;;;2419,20
+241;27/11/2026;SAL;PROC 11/2026;Processamento de vencimentos de novembro;631;Remunerações dos órgãos sociais;;;5600,00;
+241;27/11/2026;SAL;PROC 11/2026;Processamento de vencimentos de novembro;632;Remunerações do pessoal;;;14270,00;
+241;27/11/2026;SAL;PROC 11/2026;Processamento de vencimentos de novembro;635;Encargos sobre remunerações;;;4525,93;
+241;27/11/2026;SAL;PROC 11/2026;Processamento de vencimentos de novembro;2311;Remunerações a pagar - órgãos sociais;;;;3779,00
+241;27/11/2026;SAL;PROC 11/2026;Processamento de vencimentos de novembro;2312;Remunerações a pagar - pessoal;;;;11690,20
+241;27/11/2026;SAL;PROC 11/2026;Processamento de vencimentos de novembro;242;Retenção de impostos sobre rendimentos (IRS);;;;2215,10
+241;27/11/2026;SAL;PROC 11/2026;Processamento de vencimentos de novembro;245;Contribuições para a Segurança Social;;;;6711,63
+242;30/11/2026;OPD;DIF ERP 11/2026;Reconhecimento mensal da subscrição ERP 2026 (1/12);6221;Trabalhos especializados;;;240,00;
+242;30/11/2026;OPD;DIF ERP 11/2026;Reconhecimento mensal da subscrição ERP 2026 (1/12);281;Gastos a reconhecer;;;;240,00
+243;30/11/2026;OPD;DEP 11/2026;Depreciações de novembro;642;Depreciações de ativos fixos tangíveis;;;2328,88;
+243;30/11/2026;OPD;DEP 11/2026;Depreciações de novembro;4383;Depreciações acumuladas - equipamento básico;;;;518,46
+243;30/11/2026;OPD;DEP 11/2026;Depreciações de novembro;4384;Depreciações acumuladas - equipamento de transporte;;;;1529,17
+243;30/11/2026;OPD;DEP 11/2026;Depreciações de novembro;4385;Depreciações acumuladas - equipamento administrativo;;;;281,25
+244;30/11/2026;VND;FT FA2026/1063;Venda a Grupo Hoteleiro Atalaia, S.A.;2111;Clientes c/c - gerais;C01;Grupo Hoteleiro Atalaia, S.A.;3920,41;
+244;30/11/2026;VND;FT FA2026/1063;Venda a Grupo Hoteleiro Atalaia, S.A.;7111;Vendas - Higiene e Limpeza;;;;1844,00
+244;30/11/2026;VND;FT FA2026/1063;Venda a Grupo Hoteleiro Atalaia, S.A.;7112;Vendas - Alimentar HORECA;;;;1079,30
+244;30/11/2026;VND;FT FA2026/1063;Venda a Grupo Hoteleiro Atalaia, S.A.;721;Prestações de serviços - Manutenção;;;;360,48
+244;30/11/2026;VND;FT FA2026/1063;Venda a Grupo Hoteleiro Atalaia, S.A.;24331;IVA liquidado - taxa normal 23 %;;;;559,63
+244;30/11/2026;VND;FT FA2026/1063;Venda a Grupo Hoteleiro Atalaia, S.A.;24332;IVA liquidado - taxa intermédia 13 %;;;;48,21
+244;30/11/2026;VND;FT FA2026/1063;Venda a Grupo Hoteleiro Atalaia, S.A.;24333;IVA liquidado - taxa reduzida 6 %;;;;28,79
+244;30/11/2026;VND;FT FA2026/1063;Venda a Grupo Hoteleiro Atalaia, S.A.;611;Custo das mercadorias vendidas;;;2200,74;
+244;30/11/2026;VND;FT FA2026/1063;Venda a Grupo Hoteleiro Atalaia, S.A.;321;Mercadorias em armazém;;;;2200,74
+245;30/11/2026;VND;FT FA2026/1064;Venda a Colégio Pinhal Manso, Lda.;2111;Clientes c/c - gerais;C05;Colégio Pinhal Manso, Lda.;1382,88;
+245;30/11/2026;VND;FT FA2026/1064;Venda a Colégio Pinhal Manso, Lda.;7111;Vendas - Higiene e Limpeza;;;;481,77
+245;30/11/2026;VND;FT FA2026/1064;Venda a Colégio Pinhal Manso, Lda.;7112;Vendas - Alimentar HORECA;;;;745,57
+245;30/11/2026;VND;FT FA2026/1064;Venda a Colégio Pinhal Manso, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;110,81
+245;30/11/2026;VND;FT FA2026/1064;Venda a Colégio Pinhal Manso, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;44,73
+245;30/11/2026;VND;FT FA2026/1064;Venda a Colégio Pinhal Manso, Lda.;611;Custo das mercadorias vendidas;;;884,80;
+245;30/11/2026;VND;FT FA2026/1064;Venda a Colégio Pinhal Manso, Lda.;321;Mercadorias em armazém;;;;884,80
+246;30/11/2026;VND;FT FA2026/1065;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;2111;Clientes c/c - gerais;C06;Cafetaria Ponte Nova, Unipessoal Lda.;301,29;
+246;30/11/2026;VND;FT FA2026/1065;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;7111;Vendas - Higiene e Limpeza;;;;65,24
+246;30/11/2026;VND;FT FA2026/1065;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;7112;Vendas - Alimentar HORECA;;;;192,43
+246;30/11/2026;VND;FT FA2026/1065;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24331;IVA liquidado - taxa normal 23 %;;;;36,86
+246;30/11/2026;VND;FT FA2026/1065;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;1,69
+246;30/11/2026;VND;FT FA2026/1065;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;5,07
+246;30/11/2026;VND;FT FA2026/1065;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;611;Custo das mercadorias vendidas;;;176,08;
+246;30/11/2026;VND;FT FA2026/1065;Venda a Cafetaria Ponte Nova, Unipessoal Lda.;321;Mercadorias em armazém;;;;176,08
+247;30/11/2026;VND;FT FA2026/1066;Venda a Pastelaria Doce Mondego, Lda.;2111;Clientes c/c - gerais;C07;Pastelaria Doce Mondego, Lda.;938,42;
+247;30/11/2026;VND;FT FA2026/1066;Venda a Pastelaria Doce Mondego, Lda.;7111;Vendas - Higiene e Limpeza;;;;245,83
+247;30/11/2026;VND;FT FA2026/1066;Venda a Pastelaria Doce Mondego, Lda.;7112;Vendas - Alimentar HORECA;;;;551,88
+247;30/11/2026;VND;FT FA2026/1066;Venda a Pastelaria Doce Mondego, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;122,55
+247;30/11/2026;VND;FT FA2026/1066;Venda a Pastelaria Doce Mondego, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;4,21
+247;30/11/2026;VND;FT FA2026/1066;Venda a Pastelaria Doce Mondego, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;13,95
+247;30/11/2026;VND;FT FA2026/1066;Venda a Pastelaria Doce Mondego, Lda.;611;Custo das mercadorias vendidas;;;542,79;
+247;30/11/2026;VND;FT FA2026/1066;Venda a Pastelaria Doce Mondego, Lda.;321;Mercadorias em armazém;;;;542,79
+248;30/11/2026;VND;FT FA2026/1067;Venda a Lar Residencial Vale Sereno, IPSS;2111;Clientes c/c - gerais;C08;Lar Residencial Vale Sereno, IPSS;2618,89;
+248;30/11/2026;VND;FT FA2026/1067;Venda a Lar Residencial Vale Sereno, IPSS;7111;Vendas - Higiene e Limpeza;;;;1474,56
+248;30/11/2026;VND;FT FA2026/1067;Venda a Lar Residencial Vale Sereno, IPSS;7112;Vendas - Alimentar HORECA;;;;759,60
+248;30/11/2026;VND;FT FA2026/1067;Venda a Lar Residencial Vale Sereno, IPSS;24331;IVA liquidado - taxa normal 23 %;;;;339,15
+248;30/11/2026;VND;FT FA2026/1067;Venda a Lar Residencial Vale Sereno, IPSS;24333;IVA liquidado - taxa reduzida 6 %;;;;45,58
+248;30/11/2026;VND;FT FA2026/1067;Venda a Lar Residencial Vale Sereno, IPSS;611;Custo das mercadorias vendidas;;;1494,53;
+248;30/11/2026;VND;FT FA2026/1067;Venda a Lar Residencial Vale Sereno, IPSS;321;Mercadorias em armazém;;;;1494,53
+249;30/11/2026;VND;FT FA2026/1068;Venda a Refeitório Industrial Metalis, Lda.;2111;Clientes c/c - gerais;C15;Refeitório Industrial Metalis, Lda.;2838,41;
+249;30/11/2026;VND;FT FA2026/1068;Venda a Refeitório Industrial Metalis, Lda.;7111;Vendas - Higiene e Limpeza;;;;1107,58
+249;30/11/2026;VND;FT FA2026/1068;Venda a Refeitório Industrial Metalis, Lda.;7112;Vendas - Alimentar HORECA;;;;1392,54
+249;30/11/2026;VND;FT FA2026/1068;Venda a Refeitório Industrial Metalis, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;254,74
+249;30/11/2026;VND;FT FA2026/1068;Venda a Refeitório Industrial Metalis, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;83,55
+249;30/11/2026;VND;FT FA2026/1068;Venda a Refeitório Industrial Metalis, Lda.;611;Custo das mercadorias vendidas;;;1935,10;
+249;30/11/2026;VND;FT FA2026/1068;Venda a Refeitório Industrial Metalis, Lda.;321;Mercadorias em armazém;;;;1935,10
+250;30/11/2026;VND;FT FA2026/1069;Venda a Cervejaria Âncora Dourada, Lda.;2111;Clientes c/c - gerais;C25;Cervejaria Âncora Dourada, Lda.;1084,38;
+250;30/11/2026;VND;FT FA2026/1069;Venda a Cervejaria Âncora Dourada, Lda.;7111;Vendas - Higiene e Limpeza;;;;424,31
+250;30/11/2026;VND;FT FA2026/1069;Venda a Cervejaria Âncora Dourada, Lda.;7112;Vendas - Alimentar HORECA;;;;500,57
+250;30/11/2026;VND;FT FA2026/1069;Venda a Cervejaria Âncora Dourada, Lda.;24331;IVA liquidado - taxa normal 23 %;;;;121,59
+250;30/11/2026;VND;FT FA2026/1069;Venda a Cervejaria Âncora Dourada, Lda.;24332;IVA liquidado - taxa intermédia 13 %;;;;26,25
+250;30/11/2026;VND;FT FA2026/1069;Venda a Cervejaria Âncora Dourada, Lda.;24333;IVA liquidado - taxa reduzida 6 %;;;;11,66
+250;30/11/2026;VND;FT FA2026/1069;Venda a Cervejaria Âncora Dourada, Lda.;611;Custo das mercadorias vendidas;;;628,19;
+250;30/11/2026;VND;FT FA2026/1069;Venda a Cervejaria Âncora Dourada, Lda.;321;Mercadorias em armazém;;;;628,19
+251;30/11/2026;CMP;FT 2026A/529;Subcontratação de assistência técnica 11/2026 - Técnicos Associados Frio e Calor, Lda.;621;Subcontratos (assistência técnica);;;3613,56;
+251;30/11/2026;CMP;FT 2026A/529;Subcontratação de assistência técnica 11/2026 - Técnicos Associados Frio e Calor, Lda.;24323;IVA dedutível - outros bens e serviços;;;831,12;
+251;30/11/2026;CMP;FT 2026A/529;Subcontratação de assistência técnica 11/2026 - Técnicos Associados Frio e Calor, Lda.;2211;Fornecedores c/c - gerais;F10;Técnicos Associados Frio e Calor, Lda.;;4444,68
+252;30/11/2026;CMP;FT 2026A/729;Gasóleo cartão frota 11/2026 (IVA dedutível 50 %) - Combustíveis Serrano Frota, Lda.;6242;Combustíveis;;;3512,25;
+252;30/11/2026;CMP;FT 2026A/729;Gasóleo cartão frota 11/2026 (IVA dedutível 50 %) - Combustíveis Serrano Frota, Lda.;24323;IVA dedutível - outros bens e serviços;;;362,25;
+252;30/11/2026;CMP;FT 2026A/729;Gasóleo cartão frota 11/2026 (IVA dedutível 50 %) - Combustíveis Serrano Frota, Lda.;2211;Fornecedores c/c - gerais;F14;Combustíveis Serrano Frota, Lda.;;3874,50
+253;30/11/2026;CMP;F 2026/1049;Transporte de mercadorias (envios fora da zona) 11/2026 - Expresso Centro Transportes, Lda.;6253;Transportes de mercadorias;;;498,00;
+253;30/11/2026;CMP;F 2026/1049;Transporte de mercadorias (envios fora da zona) 11/2026 - Expresso Centro Transportes, Lda.;24323;IVA dedutível - outros bens e serviços;;;114,54;
+253;30/11/2026;CMP;F 2026/1049;Transporte de mercadorias (envios fora da zona) 11/2026 - Expresso Centro Transportes, Lda.;2211;Fornecedores c/c - gerais;F23;Expresso Centro Transportes, Lda.;;612,54
+254;30/11/2026;BCO1;REC FT 0953;Recebimento Pastelaria Doce Mondego, Lda.;1201;Depósitos à ordem - Banco Ondina;;;978,89;
+254;30/11/2026;BCO1;REC FT 0953;Recebimento Pastelaria Doce Mondego, Lda.;2111;Clientes c/c - gerais;C07;Pastelaria Doce Mondego, Lda.;;978,89
+255;30/11/2026;BCO1;REC FT 0970;Recebimento Nortelógica Escritórios, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1560,29;
+255;30/11/2026;BCO1;REC FT 0970;Recebimento Nortelógica Escritórios, Lda.;2111;Clientes c/c - gerais;C10;Nortelógica Escritórios, Lda.;;1560,29
+256;30/11/2026;BCO1;REC FT 0934;Recebimento Ginásio ForçaViva, Lda.;1201;Depósitos à ordem - Banco Ondina;;;979,63;
+256;30/11/2026;BCO1;REC FT 0934;Recebimento Ginásio ForçaViva, Lda.;2111;Clientes c/c - gerais;C11;Ginásio ForçaViva, Lda.;;979,63
+257;30/11/2026;BCO1;REC FT 0832;Recebimento Refeitório Industrial Metalis, Lda.;1201;Depósitos à ordem - Banco Ondina;;;3324,93;
+257;30/11/2026;BCO1;REC FT 0832;Recebimento Refeitório Industrial Metalis, Lda.;2111;Clientes c/c - gerais;C15;Refeitório Industrial Metalis, Lda.;;3324,93
+258;30/11/2026;BCO1;REC FT 0941;Recebimento Padaria Trigo Dourado, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1013,52;
+258;30/11/2026;BCO1;REC FT 0941;Recebimento Padaria Trigo Dourado, Lda.;2111;Clientes c/c - gerais;C17;Padaria Trigo Dourado, Lda.;;1013,52
+259;30/11/2026;BCO1;REC FT 0963;Recebimento Clínica Veterinária Quatro Patas, Lda.;1201;Depósitos à ordem - Banco Ondina;;;1944,93;
+259;30/11/2026;BCO1;REC FT 0963;Recebimento Clínica Veterinária Quatro Patas, Lda.;2111;Clientes c/c - gerais;C19;Clínica Veterinária Quatro Patas, Lda.;;1944,93
+260;30/11/2026;BCO1;REC FT 1011;Recebimento Centro de Estudos Saber Mais, Lda.;1201;Depósitos à ordem - Banco Ondina;;;977,31;
+260;30/11/2026;BCO1;REC FT 1011;Recebimento Centro de Estudos Saber Mais, Lda.;2111;Clientes c/c - gerais;C20;Centro de Estudos Saber Mais, Lda.;;977,31
+261;30/11/2026;BCO1;REC FT 0971;Recebimento Lavandaria Bolha Branca, Lda.;1201;Depósitos à ordem - Banco Ondina;;;2138,00;
+261;30/11/2026;BCO1;REC FT 0971;Recebimento Lavandaria Bolha Branca, Lda.;2111;Clientes c/c - gerais;C23;Lavandaria Bolha Branca, Lda.;;2138,00
+262;30/11/2026;BCO1;REC FT 0867;Recebimento Cervejaria Âncora Dourada, Lda. (pagamento parcial);1201;Depósitos à ordem - Banco Ondina;;;597,28;
+262;30/11/2026;BCO1;REC FT 0867;Recebimento Cervejaria Âncora Dourada, Lda. (pagamento parcial);2111;Clientes c/c - gerais;C25;Cervejaria Âncora Dourada, Lda.;;597,28
+263;30/11/2026;BCO1;TRF INT;Transferência interna Banco Ondina para Caixa Rocio;1202;Depósitos à ordem - Caixa Rocio;;;15000,00;
+263;30/11/2026;BCO1;TRF INT;Transferência interna Banco Ondina para Caixa Rocio;1201;Depósitos à ordem - Banco Ondina;;;;15000,00
+264;30/11/2026;BCO2;AVISO COM 11/2026;Comissão pacote de negócios Caixa Rocio e IS;6268;Outros serviços (comissões bancárias e portes);;;12,50;
+264;30/11/2026;BCO2;AVISO COM 11/2026;Comissão pacote de negócios Caixa Rocio e IS;6812;Imposto do Selo;;;0,50;
+264;30/11/2026;BCO2;AVISO COM 11/2026;Comissão pacote de negócios Caixa Rocio e IS;1202;Depósitos à ordem - Caixa Rocio;;;;13,00

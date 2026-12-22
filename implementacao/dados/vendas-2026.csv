@@ -1,0 +1,1619 @@
+﻿Mes n;Mes;Cliente;Nome;Tipo;Linha;Familia;Vendas;CMV;Subcontratos;N linhas
+1;jan;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;2337,70;2018,93;0,00;8
+1;jan;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;1140,61;1011,01;0,00;8
+1;jan;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A3 Vinhos;2159,04;1766,49;0,00;8
+1;jan;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;1851,44;1346,51;0,00;8
+1;jan;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Equipamentos;E1 Máquinas de lavar loiça e doseadores;3500,00;2306,82;0,00;1
+1;jan;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;1500,00;1056,82;0,00;1
+1;jan;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;5842,97;3983,84;0,00;8
+1;jan;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;5048,42;3901,05;0,00;8
+1;jan;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;3100,53;2043,53;0,00;8
+1;jan;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;2780,00;0,00;222,40;1
+1;jan;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;2748,10;0,00;961,83;8
+1;jan;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;923,06;701,53;0,00;5
+1;jan;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;359,20;280,17;0,00;5
+1;jan;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A3 Vinhos;795,86;573,02;0,00;5
+1;jan;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;549,33;351,58;0,00;5
+1;jan;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2417,93;1450,76;0,00;5
+1;jan;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;1809,75;1230,64;0,00;5
+1;jan;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1193,29;692,10;0,00;5
+1;jan;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;990,00;0,00;79,20;1
+1;jan;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1036,93;0,00;362,93;5
+1;jan;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;450,95;342,72;0,00;4
+1;jan;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;433,63;338,23;0,00;4
+1;jan;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A3 Vinhos;535,53;385,58;0,00;4
+1;jan;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;354,42;226,83;0,00;4
+1;jan;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;600,17;360,10;0,00;4
+1;jan;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;420,55;285,98;0,00;4
+1;jan;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;142,07;82,40;0,00;4
+1;jan;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;698,07;418,84;0,00;2
+1;jan;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;564,77;384,04;0,00;2
+1;jan;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;449,07;260,46;0,00;2
+1;jan;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;382,08;0,00;133,73;2
+1;jan;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;1191,21;905,32;0,00;4
+1;jan;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;1633,45;1274,09;0,00;4
+1;jan;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;1138,05;682,82;0,00;4
+1;jan;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;997,91;678,57;0,00;4
+1;jan;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;296,70;225,49;0,00;8
+1;jan;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;139,39;108,72;0,00;8
+1;jan;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;74,45;53,58;0,00;8
+1;jan;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;526,26;336,81;0,00;8
+1;jan;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;237,97;142,78;0,00;8
+1;jan;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;208,17;141,55;0,00;8
+1;jan;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;516,85;392,81;0,00;4
+1;jan;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;303,92;237,06;0,00;4
+1;jan;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A3 Vinhos;124,62;89,72;0,00;4
+1;jan;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;898,15;574,82;0,00;4
+1;jan;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;361,86;217,12;0,00;4
+1;jan;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;367,43;249,86;0,00;4
+1;jan;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A1 Água engarrafada;684,20;520,00;0,00;4
+1;jan;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A2 Conservas e leguminosas;1217,98;950,04;0,00;4
+1;jan;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H1 Químicos de limpeza profissional;2163,27;1297,96;0,00;4
+1;jan;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H2 Papel e descartáveis;1819,76;1237,43;0,00;4
+1;jan;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1055,10;611,95;0,00;4
+1;jan;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;291,11;221,24;0,00;3
+1;jan;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;197,22;153,83;0,00;3
+1;jan;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A3 Vinhos;78,98;56,86;0,00;3
+1;jan;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;579,73;371,03;0,00;3
+1;jan;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;308,15;184,89;0,00;3
+1;jan;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;282,24;191,92;0,00;3
+1;jan;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;960,70;576,42;0,00;2
+1;jan;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;833,63;566,87;0,00;2
+1;jan;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;471,52;273,48;0,00;2
+1;jan;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;859,13;515,48;0,00;2
+1;jan;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;498,38;338,89;0,00;2
+1;jan;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;280,73;162,83;0,00;2
+1;jan;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;217,60;165,37;0,00;3
+1;jan;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;116,01;90,49;0,00;3
+1;jan;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A3 Vinhos;273,76;197,11;0,00;3
+1;jan;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;203,20;130,05;0,00;3
+1;jan;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;860,53;516,31;0,00;3
+1;jan;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;710,90;483,41;0,00;3
+1;jan;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;390,93;226,73;0,00;3
+1;jan;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;330,00;0,00;26,40;1
+1;jan;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;387,05;0,00;135,48;3
+1;jan;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;556,31;422,80;0,00;4
+1;jan;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;627,33;489,32;0,00;4
+1;jan;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A3 Vinhos;829,56;597,28;0,00;4
+1;jan;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;563,16;360,43;0,00;4
+1;jan;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;943,29;565,97;0,00;4
+1;jan;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;676,12;459,77;0,00;4
+1;jan;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;214,62;124,48;0,00;4
+1;jan;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;1241,36;943,44;0,00;5
+1;jan;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;499,44;389,57;0,00;5
+1;jan;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A3 Vinhos;959,60;690,91;0,00;5
+1;jan;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;700,96;448,62;0,00;5
+1;jan;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2748,22;1648,95;0,00;5
+1;jan;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2073,60;1410,05;0,00;5
+1;jan;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1304,09;756,37;0,00;5
+1;jan;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1190,00;0,00;95,20;1
+1;jan;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1209,33;0,00;423,26;5
+1;jan;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;3860,58;3189,18;0,00;6
+1;jan;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;5737,51;4864,41;0,00;6
+1;jan;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;3278,62;2138,23;0,00;6
+1;jan;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;2943,83;2175,87;0,00;6
+1;jan;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;553,84;332,30;0,00;1
+1;jan;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H2 Papel e descartáveis;333,08;226,49;0,00;1
+1;jan;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;259,33;150,41;0,00;1
+1;jan;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;368,49;280,05;0,00;3
+1;jan;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;207,24;161,64;0,00;3
+1;jan;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A3 Vinhos;89,75;64,62;0,00;3
+1;jan;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;591,35;378,46;0,00;3
+1;jan;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;239,55;143,73;0,00;3
+1;jan;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;276,74;188,19;0,00;3
+1;jan;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;416,65;316,66;0,00;4
+1;jan;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;425,52;331,90;0,00;4
+1;jan;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A3 Vinhos;637,33;458,88;0,00;4
+1;jan;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;410,72;262,85;0,00;4
+1;jan;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;628,97;377,38;0,00;4
+1;jan;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;548,92;373,26;0,00;4
+1;jan;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;169,68;98,42;0,00;4
+1;jan;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;447,42;268,45;0,00;1
+1;jan;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;270,85;184,18;0,00;1
+1;jan;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;199,03;115,44;0,00;1
+1;jan;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;128,90;0,00;45,12;1
+1;jan;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;439,75;263,85;0,00;1
+1;jan;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;296,99;201,95;0,00;1
+1;jan;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;202,34;117,36;0,00;1
+1;jan;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;785,26;596,79;0,00;5
+1;jan;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;309,57;241,46;0,00;5
+1;jan;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A3 Vinhos;606,99;437,03;0,00;5
+1;jan;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;495,66;317,22;0,00;5
+1;jan;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2250,28;1350,16;0,00;5
+1;jan;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;1492,00;1014,57;0,00;5
+1;jan;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;956,17;554,58;0,00;5
+1;jan;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;880,00;0,00;70,40;1
+1;jan;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;946,19;0,00;331,17;5
+1;jan;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;253,98;193,03;0,00;3
+1;jan;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;138,51;108,04;0,00;3
+1;jan;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;65,65;47,27;0,00;3
+1;jan;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;458,03;293,13;0,00;3
+1;jan;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;196,25;117,75;0,00;3
+1;jan;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;218,22;148,39;0,00;3
+1;jan;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H1 Químicos de limpeza profissional;3239,75;1943,85;0,00;3
+1;jan;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H2 Papel e descartáveis;367,83;250,12;0,00;3
+1;jan;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;221,14;128,26;0,00;3
+1;jan;C23;Lavandaria Bolha Branca, Lda.;lav;Serviços de manutenção;S2 Assistência técnica avulsa;207,81;0,00;72,74;3
+1;jan;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;600,92;360,55;0,00;2
+1;jan;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;446,70;303,76;0,00;2
+1;jan;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;268,15;155,52;0,00;2
+1;jan;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;416,72;316,70;0,00;3
+1;jan;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;359,42;280,35;0,00;3
+1;jan;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A3 Vinhos;513,65;369,83;0,00;3
+1;jan;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;339,91;217,54;0,00;3
+1;jan;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;534,90;320,94;0,00;3
+1;jan;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;414,11;281,60;0,00;3
+1;jan;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;138,92;80,58;0,00;3
+2;fev;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;2133,36;1842,44;0,00;8
+2;fev;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;900,14;797,86;0,00;8
+2;fev;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A3 Vinhos;2117,77;1732,72;0,00;8
+2;fev;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;1475,04;1072,75;0,00;8
+2;fev;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Equipamentos;E1 Máquinas de lavar loiça e doseadores;3870,00;2550,68;0,00;1
+2;fev;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;1660,00;1169,55;0,00;1
+2;fev;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;5150,29;3511,56;0,00;8
+2;fev;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;4709,94;3639,50;0,00;8
+2;fev;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;2519,79;1660,77;0,00;8
+2;fev;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;2340,00;0,00;187,20;1
+2;fev;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;2347,00;0,00;821,45;8
+2;fev;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;820,07;623,26;0,00;5
+2;fev;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;393,80;307,17;0,00;5
+2;fev;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A3 Vinhos;693,35;499,20;0,00;5
+2;fev;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;590,75;378,08;0,00;5
+2;fev;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2268,72;1361,23;0,00;5
+2;fev;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;1555,44;1057,71;0,00;5
+2;fev;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;951,84;552,07;0,00;5
+2;fev;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;920,00;0,00;73,60;1
+2;fev;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;949,73;0,00;332,41;5
+2;fev;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;444,81;338,06;0,00;4
+2;fev;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;382,41;298,28;0,00;4
+2;fev;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A3 Vinhos;532,44;383,35;0,00;4
+2;fev;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;346,00;221,44;0,00;4
+2;fev;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;646,61;387,97;0,00;4
+2;fev;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;454,78;309,25;0,00;4
+2;fev;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;155,15;89,98;0,00;4
+2;fev;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;864,88;518,93;0,00;2
+2;fev;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;602,04;409,39;0,00;2
+2;fev;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;437,17;253,56;0,00;2
+2;fev;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;471,31;0,00;164,96;2
+2;fev;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;910,98;692,35;0,00;4
+2;fev;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;1434,30;1118,75;0,00;4
+2;fev;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;911,84;547,11;0,00;4
+2;fev;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;853,64;580,48;0,00;4
+2;fev;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;336,25;255,55;0,00;8
+2;fev;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;162,64;126,86;0,00;8
+2;fev;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;81,65;58,78;0,00;8
+2;fev;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;596,74;381,92;0,00;8
+2;fev;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;237,53;142,53;0,00;8
+2;fev;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;227,40;154,63;0,00;8
+2;fev;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;556,79;423,17;0,00;4
+2;fev;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;201,28;157,00;0,00;4
+2;fev;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A3 Vinhos;133,74;96,29;0,00;4
+2;fev;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;1101,50;704,96;0,00;4
+2;fev;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;371,59;222,96;0,00;4
+2;fev;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;398,76;271,15;0,00;4
+2;fev;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A1 Água engarrafada;730,52;555,20;0,00;4
+2;fev;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A2 Conservas e leguminosas;1661,46;1295,93;0,00;4
+2;fev;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H1 Químicos de limpeza profissional;1920,43;1152,25;0,00;4
+2;fev;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H2 Papel e descartáveis;1885,26;1281,97;0,00;4
+2;fev;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1046,54;607,00;0,00;4
+2;fev;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;302,92;230,22;0,00;3
+2;fev;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;181,12;141,28;0,00;3
+2;fev;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A3 Vinhos;96,08;69,18;0,00;3
+2;fev;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;804,37;514,79;0,00;3
+2;fev;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;315,15;189,09;0,00;3
+2;fev;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;241,18;164,00;0,00;3
+2;fev;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;1027,42;616,45;0,00;2
+2;fev;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;694,89;472,53;0,00;2
+2;fev;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;500,30;290,17;0,00;2
+2;fev;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;784,12;470,47;0,00;2
+2;fev;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;506,93;344,71;0,00;2
+2;fev;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;358,07;207,68;0,00;2
+2;fev;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;217,60;165,37;0,00;3
+2;fev;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;125,33;97,76;0,00;3
+2;fev;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A3 Vinhos;267,12;192,33;0,00;3
+2;fev;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;132,85;85,02;0,00;3
+2;fev;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;691,12;414,68;0,00;3
+2;fev;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;482,90;328,38;0,00;3
+2;fev;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;322,42;187,00;0,00;3
+2;fev;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;280,00;0,00;22,40;1
+2;fev;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;292,98;0,00;102,54;3
+2;fev;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;576,38;438,04;0,00;4
+2;fev;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;589,51;459,82;0,00;4
+2;fev;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A3 Vinhos;769,09;553,74;0,00;4
+2;fev;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;470,35;301,01;0,00;4
+2;fev;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;924,67;554,81;0,00;4
+2;fev;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;680,85;462,97;0,00;4
+2;fev;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;190,37;110,41;0,00;4
+2;fev;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;858,60;652,54;0,00;5
+2;fev;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;383,00;298,75;0,00;5
+2;fev;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A3 Vinhos;806,59;580,74;0,00;5
+2;fev;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;586,26;375,21;0,00;5
+2;fev;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Equipamentos;E1 Máquinas de lavar loiça e doseadores;3590,00;2082,20;0,00;1
+2;fev;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;1540,00;954,80;0,00;1
+2;fev;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2326,25;1395,75;0,00;5
+2;fev;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;1889,22;1284,67;0,00;5
+2;fev;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1177,84;683,14;0,00;5
+2;fev;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1000,00;0,00;80,00;1
+2;fev;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;997,60;0,00;349,16;5
+2;fev;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;2823,06;2332,09;0,00;6
+2;fev;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;4476,32;3795,15;0,00;6
+2;fev;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;2249,87;1467,31;0,00;6
+2;fev;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;2612,11;1930,67;0,00;6
+2;fev;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;395,41;237,25;0,00;1
+2;fev;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H2 Papel e descartáveis;508,77;345,96;0,00;1
+2;fev;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;176,50;102,37;0,00;1
+2;fev;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;326,74;248,33;0,00;3
+2;fev;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;155,79;121,51;0,00;3
+2;fev;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A3 Vinhos;72,36;52,10;0,00;3
+2;fev;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;577,00;369,29;0,00;3
+2;fev;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;243,17;145,90;0,00;3
+2;fev;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;282,36;192,01;0,00;3
+2;fev;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;407,84;309,96;0,00;4
+2;fev;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;409,40;319,33;0,00;4
+2;fev;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A3 Vinhos;548,13;394,66;0,00;4
+2;fev;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;332,04;212,50;0,00;4
+2;fev;C18;Restaurante Maré Viva, Lda.;rest;Equipamentos;E1 Máquinas de lavar loiça e doseadores;1620,00;939,60;0,00;1
+2;fev;C18;Restaurante Maré Viva, Lda.;rest;Equipamentos;E2 Carrinhos e utensílios profissionais;700,00;434,00;0,00;1
+2;fev;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;670,78;402,47;0,00;4
+2;fev;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;496,60;337,68;0,00;4
+2;fev;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;156,20;90,61;0,00;4
+2;fev;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;336,18;201,71;0,00;1
+2;fev;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;311,86;212,06;0,00;1
+2;fev;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;142,60;82,71;0,00;1
+2;fev;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;138,85;0,00;48,60;1
+2;fev;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;477,23;286,34;0,00;1
+2;fev;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;343,49;233,57;0,00;1
+2;fev;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;146,64;85,05;0,00;1
+2;fev;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;999,85;759,90;0,00;5
+2;fev;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;403,14;314,44;0,00;5
+2;fev;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A3 Vinhos;865,03;622,82;0,00;5
+2;fev;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;590,12;377,67;0,00;5
+2;fev;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Equipamentos;E1 Máquinas de lavar loiça e doseadores;4040,00;2343,20;0,00;1
+2;fev;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;1730,00;1072,60;0,00;1
+2;fev;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2820,51;1692,31;0,00;5
+2;fev;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;1919,64;1305,35;0,00;5
+2;fev;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1103,32;639,93;0,00;5
+2;fev;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1030,00;0,00;82,40;1
+2;fev;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1158,18;0,00;405,36;5
+2;fev;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;265,22;201,57;0,00;3
+2;fev;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;159,29;124,25;0,00;3
+2;fev;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;67,76;48,78;0,00;3
+2;fev;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;571,94;366,04;0,00;3
+2;fev;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;225,53;135,32;0,00;3
+2;fev;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;224,18;152,45;0,00;3
+2;fev;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H1 Químicos de limpeza profissional;2516,71;1510,02;0,00;3
+2;fev;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H2 Papel e descartáveis;368,11;250,31;0,00;3
+2;fev;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;198,08;114,89;0,00;3
+2;fev;C23;Lavandaria Bolha Branca, Lda.;lav;Serviços de manutenção;S2 Assistência técnica avulsa;185,74;0,00;65,01;3
+2;fev;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;667,06;400,24;0,00;2
+2;fev;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;398,36;270,88;0,00;2
+2;fev;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;281,93;163,52;0,00;2
+2;fev;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;340,86;259,05;0,00;3
+2;fev;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;275,82;215,14;0,00;3
+2;fev;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A3 Vinhos;309,82;223,08;0,00;3
+2;fev;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;255,91;163,78;0,00;3
+2;fev;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;493,25;295,95;0,00;3
+2;fev;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;321,40;218,55;0,00;3
+2;fev;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;108,56;62,96;0,00;3
+3;mar;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;2922,38;2523,88;0,00;8
+3;mar;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;1123,34;995,68;0,00;8
+3;mar;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A3 Vinhos;2113,51;1729,23;0,00;8
+3;mar;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;1650,06;1200,04;0,00;8
+3;mar;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Equipamentos;E1 Máquinas de lavar loiça e doseadores;4100,00;2702,27;0,00;1
+3;mar;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;1760,00;1240,00;0,00;1
+3;mar;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;6824,06;4652,76;0,00;8
+3;mar;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;5543,23;4283,41;0,00;8
+3;mar;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;2795,48;1842,48;0,00;8
+3;mar;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;2900,00;0,00;232,00;1
+3;mar;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;2891,64;0,00;1012,07;8
+3;mar;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;777,30;590,75;0,00;5
+3;mar;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;409,90;319,73;0,00;5
+3;mar;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A3 Vinhos;717,10;516,31;0,00;5
+3;mar;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;549,94;351,96;0,00;5
+3;mar;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2138,68;1283,21;0,00;5
+3;mar;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;1676,87;1140,28;0,00;5
+3;mar;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;877,31;508,84;0,00;5
+3;mar;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;950,00;0,00;76,00;1
+3;mar;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;951,33;0,00;332,97;5
+3;mar;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;403,41;306,59;0,00;4
+3;mar;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;471,77;367,97;0,00;4
+3;mar;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A3 Vinhos;541,27;389,72;0,00;4
+3;mar;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;399,29;255,55;0,00;4
+3;mar;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;618,23;370,93;0,00;4
+3;mar;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;396,06;269,33;0,00;4
+3;mar;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;169,24;98,16;0,00;4
+3;mar;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;867,84;520,71;0,00;2
+3;mar;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;563,70;383,32;0,00;2
+3;mar;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;421,27;244,34;0,00;2
+3;mar;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;348,13;0,00;121,85;2
+3;mar;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;1513,00;1149,87;0,00;4
+3;mar;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;2198,76;1715,04;0,00;4
+3;mar;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;1058,90;635,34;0,00;4
+3;mar;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;1260,54;857,16;0,00;4
+3;mar;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;320,16;243,33;0,00;8
+3;mar;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;156,00;121,68;0,00;8
+3;mar;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;81,67;58,80;0,00;8
+3;mar;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;602,56;385,64;0,00;8
+3;mar;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;248,01;148,80;0,00;8
+3;mar;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;242,64;164,99;0,00;8
+3;mar;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;684,73;520,40;0,00;4
+3;mar;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;303,62;236,82;0,00;4
+3;mar;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A3 Vinhos;161,46;116,25;0,00;4
+3;mar;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;1241,47;794,54;0,00;4
+3;mar;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;484,85;290,91;0,00;4
+3;mar;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;465,00;316,20;0,00;4
+3;mar;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A1 Água engarrafada;900,32;684,24;0,00;4
+3;mar;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A2 Conservas e leguminosas;1634,98;1275,28;0,00;4
+3;mar;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H1 Químicos de limpeza profissional;2071,10;1242,66;0,00;4
+3;mar;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H2 Papel e descartáveis;1764,91;1200,14;0,00;4
+3;mar;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1095,26;635,25;0,00;4
+3;mar;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;502,14;381,63;0,00;3
+3;mar;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;229,10;178,70;0,00;3
+3;mar;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A3 Vinhos;100,55;72,39;0,00;3
+3;mar;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;715,77;458,09;0,00;3
+3;mar;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;348,63;209,18;0,00;3
+3;mar;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;310,58;211,19;0,00;3
+3;mar;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;819,51;491,71;0,00;2
+3;mar;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;644,61;438,33;0,00;2
+3;mar;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;447,13;259,34;0,00;2
+3;mar;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;671,38;402,83;0,00;2
+3;mar;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;656,19;446,21;0,00;2
+3;mar;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;330,57;191,73;0,00;2
+3;mar;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;261,26;198,56;0,00;3
+3;mar;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;133,95;104,48;0,00;3
+3;mar;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A3 Vinhos;242,54;174,63;0,00;3
+3;mar;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;199,20;127,49;0,00;3
+3;mar;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;742,17;445,30;0,00;3
+3;mar;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;522,20;355,10;0,00;3
+3;mar;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;309,24;179,36;0,00;3
+3;mar;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;310,00;0,00;24,80;1
+3;mar;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;296,98;0,00;103,95;3
+3;mar;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;768,52;584,08;0,00;4
+3;mar;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;760,09;592,87;0,00;4
+3;mar;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A3 Vinhos;1015,46;731,13;0,00;4
+3;mar;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;518,80;332,03;0,00;4
+3;mar;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;1223,35;734,02;0,00;4
+3;mar;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;805,68;547,86;0,00;4
+3;mar;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;233,75;135,58;0,00;4
+3;mar;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;1065,68;809,91;0,00;5
+3;mar;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;466,52;363,90;0,00;5
+3;mar;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A3 Vinhos;852,55;613,84;0,00;5
+3;mar;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;575,70;368,45;0,00;5
+3;mar;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2460,76;1476,46;0,00;5
+3;mar;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2342,91;1593,19;0,00;5
+3;mar;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1302,90;755,67;0,00;5
+3;mar;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1130,00;0,00;90,40;1
+3;mar;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1149,79;0,00;402,43;5
+3;mar;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;4024,59;3324,66;0,00;6
+3;mar;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;5804,82;4921,47;0,00;6
+3;mar;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;3503,35;2284,79;0,00;6
+3;mar;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;3342,29;2470,39;0,00;6
+3;mar;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;579,30;347,58;0,00;1
+3;mar;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H2 Papel e descartáveis;634,53;431,48;0,00;1
+3;mar;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;249,60;144,77;0,00;1
+3;mar;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;407,26;309,52;0,00;3
+3;mar;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;251,49;196,16;0,00;3
+3;mar;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A3 Vinhos;114,39;82,36;0,00;3
+3;mar;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;720,72;461,26;0,00;3
+3;mar;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;301,88;181,13;0,00;3
+3;mar;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;366,07;248,93;0,00;3
+3;mar;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;565,67;429,91;0,00;4
+3;mar;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;536,42;418,40;0,00;4
+3;mar;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A3 Vinhos;707,42;509,34;0,00;4
+3;mar;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;416,14;266,33;0,00;4
+3;mar;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;872,01;523,21;0,00;4
+3;mar;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;527,23;358,52;0,00;4
+3;mar;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;168,54;97,75;0,00;4
+3;mar;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;406,42;243,85;0,00;1
+3;mar;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;250,45;170,31;0,00;1
+3;mar;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;164,66;95,50;0,00;1
+3;mar;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;145,43;0,00;50,90;1
+3;mar;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;351,83;211,10;0,00;1
+3;mar;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;304,17;206,84;0,00;1
+3;mar;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;193,14;112,02;0,00;1
+3;mar;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;934,69;710,37;0,00;5
+3;mar;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;393,20;306,69;0,00;5
+3;mar;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A3 Vinhos;854,09;614,94;0,00;5
+3;mar;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;664,14;425,05;0,00;5
+3;mar;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2309,62;1385,77;0,00;5
+3;mar;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;1886,37;1282,73;0,00;5
+3;mar;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1006,46;583,75;0,00;5
+3;mar;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;980,00;0,00;78,40;1
+3;mar;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;966,58;0,00;338,31;5
+3;mar;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;292,76;222,49;0,00;3
+3;mar;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;161,09;125,65;0,00;3
+3;mar;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;89,32;64,31;0,00;3
+3;mar;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;593,34;379,74;0,00;3
+3;mar;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;249,16;149,49;0,00;3
+3;mar;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;262,90;178,77;0,00;3
+3;mar;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H1 Químicos de limpeza profissional;3447,77;2068,66;0,00;3
+3;mar;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H2 Papel e descartáveis;420,30;285,80;0,00;3
+3;mar;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;203,22;117,87;0,00;3
+3;mar;C23;Lavandaria Bolha Branca, Lda.;lav;Serviços de manutenção;S2 Assistência técnica avulsa;223,90;0,00;78,36;3
+3;mar;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;824,68;494,81;0,00;2
+3;mar;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;449,09;305,38;0,00;2
+3;mar;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;328,62;190,60;0,00;2
+3;mar;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;311,91;237,05;0,00;3
+3;mar;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;365,65;285,21;0,00;3
+3;mar;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A3 Vinhos;477,09;343,50;0,00;3
+3;mar;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;322,25;206,24;0,00;3
+3;mar;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;609,55;365,73;0,00;3
+3;mar;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;365,33;248,43;0,00;3
+3;mar;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;121,31;70,36;0,00;3
+4;abr;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;2585,75;2233,15;0,00;8
+4;abr;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;1115,38;988,65;0,00;8
+4;abr;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A3 Vinhos;2541,92;2079,76;0,00;8
+4;abr;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;1998,82;1453,68;0,00;8
+4;abr;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Equipamentos;E1 Máquinas de lavar loiça e doseadores;4320,00;2847,27;0,00;1
+4;abr;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;1850,00;1303,41;0,00;1
+4;abr;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;7423,31;5061,36;0,00;8
+4;abr;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;4963,22;3835,20;0,00;8
+4;abr;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;3314,34;2184,46;0,00;8
+4;abr;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;3110,00;0,00;248,80;1
+4;abr;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;3458,24;0,00;1210,39;8
+4;abr;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;1050,24;798,17;0,00;5
+4;abr;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;403,99;315,12;0,00;5
+4;abr;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A3 Vinhos;836,08;601,97;0,00;5
+4;abr;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;675,64;432,42;0,00;5
+4;abr;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2847,93;1708,76;0,00;5
+4;abr;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2168,80;1474,79;0,00;5
+4;abr;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1144,52;663,82;0,00;5
+4;abr;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1140,00;0,00;91,20;1
+4;abr;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1062,50;0,00;371,87;5
+4;abr;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;556,38;422,85;0,00;4
+4;abr;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;549,21;428,38;0,00;4
+4;abr;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A3 Vinhos;633,11;455,83;0,00;4
+4;abr;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;503,89;322,50;0,00;4
+4;abr;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;898,60;539,15;0,00;4
+4;abr;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;576,36;391,93;0,00;4
+4;abr;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;204,77;118,77;0,00;4
+4;abr;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;806,36;483,81;0,00;2
+4;abr;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;697,33;474,19;0,00;2
+4;abr;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;417,36;242,06;0,00;2
+4;abr;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;449,54;0,00;157,34;2
+4;abr;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;1026,94;780,48;0,00;4
+4;abr;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;1545,34;1205,37;0,00;4
+4;abr;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;1085,52;651,32;0,00;4
+4;abr;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;1033,87;703,04;0,00;4
+4;abr;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;368,85;280,32;0,00;8
+4;abr;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;184,97;144,28;0,00;8
+4;abr;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;91,52;65,89;0,00;8
+4;abr;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;631,84;404,37;0,00;8
+4;abr;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;256,53;153,92;0,00;8
+4;abr;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;253,30;172,24;0,00;8
+4;abr;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;637,48;484,47;0,00;4
+4;abr;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;321,96;251,12;0,00;4
+4;abr;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A3 Vinhos;155,26;111,79;0,00;4
+4;abr;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;1037,77;664,17;0,00;4
+4;abr;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;468,23;280,94;0,00;4
+4;abr;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;449,32;305,54;0,00;4
+4;abr;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A1 Água engarrafada;985,43;748,93;0,00;4
+4;abr;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A2 Conservas e leguminosas;1918,94;1496,78;0,00;4
+4;abr;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H1 Químicos de limpeza profissional;2414,34;1448,60;0,00;4
+4;abr;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H2 Papel e descartáveis;2195,75;1493,11;0,00;4
+4;abr;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1185,65;687,67;0,00;4
+4;abr;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;490,18;372,53;0,00;3
+4;abr;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;257,55;200,90;0,00;3
+4;abr;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A3 Vinhos;96,63;69,58;0,00;3
+4;abr;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;806,87;516,40;0,00;3
+4;abr;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;364,11;218,46;0,00;3
+4;abr;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;326,93;222,32;0,00;3
+4;abr;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;882,72;529,63;0,00;2
+4;abr;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;656,64;446,52;0,00;2
+4;abr;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;519,04;301,04;0,00;2
+4;abr;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;632,79;379,67;0,00;2
+4;abr;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;709,21;482,26;0,00;2
+4;abr;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;407,85;236,56;0,00;2
+4;abr;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;402,94;306,23;0,00;3
+4;abr;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;130,39;101,70;0,00;3
+4;abr;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A3 Vinhos;264,42;190,38;0,00;3
+4;abr;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;237,85;152,22;0,00;3
+4;abr;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;799,35;479,61;0,00;3
+4;abr;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;688,65;468,28;0,00;3
+4;abr;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;472,39;273,98;0,00;3
+4;abr;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;380,00;0,00;30,40;1
+4;abr;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;338,04;0,00;118,31;3
+4;abr;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;723,20;549,63;0,00;4
+4;abr;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;693,62;541,02;0,00;4
+4;abr;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A3 Vinhos;965,47;695,13;0,00;4
+4;abr;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;563,11;360,39;0,00;4
+4;abr;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;944,26;566,55;0,00;4
+4;abr;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;649,84;441,90;0,00;4
+4;abr;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;274,45;159,18;0,00;4
+4;abr;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;1030,21;782,97;0,00;5
+4;abr;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;531,98;414,94;0,00;5
+4;abr;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A3 Vinhos;949,96;683,96;0,00;5
+4;abr;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;822,80;526,59;0,00;5
+4;abr;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Equipamentos;E1 Máquinas de lavar loiça e doseadores;2950,00;1711,00;0,00;1
+4;abr;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;1260,00;781,20;0,00;1
+4;abr;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2916,78;1750,06;0,00;5
+4;abr;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2221,99;1510,95;0,00;5
+4;abr;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1418,54;822,75;0,00;5
+4;abr;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1270,00;0,00;101,60;1
+4;abr;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1475,23;0,00;516,33;5
+4;abr;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;3257,47;2690,96;0,00;6
+4;abr;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;5129,00;4348,50;0,00;6
+4;abr;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;2943,04;1919,38;0,00;6
+4;abr;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;3027,97;2238,07;0,00;6
+4;abr;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;717,81;430,69;0,00;1
+4;abr;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H2 Papel e descartáveis;445,22;302,75;0,00;1
+4;abr;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;289,88;168,13;0,00;1
+4;abr;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;464,21;352,80;0,00;3
+4;abr;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;224,58;175,18;0,00;3
+4;abr;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A3 Vinhos;117,07;84,30;0,00;3
+4;abr;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;878,43;562,19;0,00;3
+4;abr;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;324,02;194,42;0,00;3
+4;abr;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;304,17;206,83;0,00;3
+4;abr;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;588,91;447,57;0,00;4
+4;abr;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;462,19;360,51;0,00;4
+4;abr;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A3 Vinhos;673,32;484,79;0,00;4
+4;abr;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;516,91;330,82;0,00;4
+4;abr;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;892,40;535,45;0,00;4
+4;abr;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;654,67;445,18;0,00;4
+4;abr;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;198,94;115,38;0,00;4
+4;abr;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;587,08;352,25;0,00;1
+4;abr;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;287,13;195,25;0,00;1
+4;abr;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;153,44;89,00;0,00;1
+4;abr;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;222,13;0,00;77,75;1
+4;abr;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;539,14;323,48;0,00;1
+4;abr;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;306,25;208,25;0,00;1
+4;abr;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;214,37;124,33;0,00;1
+4;abr;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;978,89;743,95;0,00;5
+4;abr;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;450,39;351,31;0,00;5
+4;abr;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A3 Vinhos;837,91;603,30;0,00;5
+4;abr;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;688,52;440,65;0,00;5
+4;abr;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Equipamentos;E1 Máquinas de lavar loiça e doseadores;3500,00;2030,00;0,00;1
+4;abr;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;1500,00;930,00;0,00;1
+4;abr;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2646,46;1587,88;0,00;5
+4;abr;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2299,74;1563,82;0,00;5
+4;abr;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1200,67;696,39;0,00;5
+4;abr;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1120,00;0,00;89,60;1
+4;abr;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1171,56;0,00;410,05;5
+4;abr;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;359,36;273,11;0,00;3
+4;abr;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;181,80;141,81;0,00;3
+4;abr;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;101,95;73,40;0,00;3
+4;abr;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;541,83;346,77;0,00;3
+4;abr;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;254,00;152,40;0,00;3
+4;abr;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;249,75;169,83;0,00;3
+4;abr;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H1 Químicos de limpeza profissional;3530,26;2118,15;0,00;3
+4;abr;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H2 Papel e descartáveis;430,96;293,06;0,00;3
+4;abr;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;220,31;127,77;0,00;3
+4;abr;C23;Lavandaria Bolha Branca, Lda.;lav;Serviços de manutenção;S2 Assistência técnica avulsa;210,42;0,00;73,65;3
+4;abr;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;528,96;317,38;0,00;2
+4;abr;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;458,72;311,93;0,00;2
+4;abr;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;253,60;147,09;0,00;2
+4;abr;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;325,57;247,43;0,00;3
+4;abr;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;367,52;286,67;0,00;3
+4;abr;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A3 Vinhos;542,43;390,55;0,00;3
+4;abr;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;325,26;208,16;0,00;3
+4;abr;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;632,03;379,22;0,00;3
+4;abr;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;328,64;223,48;0,00;3
+4;abr;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;134,89;78,23;0,00;3
+5;mai;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;2243,34;1937,44;0,00;8
+5;mai;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;1138,07;1008,74;0,00;8
+5;mai;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A3 Vinhos;2381,31;1948,34;0,00;8
+5;mai;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;1813,44;1318,87;0,00;8
+5;mai;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;7523,45;5129,62;0,00;8
+5;mai;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;5530,80;4273,81;0,00;8
+5;mai;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;3393,30;2236,50;0,00;8
+5;mai;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;3040,00;0,00;243,20;1
+5;mai;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;2691,85;0,00;942,14;8
+5;mai;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;1156,42;878,88;0,00;5
+5;mai;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;472,11;368,25;0,00;5
+5;mai;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A3 Vinhos;912,82;657,22;0,00;5
+5;mai;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;720,04;460,82;0,00;5
+5;mai;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;3071,31;1842,78;0,00;5
+5;mai;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2090,79;1421,74;0,00;5
+5;mai;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1243,35;721,15;0,00;5
+5;mai;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1200,00;0,00;96,00;1
+5;mai;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1152,26;0,00;403,30;5
+5;mai;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;506,21;384,72;0,00;4
+5;mai;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;562,69;438,90;0,00;4
+5;mai;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A3 Vinhos;703,30;506,38;0,00;4
+5;mai;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;497,11;318,15;0,00;4
+5;mai;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;842,22;505,34;0,00;4
+5;mai;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;486,27;330,66;0,00;4
+5;mai;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;197,36;114,47;0,00;4
+5;mai;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;1151,27;690,76;0,00;2
+5;mai;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;973,85;662,22;0,00;2
+5;mai;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;490,81;284,67;0,00;2
+5;mai;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;390,65;0,00;136,72;2
+5;mai;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;1676,22;1273,93;0,00;4
+5;mai;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;2292,48;1788,13;0,00;4
+5;mai;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;1420,78;852,47;0,00;4
+5;mai;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;1143,93;777,87;0,00;4
+5;mai;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;371,50;282,34;0,00;8
+5;mai;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;207,29;161,67;0,00;8
+5;mai;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;107,18;77,17;0,00;8
+5;mai;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;642,13;410,97;0,00;8
+5;mai;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;312,61;187,57;0,00;8
+5;mai;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;321,64;218,71;0,00;8
+5;mai;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;618,94;470,40;0,00;4
+5;mai;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;282,43;220,29;0,00;4
+5;mai;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A3 Vinhos;167,11;120,31;0,00;4
+5;mai;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;989,29;633,15;0,00;4
+5;mai;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;511,67;307,00;0,00;4
+5;mai;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;481,10;327,15;0,00;4
+5;mai;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A1 Água engarrafada;839,59;638,10;0,00;4
+5;mai;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A2 Conservas e leguminosas;1548,15;1207,56;0,00;4
+5;mai;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H1 Químicos de limpeza profissional;3121,01;1872,60;0,00;4
+5;mai;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H2 Papel e descartáveis;2367,07;1609,60;0,00;4
+5;mai;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1364,38;791,34;0,00;4
+5;mai;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;502,85;382,17;0,00;3
+5;mai;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;231,99;180,95;0,00;3
+5;mai;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A3 Vinhos;134,09;96,55;0,00;3
+5;mai;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;836,00;535,04;0,00;3
+5;mai;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;391,89;235,13;0,00;3
+5;mai;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;343,29;233,44;0,00;3
+5;mai;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;1449,17;869,50;0,00;2
+5;mai;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;847,54;576,32;0,00;2
+5;mai;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;649,53;376,73;0,00;2
+5;mai;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;864,77;518,86;0,00;2
+5;mai;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;944,43;642,21;0,00;2
+5;mai;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;444,70;257,93;0,00;2
+5;mai;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;364,24;276,82;0,00;3
+5;mai;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;131,08;102,24;0,00;3
+5;mai;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A3 Vinhos;335,35;241,46;0,00;3
+5;mai;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;287,50;184,00;0,00;3
+5;mai;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;976,19;585,71;0,00;3
+5;mai;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;768,53;522,61;0,00;3
+5;mai;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;467,80;271,32;0,00;3
+5;mai;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;390,00;0,00;31,20;1
+5;mai;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;404,46;0,00;141,56;3
+5;mai;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;826,72;628,30;0,00;4
+5;mai;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;703,06;548,40;0,00;4
+5;mai;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A3 Vinhos;909,32;654,71;0,00;4
+5;mai;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;671,62;429,84;0,00;4
+5;mai;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;1449,90;869,94;0,00;4
+5;mai;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;1048,91;713,26;0,00;4
+5;mai;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;274,04;158,95;0,00;4
+5;mai;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;1057,13;803,43;0,00;5
+5;mai;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;512,22;399,53;0,00;5
+5;mai;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A3 Vinhos;1057,33;761,28;0,00;5
+5;mai;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;869,62;556,56;0,00;5
+5;mai;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;3069,84;1841,90;0,00;5
+5;mai;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2391,82;1626,42;0,00;5
+5;mai;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1379,04;799,85;0,00;5
+5;mai;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1280,00;0,00;102,40;1
+5;mai;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1198,55;0,00;419,48;5
+5;mai;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;4963,08;4099,93;0,00;6
+5;mai;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;6264,83;5311,48;0,00;6
+5;mai;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;3427,14;2235,10;0,00;6
+5;mai;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;3593,99;2656,42;0,00;6
+5;mai;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;614,09;368,45;0,00;1
+5;mai;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H2 Papel e descartáveis;507,13;344,85;0,00;1
+5;mai;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;213,11;123,60;0,00;1
+5;mai;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;528,84;401,92;0,00;3
+5;mai;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;280,61;218,87;0,00;3
+5;mai;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A3 Vinhos;115,92;83,46;0,00;3
+5;mai;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;841,34;538,46;0,00;3
+5;mai;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;357,65;214,58;0,00;3
+5;mai;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;387,57;263,55;0,00;3
+5;mai;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;604,62;459,51;0,00;4
+5;mai;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;617,89;481,96;0,00;4
+5;mai;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A3 Vinhos;760,22;547,36;0,00;4
+5;mai;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;592,92;379,47;0,00;4
+5;mai;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;1008,05;604,83;0,00;4
+5;mai;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;673,35;457,88;0,00;4
+5;mai;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;220,21;127,72;0,00;4
+5;mai;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;474,70;284,82;0,00;1
+5;mai;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;419,05;284,95;0,00;1
+5;mai;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;266,65;154,66;0,00;1
+5;mai;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;293,81;0,00;102,83;1
+5;mai;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;436,12;261,67;0,00;1
+5;mai;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;259,85;176,70;0,00;1
+5;mai;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;167,64;97,23;0,00;1
+5;mai;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;1136,21;863,52;0,00;5
+5;mai;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;535,46;417,67;0,00;5
+5;mai;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A3 Vinhos;1132,84;815,64;0,00;5
+5;mai;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;829,63;530,96;0,00;5
+5;mai;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;3109,47;1865,68;0,00;5
+5;mai;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2331,53;1585,44;0,00;5
+5;mai;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1535,59;890,65;0,00;5
+5;mai;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1280,00;0,00;102,40;1
+5;mai;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1253,79;0,00;438,83;5
+5;mai;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;339,40;257,95;0,00;3
+5;mai;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;191,20;149,14;0,00;3
+5;mai;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;100,71;72,51;0,00;3
+5;mai;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;583,39;373,37;0,00;3
+5;mai;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;300,22;180,14;0,00;3
+5;mai;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;282,64;192,19;0,00;3
+5;mai;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H1 Químicos de limpeza profissional;4020,33;2412,20;0,00;3
+5;mai;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H2 Papel e descartáveis;492,01;334,56;0,00;3
+5;mai;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;220,69;128,00;0,00;3
+5;mai;C23;Lavandaria Bolha Branca, Lda.;lav;Serviços de manutenção;S2 Assistência técnica avulsa;276,89;0,00;96,91;3
+5;mai;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;580,85;348,51;0,00;2
+5;mai;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;697,68;474,42;0,00;2
+5;mai;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;301,60;174,93;0,00;2
+5;mai;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;415,71;315,94;0,00;3
+5;mai;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;472,64;368,66;0,00;3
+5;mai;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A3 Vinhos;598,14;430,66;0,00;3
+5;mai;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;402,07;257,33;0,00;3
+5;mai;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;727,85;436,71;0,00;3
+5;mai;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;541,78;368,40;0,00;3
+5;mai;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;160,98;93,37;0,00;3
+6;jun;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;3472,33;2998,83;0,00;8
+6;jun;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;1532,28;1358,15;0,00;8
+6;jun;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A3 Vinhos;3045,78;2492,00;0,00;8
+6;jun;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;2239,50;1628,73;0,00;8
+6;jun;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;8985,27;6126,32;0,00;8
+6;jun;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;7524,03;5814,01;0,00;8
+6;jun;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;4322,61;2848,99;0,00;8
+6;jun;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;3690,00;0,00;295,20;1
+6;jun;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;3550,49;0,00;1242,66;8
+6;jun;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;1142,31;868,16;0,00;5
+6;jun;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;460,54;359,22;0,00;5
+6;jun;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A3 Vinhos;935,74;673,73;0,00;5
+6;jun;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;680,34;435,42;0,00;5
+6;jun;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2710,19;1626,11;0,00;5
+6;jun;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2173,09;1477,70;0,00;5
+6;jun;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1318,52;764,74;0,00;5
+6;jun;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1220,00;0,00;97,60;1
+6;jun;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1099,41;0,00;384,80;5
+6;jun;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;565,51;429,79;0,00;4
+6;jun;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;464,58;362,37;0,00;4
+6;jun;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A3 Vinhos;757,12;545,13;0,00;4
+6;jun;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;486,35;311,26;0,00;4
+6;jun;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;1006,86;604,12;0,00;4
+6;jun;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;492,32;334,78;0,00;4
+6;jun;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;221,56;128,49;0,00;4
+6;jun;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;1061,60;636,96;0,00;2
+6;jun;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;661,18;449,60;0,00;2
+6;jun;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;563,44;326,79;0,00;2
+6;jun;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;506,40;0,00;177,24;2
+6;jun;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;1608,64;1222,57;0,00;4
+6;jun;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;2172,81;1694,80;0,00;4
+6;jun;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;1196,26;717,75;0,00;4
+6;jun;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;1185,43;806,10;0,00;4
+6;jun;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;453,28;344,50;0,00;8
+6;jun;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;229,54;179,03;0,00;8
+6;jun;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;127,08;91,50;0,00;8
+6;jun;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;772,30;494,27;0,00;8
+6;jun;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;329,89;197,94;0,00;8
+6;jun;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;306,17;208,21;0,00;8
+6;jun;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;666,08;506,21;0,00;4
+6;jun;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;338,94;264,37;0,00;4
+6;jun;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A3 Vinhos;196,01;141,13;0,00;4
+6;jun;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;1146,54;733,79;0,00;4
+6;jun;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;594,92;356,96;0,00;4
+6;jun;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;520,87;354,20;0,00;4
+6;jun;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A1 Água engarrafada;1111,46;844,72;0,00;4
+6;jun;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A2 Conservas e leguminosas;2169,77;1692,42;0,00;4
+6;jun;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H1 Químicos de limpeza profissional;3196,22;1917,73;0,00;4
+6;jun;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H2 Papel e descartáveis;2468,09;1678,30;0,00;4
+6;jun;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1642,53;952,66;0,00;4
+6;jun;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;556,42;422,88;0,00;3
+6;jun;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;249,53;194,64;0,00;3
+6;jun;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A3 Vinhos;137,91;99,29;0,00;3
+6;jun;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;934,61;598,15;0,00;3
+6;jun;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;337,75;202,65;0,00;3
+6;jun;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;403,02;274,05;0,00;3
+6;jun;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;832,70;499,62;0,00;2
+6;jun;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;831,30;565,28;0,00;2
+6;jun;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;460,50;267,09;0,00;2
+6;jun;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;1166,76;700,05;0,00;2
+6;jun;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;567,75;386,07;0,00;2
+6;jun;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;395,67;229,49;0,00;2
+6;jun;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;392,73;298,48;0,00;3
+6;jun;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;151,54;118,20;0,00;3
+6;jun;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A3 Vinhos;354,93;255,55;0,00;3
+6;jun;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;271,97;174,06;0,00;3
+6;jun;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;992,44;595,46;0,00;3
+6;jun;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;706,30;480,28;0,00;3
+6;jun;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;467,33;271,05;0,00;3
+6;jun;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;400,00;0,00;32,00;1
+6;jun;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;495,21;0,00;173,33;3
+6;jun;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;866,84;658,80;0,00;4
+6;jun;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;819,84;639,48;0,00;4
+6;jun;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A3 Vinhos;1029,51;741,25;0,00;4
+6;jun;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;607,76;388,97;0,00;4
+6;jun;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;1230,22;738,14;0,00;4
+6;jun;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;848,65;577,08;0,00;4
+6;jun;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;343,35;199,15;0,00;4
+6;jun;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;1150,80;874,61;0,00;5
+6;jun;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;554,73;432,69;0,00;5
+6;jun;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A3 Vinhos;1113,51;801,73;0,00;5
+6;jun;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;892,96;571,50;0,00;5
+6;jun;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;3557,10;2134,27;0,00;5
+6;jun;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2613,79;1777,37;0,00;5
+6;jun;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1704,38;988,55;0,00;5
+6;jun;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1530,00;0,00;122,40;1
+6;jun;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1661,94;0,00;581,68;5
+6;jun;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;5090,56;4205,25;0,00;6
+6;jun;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;7543,67;6395,72;0,00;6
+6;jun;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;4181,63;2727,16;0,00;6
+6;jun;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;3622,10;2677,21;0,00;6
+6;jun;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;899,87;539,92;0,00;1
+6;jun;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H2 Papel e descartáveis;486,57;330,87;0,00;1
+6;jun;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;300,70;174,41;0,00;1
+6;jun;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;418,40;317,98;0,00;3
+6;jun;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;196,97;153,64;0,00;3
+6;jun;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A3 Vinhos;124,38;89,56;0,00;3
+6;jun;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;896,28;573,62;0,00;3
+6;jun;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;430,08;258,05;0,00;3
+6;jun;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;362,63;246,58;0,00;3
+6;jun;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;506,62;385,04;0,00;4
+6;jun;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;634,43;494,85;0,00;4
+6;jun;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A3 Vinhos;838,08;603,42;0,00;4
+6;jun;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;506,08;323,89;0,00;4
+6;jun;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;912,17;547,30;0,00;4
+6;jun;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;607,67;413,21;0,00;4
+6;jun;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;203,23;117,87;0,00;4
+6;jun;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;782,95;469,77;0,00;1
+6;jun;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;329,22;223,87;0,00;1
+6;jun;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;221,73;128,60;0,00;1
+6;jun;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;269,86;0,00;94,45;1
+6;jun;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;449,33;269,60;0,00;1
+6;jun;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;452,54;307,73;0,00;1
+6;jun;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;260,76;151,24;0,00;1
+6;jun;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;1118,00;849,68;0,00;5
+6;jun;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;448,35;349,71;0,00;5
+6;jun;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A3 Vinhos;951,39;685,01;0,00;5
+6;jun;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;883,52;565,45;0,00;5
+6;jun;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Equipamentos;E1 Máquinas de lavar loiça e doseadores;2650,00;1537,00;0,00;1
+6;jun;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;1140,00;706,80;0,00;1
+6;jun;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;3151,05;1890,63;0,00;5
+6;jun;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2427,31;1650,58;0,00;5
+6;jun;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1296,83;752,18;0,00;5
+6;jun;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1310,00;0,00;104,80;1
+6;jun;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1401,68;0,00;490,58;5
+6;jun;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;358,93;272,78;0,00;3
+6;jun;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;146,22;114,05;0,00;3
+6;jun;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;88,83;63,96;0,00;3
+6;jun;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;691,48;442,56;0,00;3
+6;jun;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;232,88;139,72;0,00;3
+6;jun;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;264,70;180,00;0,00;3
+6;jun;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H1 Químicos de limpeza profissional;5238,69;3143,21;0,00;3
+6;jun;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H2 Papel e descartáveis;496,55;337,66;0,00;3
+6;jun;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;251,19;145,70;0,00;3
+6;jun;C23;Lavandaria Bolha Branca, Lda.;lav;Serviços de manutenção;S2 Assistência técnica avulsa;268,47;0,00;93,97;3
+6;jun;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;684,72;410,83;0,00;2
+6;jun;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;568,89;386,85;0,00;2
+6;jun;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;290,87;168,71;0,00;2
+6;jun;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;473,62;359,95;0,00;3
+6;jun;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;457,28;356,68;0,00;3
+6;jun;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A3 Vinhos;760,28;547,41;0,00;3
+6;jun;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;440,18;281,72;0,00;3
+6;jun;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;637,43;382,46;0,00;3
+6;jun;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;489,74;333,03;0,00;3
+6;jun;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;189,97;110,18;0,00;3
+7;jul;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;3163,12;2731,78;0,00;8
+7;jul;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;1664,31;1475,19;0,00;8
+7;jul;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A3 Vinhos;3271,36;2676,59;0,00;8
+7;jul;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;2221,40;1615,57;0,00;8
+7;jul;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Equipamentos;E1 Máquinas de lavar loiça e doseadores;3260,00;2148,64;0,00;1
+7;jul;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;1400,00;986,36;0,00;1
+7;jul;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;10273,97;7004,98;0,00;8
+7;jul;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;7017,41;5422,54;0,00;8
+7;jul;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;4350,01;2867,05;0,00;8
+7;jul;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;3780,00;0,00;302,40;1
+7;jul;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;3763,89;0,00;1317,35;8
+7;jul;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;1216,34;924,41;0,00;5
+7;jul;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;552,36;430,85;0,00;5
+7;jul;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A3 Vinhos;1113,05;801,40;0,00;5
+7;jul;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;686,99;439,68;0,00;5
+7;jul;C02;Hotel Miradouro do Lis, Lda.;hotel;Equipamentos;E1 Máquinas de lavar loiça e doseadores;4470,00;2592,60;0,00;1
+7;jul;C02;Hotel Miradouro do Lis, Lda.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;1910,00;1184,20;0,00;1
+7;jul;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;3080,47;1848,29;0,00;5
+7;jul;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2519,77;1713,45;0,00;5
+7;jul;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1417,17;821,96;0,00;5
+7;jul;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1300,00;0,00;104,00;1
+7;jul;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1241,07;0,00;434,37;5
+7;jul;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;567,13;431,01;0,00;4
+7;jul;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;557,64;434,96;0,00;4
+7;jul;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A3 Vinhos;845,25;608,58;0,00;4
+7;jul;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;581,15;371,94;0,00;4
+7;jul;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;993,79;596,27;0,00;4
+7;jul;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;673,98;458,30;0,00;4
+7;jul;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;242,21;140,48;0,00;4
+7;jul;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;1180,75;708,45;0,00;2
+7;jul;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;747,77;508,48;0,00;2
+7;jul;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;681,36;395,19;0,00;2
+7;jul;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;578,64;0,00;202,53;2
+7;jul;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;1785,21;1356,76;0,00;4
+7;jul;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;2528,75;1972,43;0,00;4
+7;jul;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;1305,81;783,48;0,00;4
+7;jul;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;1540,64;1047,64;0,00;4
+7;jul;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;508,93;386,79;0,00;8
+7;jul;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;225,08;175,56;0,00;8
+7;jul;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;111,40;80,22;0,00;8
+7;jul;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;803,14;514,01;0,00;8
+7;jul;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;302,70;181,61;0,00;8
+7;jul;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;319,73;217,44;0,00;8
+7;jul;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;774,93;588,94;0,00;4
+7;jul;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;374,04;291,75;0,00;4
+7;jul;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A3 Vinhos;158,68;114,25;0,00;4
+7;jul;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;1454,48;930,86;0,00;4
+7;jul;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;533,32;319,98;0,00;4
+7;jul;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;520,97;354,27;0,00;4
+7;jul;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A1 Água engarrafada;924,11;702,33;0,00;4
+7;jul;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A2 Conservas e leguminosas;2139,92;1669,15;0,00;4
+7;jul;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H1 Químicos de limpeza profissional;3285,65;1971,39;0,00;4
+7;jul;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H2 Papel e descartáveis;2503,80;1702,58;0,00;4
+7;jul;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1646,96;955,24;0,00;4
+7;jul;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;458,10;348,16;0,00;3
+7;jul;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;253,57;197,78;0,00;3
+7;jul;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A3 Vinhos;127,62;91,89;0,00;3
+7;jul;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;904,51;578,89;0,00;3
+7;jul;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;361,54;216,92;0,00;3
+7;jul;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;353,48;240,36;0,00;3
+7;jul;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;1651,30;990,78;0,00;2
+7;jul;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;1163,07;790,89;0,00;2
+7;jul;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;783,05;454,17;0,00;2
+7;jul;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;1144,59;686,76;0,00;2
+7;jul;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;727,05;494,39;0,00;2
+7;jul;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;453,97;263,30;0,00;2
+7;jul;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;417,51;317,31;0,00;3
+7;jul;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;193,00;150,54;0,00;3
+7;jul;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A3 Vinhos;404,49;291,23;0,00;3
+7;jul;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;262,67;168,11;0,00;3
+7;jul;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;1223,33;734,01;0,00;3
+7;jul;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;868,58;590,64;0,00;3
+7;jul;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;479,98;278,38;0,00;3
+7;jul;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;470,00;0,00;37,60;1
+7;jul;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;419,97;0,00;146,99;3
+7;jul;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;931,30;707,78;0,00;4
+7;jul;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;848,03;661,46;0,00;4
+7;jul;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A3 Vinhos;1326,49;955,07;0,00;4
+7;jul;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;905,68;579,62;0,00;4
+7;jul;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;1833,61;1100,16;0,00;4
+7;jul;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;1077,56;732,74;0,00;4
+7;jul;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;359,09;208,27;0,00;4
+7;jul;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;1149,37;873,51;0,00;5
+7;jul;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;649,52;506,62;0,00;5
+7;jul;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A3 Vinhos;1329,21;957,03;0,00;5
+7;jul;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;891,67;570,67;0,00;5
+7;jul;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;3318,09;1990,86;0,00;5
+7;jul;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2929,16;1991,82;0,00;5
+7;jul;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1742,91;1010,89;0,00;5
+7;jul;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1580,00;0,00;126,40;1
+7;jul;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1590,39;0,00;556,64;5
+7;jul;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;4475,74;3697,35;0,00;6
+7;jul;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;6758,16;5729,74;0,00;6
+7;jul;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;3302,63;2153,89;0,00;6
+7;jul;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;4472,99;3306,13;0,00;6
+7;jul;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;880,35;528,21;0,00;1
+7;jul;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H2 Papel e descartáveis;550,90;374,61;0,00;1
+7;jul;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;442,61;256,71;0,00;1
+7;jul;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;574,21;436,39;0,00;3
+7;jul;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;297,23;231,84;0,00;3
+7;jul;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A3 Vinhos;174,46;125,61;0,00;3
+7;jul;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;1086,67;695,46;0,00;3
+7;jul;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;462,92;277,74;0,00;3
+7;jul;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;466,76;317,40;0,00;3
+7;jul;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;689,82;524,26;0,00;4
+7;jul;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;705,25;550,09;0,00;4
+7;jul;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A3 Vinhos;911,13;656,01;0,00;4
+7;jul;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;611,78;391,54;0,00;4
+7;jul;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;1139,46;683,68;0,00;4
+7;jul;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;749,50;509,67;0,00;4
+7;jul;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;223,29;129,51;0,00;4
+7;jul;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;475,83;285,50;0,00;1
+7;jul;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;380,60;258,81;0,00;1
+7;jul;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;295,80;171,56;0,00;1
+7;jul;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;305,93;0,00;107,08;1
+7;jul;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;643,42;386,05;0,00;1
+7;jul;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;415,80;282,74;0,00;1
+7;jul;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;307,02;178,07;0,00;1
+7;jul;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;1486,71;1129,90;0,00;5
+7;jul;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;599,60;467,70;0,00;5
+7;jul;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A3 Vinhos;1264,63;910,54;0,00;5
+7;jul;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;955,33;611,42;0,00;5
+7;jul;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;3452,54;2071,53;0,00;5
+7;jul;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2376,79;1616,21;0,00;5
+7;jul;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1402,60;813,52;0,00;5
+7;jul;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1490,00;0,00;119,20;1
+7;jul;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1503,22;0,00;526,13;5
+7;jul;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;488,81;371,49;0,00;3
+7;jul;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;271,88;212,07;0,00;3
+7;jul;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;113,09;81,42;0,00;3
+7;jul;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;749,22;479,50;0,00;3
+7;jul;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;383,55;230,13;0,00;3
+7;jul;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;339,26;230,69;0,00;3
+7;jul;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H1 Químicos de limpeza profissional;4441,84;2665,10;0,00;3
+7;jul;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H2 Papel e descartáveis;613,27;417,02;0,00;3
+7;jul;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;293,87;170,44;0,00;3
+7;jul;C23;Lavandaria Bolha Branca, Lda.;lav;Serviços de manutenção;S2 Assistência técnica avulsa;292,96;0,00;102,54;3
+7;jul;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;869,79;521,88;0,00;2
+7;jul;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;752,27;511,54;0,00;2
+7;jul;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;343,06;198,98;0,00;2
+7;jul;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;471,56;358,39;0,00;3
+7;jul;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;542,50;423,15;0,00;3
+7;jul;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A3 Vinhos;623,85;449,17;0,00;3
+7;jul;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;385,50;246,72;0,00;3
+7;jul;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;807,77;484,66;0,00;3
+7;jul;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;517,86;352,14;0,00;3
+7;jul;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;205,75;119,33;0,00;3
+8;ago;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;3531,20;3049,69;0,00;8
+8;ago;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;1728,52;1532,10;0,00;8
+8;ago;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A3 Vinhos;3555,62;2909,15;0,00;8
+8;ago;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;2220,11;1614,63;0,00;8
+8;ago;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Equipamentos;E1 Máquinas de lavar loiça e doseadores;4270,00;2814,32;0,00;1
+8;ago;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;1830,00;1289,32;0,00;1
+8;ago;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;10546,73;7190,95;0,00;8
+8;ago;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;6888,48;5322,92;0,00;8
+8;ago;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;4108,44;2707,84;0,00;8
+8;ago;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;4000,00;0,00;320,00;1
+8;ago;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;3549,11;0,00;1242,19;8
+8;ago;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;1327,60;1008,98;0,00;5
+8;ago;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;603,22;470,51;0,00;5
+8;ago;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A3 Vinhos;1143,32;823,19;0,00;5
+8;ago;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;827,27;529,46;0,00;5
+8;ago;C02;Hotel Miradouro do Lis, Lda.;hotel;Equipamentos;E1 Máquinas de lavar loiça e doseadores;3650,00;2117,00;0,00;1
+8;ago;C02;Hotel Miradouro do Lis, Lda.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;1560,00;967,20;0,00;1
+8;ago;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2788,97;1673,38;0,00;5
+8;ago;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2688,26;1828,02;0,00;5
+8;ago;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1590,39;922,42;0,00;5
+8;ago;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1360,00;0,00;108,80;1
+8;ago;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1248,57;0,00;437,00;5
+8;ago;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;494,85;376,09;0,00;4
+8;ago;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;600,47;468,37;0,00;4
+8;ago;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A3 Vinhos;664,61;478,52;0,00;4
+8;ago;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;477,70;305,72;0,00;4
+8;ago;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;883,63;530,18;0,00;4
+8;ago;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;575,88;391,60;0,00;4
+8;ago;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;211,14;122,46;0,00;4
+8;ago;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;1110,22;666,13;0,00;2
+8;ago;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;815,79;554,74;0,00;2
+8;ago;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;701,32;406,76;0,00;2
+8;ago;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;534,71;0,00;187,15;2
+8;ago;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;1727,63;1313,00;0,00;4
+8;ago;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;2368,01;1847,04;0,00;4
+8;ago;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;1415,58;849,36;0,00;4
+8;ago;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;1526,71;1038,17;0,00;4
+8;ago;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;500,77;380,60;0,00;8
+8;ago;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;227,87;177,74;0,00;8
+8;ago;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;103,73;74,69;0,00;8
+8;ago;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;743,93;476,13;0,00;8
+8;ago;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;361,23;216,74;0,00;8
+8;ago;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;320,71;218,08;0,00;8
+8;ago;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;752,87;572,18;0,00;4
+8;ago;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;333,96;260,49;0,00;4
+8;ago;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A3 Vinhos;175,70;126,49;0,00;4
+8;ago;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;1341,14;858,33;0,00;4
+8;ago;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;449,45;269,67;0,00;4
+8;ago;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;604,59;411,12;0,00;4
+8;ago;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A1 Água engarrafada;926,77;704,35;0,00;4
+8;ago;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A2 Conservas e leguminosas;1766,84;1378,13;0,00;4
+8;ago;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H1 Químicos de limpeza profissional;3519,57;2111,74;0,00;4
+8;ago;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H2 Papel e descartáveis;2715,82;1846,75;0,00;4
+8;ago;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1707,30;990,23;0,00;4
+8;ago;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;491,08;373,22;0,00;3
+8;ago;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;241,78;188,59;0,00;3
+8;ago;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A3 Vinhos;114,32;82,31;0,00;3
+8;ago;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;1020,80;653,31;0,00;3
+8;ago;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;487,17;292,30;0,00;3
+8;ago;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;475,34;323,23;0,00;3
+8;ago;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;1290,03;774,01;0,00;2
+8;ago;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;1000,66;680,45;0,00;2
+8;ago;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;576,58;334,42;0,00;2
+8;ago;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;882,95;529,77;0,00;2
+8;ago;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;845,64;575,03;0,00;2
+8;ago;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;467,27;271,02;0,00;2
+8;ago;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;307,25;233,50;0,00;3
+8;ago;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;153,34;119,61;0,00;3
+8;ago;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A3 Vinhos;374,45;269,60;0,00;3
+8;ago;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;312,32;199,88;0,00;3
+8;ago;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;994,08;596,44;0,00;3
+8;ago;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;834,55;567,50;0,00;3
+8;ago;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;467,93;271,40;0,00;3
+8;ago;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;430,00;0,00;34,40;1
+8;ago;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;460,84;0,00;161,29;3
+8;ago;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;935,96;711,33;0,00;4
+8;ago;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;1063,13;829,23;0,00;4
+8;ago;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A3 Vinhos;1272,14;915,95;0,00;4
+8;ago;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;933,19;597,24;0,00;4
+8;ago;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;1342,54;805,53;0,00;4
+8;ago;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;1124,79;764,86;0,00;4
+8;ago;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;344,72;199,95;0,00;4
+8;ago;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;1419,54;1078,86;0,00;5
+8;ago;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;683,72;533,30;0,00;5
+8;ago;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A3 Vinhos;1445,49;1040,75;0,00;5
+8;ago;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;1127,57;721,64;0,00;5
+8;ago;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;3724,12;2234,46;0,00;5
+8;ago;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2935,71;1996,28;0,00;5
+8;ago;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1883,47;1092,41;0,00;5
+8;ago;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1680,00;0,00;134,40;1
+8;ago;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1739,77;0,00;608,93;5
+8;ago;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;5004,65;4134,27;0,00;6
+8;ago;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;7088,79;6010,06;0,00;6
+8;ago;C15;Refeitório Industrial Metalis, Lda.;cant;Equipamentos;E1 Máquinas de lavar loiça e doseadores;1980,00;1248,26;0,00;1
+8;ago;C15;Refeitório Industrial Metalis, Lda.;cant;Equipamentos;E2 Carrinhos e utensílios profissionais;850,00;572,83;0,00;1
+8;ago;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;4478,27;2920,60;0,00;6
+8;ago;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;4226,64;3124,03;0,00;6
+8;ago;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;772,54;463,52;0,00;1
+8;ago;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H2 Papel e descartáveis;662,36;450,40;0,00;1
+8;ago;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;292,12;169,43;0,00;1
+8;ago;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;538,52;409,27;0,00;3
+8;ago;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;252,12;196,65;0,00;3
+8;ago;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A3 Vinhos;143,07;103,01;0,00;3
+8;ago;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;1074,02;687,37;0,00;3
+8;ago;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;397,81;238,69;0,00;3
+8;ago;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;347,86;236,55;0,00;3
+8;ago;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;585,82;445,22;0,00;4
+8;ago;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;573,42;447,26;0,00;4
+8;ago;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A3 Vinhos;887,23;638,80;0,00;4
+8;ago;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;634,90;406,34;0,00;4
+8;ago;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;1115,71;669,43;0,00;4
+8;ago;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;611,25;415,65;0,00;4
+8;ago;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;217,17;125,96;0,00;4
+8;ago;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;604,43;362,66;0,00;1
+8;ago;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;438,89;298,45;0,00;1
+8;ago;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;227,66;132,04;0,00;1
+8;ago;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;298,08;0,00;104,33;1
+8;ago;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;582,47;349,48;0,00;1
+8;ago;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;516,92;351,51;0,00;1
+8;ago;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;223,02;129,35;0,00;1
+8;ago;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;1368,67;1040,19;0,00;5
+8;ago;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;545,26;425,30;0,00;5
+8;ago;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A3 Vinhos;1047,60;754,28;0,00;5
+8;ago;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;927,74;593,76;0,00;5
+8;ago;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;3439,51;2063,71;0,00;5
+8;ago;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;3117,87;2120,14;0,00;5
+8;ago;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1522,16;882,86;0,00;5
+8;ago;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1490,00;0,00;119,20;1
+8;ago;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1497,09;0,00;523,99;5
+8;ago;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;493,90;375,37;0,00;3
+8;ago;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;258,51;201,64;0,00;3
+8;ago;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;123,64;89,02;0,00;3
+8;ago;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;869,14;556,25;0,00;3
+8;ago;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;305,64;183,39;0,00;3
+8;ago;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;317,90;216,18;0,00;3
+8;ago;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H1 Químicos de limpeza profissional;4263,73;2558,24;0,00;3
+8;ago;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H2 Papel e descartáveis;446,29;303,48;0,00;3
+8;ago;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;319,63;185,38;0,00;3
+8;ago;C23;Lavandaria Bolha Branca, Lda.;lav;Serviços de manutenção;S2 Assistência técnica avulsa;301,58;0,00;105,55;3
+8;ago;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;796,99;478,19;0,00;2
+8;ago;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;628,47;427,36;0,00;2
+8;ago;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;382,10;221,62;0,00;2
+8;ago;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;438,88;333,55;0,00;3
+8;ago;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;459,52;358,42;0,00;3
+8;ago;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A3 Vinhos;517,51;372,61;0,00;3
+8;ago;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;296,68;189,87;0,00;3
+8;ago;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;681,13;408,68;0,00;3
+8;ago;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;526,96;358,33;0,00;3
+8;ago;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;164,74;95,55;0,00;3
+9;set;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;3113,92;2689,29;0,00;8
+9;set;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;1279,68;1134,26;0,00;8
+9;set;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A3 Vinhos;2951,79;2415,10;0,00;8
+9;set;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;2255,32;1640,22;0,00;8
+9;set;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;8289,83;5652,16;0,00;8
+9;set;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;6520,06;5038,23;0,00;8
+9;set;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;3996,08;2633,77;0,00;8
+9;set;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;3480,00;0,00;278,40;1
+9;set;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;3355,35;0,00;1174,37;8
+9;set;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;948,88;721,15;0,00;5
+9;set;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;514,83;401,56;0,00;5
+9;set;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A3 Vinhos;1088,87;783,99;0,00;5
+9;set;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;776,43;496,91;0,00;5
+9;set;C02;Hotel Miradouro do Lis, Lda.;hotel;Equipamentos;E1 Máquinas de lavar loiça e doseadores;4520,00;2621,60;0,00;1
+9;set;C02;Hotel Miradouro do Lis, Lda.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;1940,00;1202,80;0,00;1
+9;set;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;3025,26;1815,16;0,00;5
+9;set;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2316,54;1575,25;0,00;5
+9;set;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1449,78;840,87;0,00;5
+9;set;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1190,00;0,00;95,20;1
+9;set;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1350,56;0,00;472,70;5
+9;set;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;613,85;466,53;0,00;4
+9;set;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;553,35;431,62;0,00;4
+9;set;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A3 Vinhos;890,67;641,29;0,00;4
+9;set;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;428,54;274,27;0,00;4
+9;set;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;929,55;557,73;0,00;4
+9;set;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;683,78;464,97;0,00;4
+9;set;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;194,88;113,03;0,00;4
+9;set;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;1021,59;612,95;0,00;2
+9;set;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;610,11;414,87;0,00;2
+9;set;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;439,58;254,95;0,00;2
+9;set;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;383,24;0,00;134,14;2
+9;set;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;1720,11;1307,28;0,00;4
+9;set;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;2695,63;2102,59;0,00;4
+9;set;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;1432,92;859,75;0,00;4
+9;set;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;1081,50;735,42;0,00;4
+9;set;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;416,17;316,29;0,00;8
+9;set;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;202,06;157,60;0,00;8
+9;set;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;94,14;67,78;0,00;8
+9;set;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;719,01;460,16;0,00;8
+9;set;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;300,43;180,25;0,00;8
+9;set;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;301,36;204,94;0,00;8
+9;set;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;703,52;534,67;0,00;4
+9;set;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;314,30;245,16;0,00;4
+9;set;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A3 Vinhos;164,28;118,29;0,00;4
+9;set;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;1270,33;813,01;0,00;4
+9;set;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;476,23;285,73;0,00;4
+9;set;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;535,02;363,81;0,00;4
+9;set;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A1 Água engarrafada;817,88;621,59;0,00;4
+9;set;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A2 Conservas e leguminosas;1906,94;1487,42;0,00;4
+9;set;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H1 Químicos de limpeza profissional;2525,93;1515,56;0,00;4
+9;set;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H2 Papel e descartáveis;2415,80;1642,74;0,00;4
+9;set;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1460,80;847,26;0,00;4
+9;set;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;532,94;405,04;0,00;3
+9;set;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;262,65;204,86;0,00;3
+9;set;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A3 Vinhos;134,72;97,00;0,00;3
+9;set;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;1152,32;737,49;0,00;3
+9;set;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;369,16;221,49;0,00;3
+9;set;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;448,89;305,25;0,00;3
+9;set;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;975,71;585,42;0,00;2
+9;set;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;1084,14;737,22;0,00;2
+9;set;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;534,60;310,06;0,00;2
+9;set;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;989,83;593,90;0,00;2
+9;set;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;763,90;519,45;0,00;2
+9;set;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;473,28;274,50;0,00;2
+9;set;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;368,01;279,69;0,00;3
+9;set;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;169,49;132,20;0,00;3
+9;set;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A3 Vinhos;287,21;206,79;0,00;3
+9;set;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;221,85;141,99;0,00;3
+9;set;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;1024,96;614,98;0,00;3
+9;set;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;741,69;504,35;0,00;3
+9;set;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;413,06;239,58;0,00;3
+9;set;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;380,00;0,00;30,40;1
+9;set;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;414,64;0,00;145,12;3
+9;set;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;878,53;667,67;0,00;4
+9;set;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;977,73;762,63;0,00;4
+9;set;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A3 Vinhos;1012,62;729,08;0,00;4
+9;set;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;689,21;441,09;0,00;4
+9;set;C13;Restaurante Brasa & Sal, Lda.;rest;Equipamentos;E1 Máquinas de lavar loiça e doseadores;1540,00;893,20;0,00;1
+9;set;C13;Restaurante Brasa & Sal, Lda.;rest;Equipamentos;E2 Carrinhos e utensílios profissionais;660,00;409,20;0,00;1
+9;set;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;1303,22;781,93;0,00;4
+9;set;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;977,21;664,50;0,00;4
+9;set;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;355,72;206,32;0,00;4
+9;set;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;1268,91;964,38;0,00;5
+9;set;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;566,35;441,75;0,00;5
+9;set;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A3 Vinhos;1266,67;912,01;0,00;5
+9;set;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;963,67;616,74;0,00;5
+9;set;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Equipamentos;E1 Máquinas de lavar loiça e doseadores;6150,00;3567,00;0,00;2
+9;set;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;930,00;576,60;0,00;1
+9;set;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;3785,78;2271,47;0,00;5
+9;set;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2610,18;1774,92;0,00;5
+9;set;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1513,55;877,86;0,00;5
+9;set;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1460,00;0,00;116,80;1
+9;set;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1524,73;0,00;533,66;5
+9;set;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;4715,36;3895,30;0,00;6
+9;set;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;6000,65;5087,50;0,00;6
+9;set;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;3497,00;2280,65;0,00;6
+9;set;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;3393,61;2508,33;0,00;6
+9;set;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;728,60;437,16;0,00;1
+9;set;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H2 Papel e descartáveis;538,24;366,00;0,00;1
+9;set;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;414,77;240,57;0,00;1
+9;set;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;508,67;386,59;0,00;3
+9;set;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;204,45;159,47;0,00;3
+9;set;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A3 Vinhos;138,43;99,67;0,00;3
+9;set;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;884,00;565,76;0,00;3
+9;set;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;347,96;208,78;0,00;3
+9;set;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;360,17;244,91;0,00;3
+9;set;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;744,16;565,56;0,00;4
+9;set;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;651,14;507,89;0,00;4
+9;set;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A3 Vinhos;771,14;555,22;0,00;4
+9;set;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;600,53;384,34;0,00;4
+9;set;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;975,02;585,02;0,00;4
+9;set;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;656,25;446,25;0,00;4
+9;set;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;256,02;148,50;0,00;4
+9;set;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;492,63;295,58;0,00;1
+9;set;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;373,07;253,69;0,00;1
+9;set;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;226,97;131,64;0,00;1
+9;set;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;197,27;0,00;69,04;1
+9;set;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;465,28;279,17;0,00;1
+9;set;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;445,75;303,11;0,00;1
+9;set;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;249,25;144,56;0,00;1
+9;set;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;994,52;755,83;0,00;5
+9;set;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;517,50;403,65;0,00;5
+9;set;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A3 Vinhos;1037,66;747,12;0,00;5
+9;set;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;661,53;423,38;0,00;5
+9;set;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2768,25;1660,95;0,00;5
+9;set;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2045,88;1391,21;0,00;5
+9;set;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1228,53;712,56;0,00;5
+9;set;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1150,00;0,00;92,00;1
+9;set;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1221,05;0,00;427,36;5
+9;set;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;348,11;264,56;0,00;3
+9;set;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;229,39;178,92;0,00;3
+9;set;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;110,55;79,60;0,00;3
+9;set;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;557,00;356,48;0,00;3
+9;set;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;322,08;193,25;0,00;3
+9;set;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;326,38;221,94;0,00;3
+9;set;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H1 Químicos de limpeza profissional;3609,88;2165,92;0,00;3
+9;set;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H2 Papel e descartáveis;492,29;334,75;0,00;3
+9;set;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;205,63;119,27;0,00;3
+9;set;C23;Lavandaria Bolha Branca, Lda.;lav;Serviços de manutenção;S2 Assistência técnica avulsa;218,93;0,00;76,62;3
+9;set;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;674,06;404,44;0,00;2
+9;set;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;495,64;337,04;0,00;2
+9;set;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;284,70;165,12;0,00;2
+9;set;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;464,65;353,13;0,00;3
+9;set;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;398,25;310,63;0,00;3
+9;set;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A3 Vinhos;435,14;313,30;0,00;3
+9;set;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;420,78;269,29;0,00;3
+9;set;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;658,71;395,23;0,00;3
+9;set;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;464,14;315,62;0,00;3
+9;set;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;142,60;82,71;0,00;3
+10;out;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;2769,58;2391,92;0,00;8
+10;out;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;1221,63;1082,80;0,00;8
+10;out;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A3 Vinhos;2350,63;1923,23;0,00;8
+10;out;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;1862,48;1354,54;0,00;8
+10;out;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Equipamentos;E1 Máquinas de lavar loiça e doseadores;3740,00;2465,00;0,00;1
+10;out;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;1600,00;1127,27;0,00;1
+10;out;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;6709,12;4574,40;0,00;8
+10;out;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;5369,61;4149,24;0,00;8
+10;out;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;3078,13;2028,76;0,00;8
+10;out;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;2950,00;0,00;236,00;1
+10;out;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;2777,33;0,00;972,06;8
+10;out;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;980,04;744,83;0,00;5
+10;out;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;414,54;323,34;0,00;5
+10;out;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A3 Vinhos;697,34;502,09;0,00;5
+10;out;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;709,95;454,36;0,00;5
+10;out;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2226,47;1335,88;0,00;5
+10;out;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;1787,75;1215,66;0,00;5
+10;out;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1037,17;601,57;0,00;5
+10;out;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1090,00;0,00;87,20;1
+10;out;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1196,58;0,00;418,80;5
+10;out;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;574,39;436,53;0,00;4
+10;out;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;461,07;359,64;0,00;4
+10;out;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A3 Vinhos;589,51;424,44;0,00;4
+10;out;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;392,55;251,24;0,00;4
+10;out;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;716,73;430,04;0,00;4
+10;out;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;557,70;379,24;0,00;4
+10;out;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;170,20;98,71;0,00;4
+10;out;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;1070,81;642,48;0,00;2
+10;out;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;664,87;452,11;0,00;2
+10;out;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;416,29;241,45;0,00;2
+10;out;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;426,83;0,00;149,39;2
+10;out;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;1643,12;1248,77;0,00;4
+10;out;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;1872,86;1460,83;0,00;4
+10;out;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;1238,01;742,81;0,00;4
+10;out;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;916,13;622,97;0,00;4
+10;out;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;365,45;277,74;0,00;8
+10;out;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;169,16;131,94;0,00;8
+10;out;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;73,94;53,24;0,00;8
+10;out;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;621,79;397,95;0,00;8
+10;out;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;223,35;134,01;0,00;8
+10;out;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;260,16;176,90;0,00;8
+10;out;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;749,44;569,58;0,00;4
+10;out;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;334,08;260,58;0,00;4
+10;out;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A3 Vinhos;155,47;111,93;0,00;4
+10;out;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;1239,80;793,46;0,00;4
+10;out;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;535,02;321,01;0,00;4
+10;out;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;447,87;304,54;0,00;4
+10;out;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A1 Água engarrafada;988,12;750,97;0,00;4
+10;out;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A2 Conservas e leguminosas;1929,69;1505,15;0,00;4
+10;out;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H1 Químicos de limpeza profissional;2529,94;1517,97;0,00;4
+10;out;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H2 Papel e descartáveis;2393,59;1627,64;0,00;4
+10;out;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1475,20;855,62;0,00;4
+10;out;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;380,02;288,81;0,00;3
+10;out;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;246,95;192,62;0,00;3
+10;out;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A3 Vinhos;138,98;100,07;0,00;3
+10;out;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;782,78;500,98;0,00;3
+10;out;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;337,26;202,36;0,00;3
+10;out;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;293,09;199,31;0,00;3
+10;out;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;1232,15;739,29;0,00;2
+10;out;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;756,66;514,53;0,00;2
+10;out;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;577,60;335,01;0,00;2
+10;out;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;755,60;453,36;0,00;2
+10;out;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;675,82;459,56;0,00;2
+10;out;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;380,58;220,74;0,00;2
+10;out;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;292,10;222,00;0,00;3
+10;out;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;152,65;119,06;0,00;3
+10;out;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A3 Vinhos;322,53;232,22;0,00;3
+10;out;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;188,78;120,82;0,00;3
+10;out;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;855,63;513,38;0,00;3
+10;out;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;546,41;371,55;0,00;3
+10;out;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;342,03;198,37;0,00;3
+10;out;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;330,00;0,00;26,40;1
+10;out;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;314,47;0,00;110,07;3
+10;out;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;759,50;577,22;0,00;4
+10;out;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;893,95;697,28;0,00;4
+10;out;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A3 Vinhos;1151,75;829,26;0,00;4
+10;out;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;634,60;406,13;0,00;4
+10;out;C13;Restaurante Brasa & Sal, Lda.;rest;Equipamentos;E1 Máquinas de lavar loiça e doseadores;2400,00;1392,00;0,00;1
+10;out;C13;Restaurante Brasa & Sal, Lda.;rest;Equipamentos;E2 Carrinhos e utensílios profissionais;1030,00;638,60;0,00;1
+10;out;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;1214,89;728,93;0,00;4
+10;out;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;806,58;548,48;0,00;4
+10;out;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;312,69;181,36;0,00;4
+10;out;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;1258,24;956,27;0,00;5
+10;out;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;688,60;537,10;0,00;5
+10;out;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A3 Vinhos;1234,04;888,50;0,00;5
+10;out;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;938,77;600,81;0,00;5
+10;out;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Equipamentos;E1 Máquinas de lavar loiça e doseadores;3340,00;1937,20;0,00;1
+10;out;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;1430,00;886,60;0,00;1
+10;out;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;3125,88;1875,51;0,00;5
+10;out;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2555,98;1738,08;0,00;5
+10;out;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1665,53;966,01;0,00;5
+10;out;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1440,00;0,00;115,20;1
+10;out;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1437,57;0,00;503,15;5
+10;out;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;4405,42;3639,25;0,00;6
+10;out;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;5092,74;4317,75;0,00;6
+10;out;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;2891,67;1885,87;0,00;6
+10;out;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;3253,22;2404,56;0,00;6
+10;out;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;799,57;479,74;0,00;1
+10;out;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H2 Papel e descartáveis;401,82;273,24;0,00;1
+10;out;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;373,17;216,44;0,00;1
+10;out;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;464,14;352,74;0,00;3
+10;out;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;217,68;169,79;0,00;3
+10;out;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A3 Vinhos;144,42;103,99;0,00;3
+10;out;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;837,47;535,99;0,00;3
+10;out;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;395,25;237,15;0,00;3
+10;out;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;380,20;258,54;0,00;3
+10;out;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;554,40;421,35;0,00;4
+10;out;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;641,50;500,37;0,00;4
+10;out;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A3 Vinhos;762,23;548,80;0,00;4
+10;out;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;503,69;322,36;0,00;4
+10;out;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;912,33;547,40;0,00;4
+10;out;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;650,32;442,22;0,00;4
+10;out;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;202,48;117,44;0,00;4
+10;out;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;678,58;407,15;0,00;1
+10;out;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;384,67;261,58;0,00;1
+10;out;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;219,98;127,59;0,00;1
+10;out;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;298,01;0,00;104,30;1
+10;out;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;475,05;285,03;0,00;1
+10;out;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;351,09;238,74;0,00;1
+10;out;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;244,56;141,84;0,00;1
+10;out;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;1066,02;810,18;0,00;5
+10;out;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;499,62;389,69;0,00;5
+10;out;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A3 Vinhos;922,37;664,11;0,00;5
+10;out;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;731,86;468,39;0,00;5
+10;out;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2403,66;1442,20;0,00;5
+10;out;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2311,59;1571,88;0,00;5
+10;out;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1548,47;898,11;0,00;5
+10;out;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1240,00;0,00;99,20;1
+10;out;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1335,73;0,00;467,51;5
+10;out;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;302,20;229,68;0,00;3
+10;out;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;136,62;106,56;0,00;3
+10;out;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;90,14;64,90;0,00;3
+10;out;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;450,69;288,44;0,00;3
+10;out;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;261,19;156,71;0,00;3
+10;out;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;235,31;160,01;0,00;3
+10;out;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H1 Químicos de limpeza profissional;4584,69;2750,82;0,00;3
+10;out;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H2 Papel e descartáveis;452,24;307,52;0,00;3
+10;out;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;253,35;146,94;0,00;3
+10;out;C23;Lavandaria Bolha Branca, Lda.;lav;Serviços de manutenção;S2 Assistência técnica avulsa;241,84;0,00;84,65;3
+10;out;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;581,78;349,07;0,00;2
+10;out;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;517,86;352,15;0,00;2
+10;out;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;296,87;172,18;0,00;2
+10;out;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;474,70;360,77;0,00;3
+10;out;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;427,23;333,24;0,00;3
+10;out;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A3 Vinhos;572,17;411,96;0,00;3
+10;out;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;354,54;226,90;0,00;3
+10;out;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;745,41;447,24;0,00;3
+10;out;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;508,07;345,49;0,00;3
+10;out;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;132,78;77,01;0,00;3
+11;nov;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;2564,12;2214,48;0,00;8
+11;nov;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;1072,90;950,98;0,00;8
+11;nov;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A3 Vinhos;2259,57;1848,74;0,00;8
+11;nov;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;1651,14;1200,82;0,00;8
+11;nov;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;7122,34;4856,15;0,00;8
+11;nov;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;4939,37;3816,79;0,00;8
+11;nov;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;2992,63;1972,43;0,00;8
+11;nov;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;2850,00;0,00;228,00;1
+11;nov;C01;Grupo Hoteleiro Atalaia, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;2888,16;0,00;1010,86;8
+11;nov;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;1047,08;795,79;0,00;5
+11;nov;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;391,33;305,23;0,00;5
+11;nov;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A3 Vinhos;907,37;653,30;0,00;5
+11;nov;C02;Hotel Miradouro do Lis, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;687,85;440,23;0,00;5
+11;nov;C02;Hotel Miradouro do Lis, Lda.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;1480,00;917,60;0,00;1
+11;nov;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2432,80;1459,67;0,00;5
+11;nov;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;1954,74;1329,22;0,00;5
+11;nov;C02;Hotel Miradouro do Lis, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1340,09;777,25;0,00;5
+11;nov;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;6000,00;0,00;480,00;1
+11;nov;C02;Hotel Miradouro do Lis, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1149,34;0,00;402,27;5
+11;nov;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;488,03;370,90;0,00;4
+11;nov;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;405,42;316,24;0,00;4
+11;nov;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A3 Vinhos;576,16;414,83;0,00;4
+11;nov;C03;Restaurante O Lagar Velho, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;419,39;268,41;0,00;4
+11;nov;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;726,59;435,95;0,00;4
+11;nov;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;402,05;273,39;0,00;4
+11;nov;C03;Restaurante O Lagar Velho, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;158,33;91,83;0,00;4
+11;nov;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;701,80;421,08;0,00;2
+11;nov;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;638,01;433,84;0,00;2
+11;nov;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;502,79;291,62;0,00;2
+11;nov;C04;Clínica Dentária Sorriso Alto, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;453,62;0,00;158,76;2
+11;nov;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;1323,37;1005,76;0,00;4
+11;nov;C05;Colégio Pinhal Manso, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;1767,33;1378,53;0,00;4
+11;nov;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;1023,89;614,34;0,00;4
+11;nov;C05;Colégio Pinhal Manso, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;1180,87;802,99;0,00;4
+11;nov;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;387,42;294,45;0,00;8
+11;nov;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;184,07;143,57;0,00;8
+11;nov;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;98,99;71,28;0,00;8
+11;nov;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;670,63;429,20;0,00;8
+11;nov;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;285,35;171,22;0,00;8
+11;nov;C06;Cafetaria Ponte Nova, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;256,42;174,38;0,00;8
+11;nov;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;572,84;435,36;0,00;4
+11;nov;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;251,15;195,89;0,00;4
+11;nov;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A3 Vinhos;134,32;96,70;0,00;4
+11;nov;C07;Pastelaria Doce Mondego, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;1029,56;658,92;0,00;4
+11;nov;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;398,29;238,98;0,00;4
+11;nov;C07;Pastelaria Doce Mondego, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;400,86;272,59;0,00;4
+11;nov;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A1 Água engarrafada;930,69;707,32;0,00;4
+11;nov;C08;Lar Residencial Vale Sereno, IPSS;lar;Alimentar HORECA;A2 Conservas e leguminosas;1907,03;1487,48;0,00;4
+11;nov;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H1 Químicos de limpeza profissional;2862,23;1717,34;0,00;4
+11;nov;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H2 Papel e descartáveis;1903,12;1294,12;0,00;4
+11;nov;C08;Lar Residencial Vale Sereno, IPSS;lar;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1252,56;726,48;0,00;4
+11;nov;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;476,10;361,83;0,00;3
+11;nov;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;231,46;180,53;0,00;3
+11;nov;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A3 Vinhos;111,02;79,94;0,00;3
+11;nov;C09;Bar Esplanada do Cais, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;762,89;488,24;0,00;3
+11;nov;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;287,84;172,71;0,00;3
+11;nov;C09;Bar Esplanada do Cais, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;342,49;232,89;0,00;3
+11;nov;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;1195,23;717,14;0,00;2
+11;nov;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;927,31;630,57;0,00;2
+11;nov;C10;Nortelógica Escritórios, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;546,17;316,78;0,00;2
+11;nov;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;823,83;494,30;0,00;2
+11;nov;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;685,91;466,42;0,00;2
+11;nov;C11;Ginásio ForçaViva, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;361,71;209,79;0,00;2
+11;nov;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;275,90;209,68;0,00;3
+11;nov;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;118,71;92,59;0,00;3
+11;nov;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A3 Vinhos;239,71;172,59;0,00;3
+11;nov;C12;Hostel Rota do Atlântico, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;178,81;114,44;0,00;3
+11;nov;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;822,43;493,46;0,00;3
+11;nov;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;601,93;409,31;0,00;3
+11;nov;C12;Hostel Rota do Atlântico, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;398,27;231,00;0,00;3
+11;nov;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;330,00;0,00;26,40;1
+11;nov;C12;Hostel Rota do Atlântico, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;307,89;0,00;107,77;3
+11;nov;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;652,51;495,91;0,00;4
+11;nov;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;817,20;637,41;0,00;4
+11;nov;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A3 Vinhos;980,61;706,04;0,00;4
+11;nov;C13;Restaurante Brasa & Sal, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;585,99;375,03;0,00;4
+11;nov;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;1053,37;632,02;0,00;4
+11;nov;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;739,48;502,85;0,00;4
+11;nov;C13;Restaurante Brasa & Sal, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;265,94;154,24;0,00;4
+11;nov;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A1 Água engarrafada;1066,77;810,75;0,00;5
+11;nov;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;482,34;376,22;0,00;5
+11;nov;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A3 Vinhos;862,77;621,20;0,00;5
+11;nov;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;735,25;470,56;0,00;5
+11;nov;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2592,88;1555,73;0,00;5
+11;nov;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2072,06;1408,99;0,00;5
+11;nov;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1232,76;715,00;0,00;5
+11;nov;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1150,00;0,00;92,00;1
+11;nov;C14;Hotel Termal Ribeira Fria, S.A.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1157,08;0,00;404,98;5
+11;nov;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A1 Água engarrafada;3951,21;3264,05;0,00;6
+11;nov;C15;Refeitório Industrial Metalis, Lda.;cant;Alimentar HORECA;A2 Conservas e leguminosas;5122,48;4342,98;0,00;6
+11;nov;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H1 Químicos de limpeza profissional;3273,83;2135,11;0,00;6
+11;nov;C15;Refeitório Industrial Metalis, Lda.;cant;Higiene e Limpeza;H2 Papel e descartáveis;3010,87;2225,41;0,00;6
+11;nov;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;562,68;337,61;0,00;1
+11;nov;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H2 Papel e descartáveis;442,60;300,97;0,00;1
+11;nov;C16;Condomínio Torres do Liz;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;293,38;170,16;0,00;1
+11;nov;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;439,85;334,29;0,00;3
+11;nov;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;263,65;205,65;0,00;3
+11;nov;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A3 Vinhos;112,72;81,16;0,00;3
+11;nov;C17;Padaria Trigo Dourado, Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;769,66;492,58;0,00;3
+11;nov;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;337,09;202,25;0,00;3
+11;nov;C17;Padaria Trigo Dourado, Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;345,67;235,06;0,00;3
+11;nov;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;571,70;434,49;0,00;4
+11;nov;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;561,66;438,09;0,00;4
+11;nov;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A3 Vinhos;731,13;526,42;0,00;4
+11;nov;C18;Restaurante Maré Viva, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;496,09;317,50;0,00;4
+11;nov;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;811,43;486,85;0,00;4
+11;nov;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;640,31;435,41;0,00;4
+11;nov;C18;Restaurante Maré Viva, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;204,51;118,61;0,00;4
+11;nov;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H1 Químicos de limpeza profissional;476,43;285,86;0,00;1
+11;nov;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H2 Papel e descartáveis;321,30;218,48;0,00;1
+11;nov;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;266,76;154,72;0,00;1
+11;nov;C19;Clínica Veterinária Quatro Patas, Lda.;clin;Serviços de manutenção;S2 Assistência técnica avulsa;302,03;0,00;105,71;1
+11;nov;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;330,38;198,23;0,00;1
+11;nov;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;228,29;155,24;0,00;1
+11;nov;C20;Centro de Estudos Saber Mais, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;235,89;136,82;0,00;1
+11;nov;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A1 Água engarrafada;1017,35;773,18;0,00;5
+11;nov;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A2 Conservas e leguminosas;476,63;371,76;0,00;5
+11;nov;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A3 Vinhos;989,16;712,20;0,00;5
+11;nov;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Alimentar HORECA;A4 Café em grão e cafetaria;737,55;472,04;0,00;5
+11;nov;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Equipamentos;E1 Máquinas de lavar loiça e doseadores;3040,00;1763,20;0,00;1
+11;nov;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Equipamentos;E2 Carrinhos e utensílios profissionais;1300,00;806,00;0,00;1
+11;nov;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H1 Químicos de limpeza profissional;2940,30;1764,17;0,00;5
+11;nov;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H2 Papel e descartáveis;2047,68;1392,42;0,00;5
+11;nov;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;1359,77;788,67;0,00;5
+11;nov;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S1 Contratos de manutenção;1110,00;0,00;88,80;1
+11;nov;C21;Hotel Quinta das Sobreiras, Lda.;hotel;Serviços de manutenção;S2 Assistência técnica avulsa;1278,80;0,00;447,57;5
+11;nov;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A1 Água engarrafada;336,00;255,35;0,00;3
+11;nov;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A2 Conservas e leguminosas;149,62;116,70;0,00;3
+11;nov;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A3 Vinhos;93,95;67,64;0,00;3
+11;nov;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Alimentar HORECA;A4 Café em grão e cafetaria;512,20;327,82;0,00;3
+11;nov;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H1 Químicos de limpeza profissional;219,81;131,89;0,00;3
+11;nov;C22;Snack-Bar O Petisco, Unipessoal Lda.;cafe;Higiene e Limpeza;H2 Papel e descartáveis;208,08;141,50;0,00;3
+11;nov;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H1 Químicos de limpeza profissional;2599,58;1559,75;0,00;3
+11;nov;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H2 Papel e descartáveis;380,42;258,69;0,00;3
+11;nov;C23;Lavandaria Bolha Branca, Lda.;lav;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;198,20;114,96;0,00;3
+11;nov;C23;Lavandaria Bolha Branca, Lda.;lav;Serviços de manutenção;S2 Assistência técnica avulsa;172,67;0,00;60,44;3
+11;nov;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H1 Químicos de limpeza profissional;677,07;406,24;0,00;2
+11;nov;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H2 Papel e descartáveis;587,49;399,49;0,00;2
+11;nov;C24;Alojamento Casa do Largo, Lda.;escr;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;293,87;170,45;0,00;2
+11;nov;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A1 Água engarrafada;373,36;283,75;0,00;3
+11;nov;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A2 Conservas e leguminosas;340,99;265,97;0,00;3
+11;nov;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A3 Vinhos;501,94;361,40;0,00;3
+11;nov;C25;Cervejaria Âncora Dourada, Lda.;rest;Alimentar HORECA;A4 Café em grão e cafetaria;338,86;216,87;0,00;3
+11;nov;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H1 Químicos de limpeza profissional;646,50;387,90;0,00;3
+11;nov;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H2 Papel e descartáveis;443,27;301,42;0,00;3
+11;nov;C25;Cervejaria Âncora Dourada, Lda.;rest;Higiene e Limpeza;H3 Higiene pessoal e consumíveis de doseadores;131,26;76,13;0,00;3

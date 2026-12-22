@@ -1,0 +1,128 @@
+﻿ALBARRA DISTRIBUICAO PROFISSIONAL LDA - RAZAO DA CONTA 1201 - BANCO ONDINA
+Periodo: 11/2026 (antes do fecho)
+Empresa ficticia criada para fins de formacao
+
+Data;Diario;N lanc;Documento;Descricao;Debito;Credito;Saldo
+01/11/2026;;;;Saldo transitado de outubro;;;58642,37
+02/11/2026;BCO1;17;REC FT 0852;Recebimento Colégio Pinhal Manso, Lda.;1936,32;;60578,69
+02/11/2026;BCO1;18;REC FT 0925;Recebimento Cafetaria Ponte Nova, Unipessoal Lda.;256,54;;60835,23
+02/11/2026;BCO1;19;REC FT 0861;Recebimento Pastelaria Doce Mondego, Lda.;857,33;;61692,56
+02/11/2026;BCO1;20;REC FT 0773;Recebimento Hotel Termal Ribeira Fria, S.A.;3832,22;;65524,78
+02/11/2026;BCO1;21;REC FT 0746;Recebimento Refeitório Industrial Metalis, Lda.;4205,20;;69729,98
+02/11/2026;BCO1;22;REC FT 0917;Recebimento Centro de Estudos Saber Mais, Lda.;1316,96;;71046,94
+02/11/2026;BCO1;23;REC FT 0906;Recebimento Snack-Bar O Petisco, Unipessoal Lda.;557,42;;71604,36
+02/11/2026;BCO1;24;REC FT 0845;Recebimento Alojamento Casa do Largo, Lda.;885,39;;72489,75
+02/11/2026;BCO1;25;REC FT 0796;Recebimento Cervejaria Âncora Dourada, Lda.;1145,60;;73635,35
+02/11/2026;BCO1;26;PAG F 2026/714;Pagamento Imobiliária Quinta do Engenho, Lda.;;4200,00;69435,35
+03/11/2026;BCO1;34;REC FT 0876;Recebimento Hotel Miradouro do Lis, Lda.;1340,70;;70776,05
+03/11/2026;BCO1;35;REC FT 0840;Recebimento Restaurante Brasa & Sal, Lda.;1852,27;;72628,32
+03/11/2026;BCO1;36;REC FT 0874;Recebimento Lavandaria Bolha Branca, Lda.;2115,74;;74744,06
+03/11/2026;BCO1;37;TRF INT;Transferência interna Banco Ondina para Caixa Rocio;;5000,00;69744,06
+04/11/2026;BCO1;44;REC FT 0912, FT 0944;Recebimento Cafetaria Ponte Nova, Unipessoal Lda.;462,11;;70206,17
+04/11/2026;BCO1;45;REC FT 0784;Recebimento Hotel Termal Ribeira Fria, S.A.;3023,52;;73229,69
+05/11/2026;BCO1;50;REC FT 0846;Recebimento Colégio Pinhal Manso, Lda.;1747,12;;74976,81
+05/11/2026;BCO1;51;REC FT 0770;Recebimento Refeitório Industrial Metalis, Lda.;3778,51;;78755,32
+05/11/2026;BCO1;52;REC FT 0864;Recebimento Padaria Trigo Dourado, Lda.;1030,28;;79785,60
+05/11/2026;BCO1;53;REC FT 0829;Recebimento Hotel Quinta das Sobreiras, Lda.;2355,68;;82141,28
+05/11/2026;BCO1;54;REC FT 0942;Recebimento Snack-Bar O Petisco, Unipessoal Lda.;574,31;;82715,59
+05/11/2026;BCO1;55;PAG FT 2026A/999;Pagamento Bit&Byte Informática, Lda.;;116,85;82598,74
+06/11/2026;BCO1;64;REC FT 0897;Recebimento Clínica Dentária Sorriso Alto, Lda.;1548,64;;84147,38
+06/11/2026;BCO1;65;REC FT 0869;Recebimento Colégio Pinhal Manso, Lda.;1970,48;;86117,86
+06/11/2026;BCO1;66;REC FT 0878;Recebimento Hostel Rota do Atlântico, Lda.;405,90;;86523,76
+06/11/2026;BCO1;67;REC FT 0817;Recebimento Cervejaria Âncora Dourada, Lda.;1140,27;;87664,03
+06/11/2026;BCO1;68;PAG FAC 2026/281;Pagamento Químicos Ferreira & Filhos, Lda.;;11144,75;76519,28
+06/11/2026;BCO1;69;PAG FT 2026A/354, FT 2026A/359;Pagamento PapelNobre Descartáveis, S.A.;;17763,64;58755,64
+06/11/2026;BCO1;70;PAG F 2026/369;Pagamento Dosiquímica Portugal, Lda.;;4955,50;53800,14
+06/11/2026;BCO1;71;PAG FT 2026A/438;Pagamento Vinhos Encosta Real, Lda.;;3845,64;49954,50
+06/11/2026;BCO1;72;FS cartão;Alojamento comercial E06, visita a cliente em Lisboa - Alojamento Tejo Azul (fatura simplificada);;142,00;49812,50
+09/11/2026;BCO1;79;REC FT 0871, FT 0883;Recebimento Hotel Miradouro do Lis, Lda.;4638,20;;54450,70
+09/11/2026;BCO1;80;REC FT 0911;Recebimento Clínica Dentária Sorriso Alto, Lda.;1623,28;;56073,98
+09/11/2026;BCO1;81;REC FT 0933;Recebimento Cafetaria Ponte Nova, Unipessoal Lda.;246,27;;56320,25
+09/11/2026;BCO1;82;REC FT 0779;Recebimento Hotel Termal Ribeira Fria, S.A.;1795,80;;58116,05
+09/11/2026;BCO1;83;REC FT 0752, FT 0764;Recebimento Refeitório Industrial Metalis, Lda.;7238,76;;65354,81
+09/11/2026;BCO1;84;PAG FT 2026A/722;Pagamento Combustíveis Serrano Frota, Lda.;;3419,40;61935,41
+09/11/2026;BCO1;85;PAG FT A2026/1099;Pagamento Alarmes Sentinela Centro, Lda.;;116,85;61818,56
+10/11/2026;BCO1;94;REC FT 0709, FT 0712, FT 0722, FT 0723, FT 0740;Recebimento Grupo Hoteleiro Atalaia, S.A.;29906,44;;91725,00
+10/11/2026;BCO1;95;REC FT 0857;Recebimento Colégio Pinhal Manso, Lda.;2119,51;;93844,51
+10/11/2026;BCO1;96;REC FT 0947;Recebimento Cafetaria Ponte Nova, Unipessoal Lda.;274,46;;94118,97
+10/11/2026;BCO1;97;REC FT 0790, FT 0794;Recebimento Lar Residencial Vale Sereno, IPSS;5325,96;;99444,93
+10/11/2026;BCO1;98;REC FT 0873;Recebimento Restaurante Brasa & Sal, Lda.;1753,69;;101198,62
+10/11/2026;BCO1;99;REC FT 0785;Recebimento Refeitório Industrial Metalis, Lda.;3000,59;;104199,21
+10/11/2026;BCO1;100;REC FT 0865;Recebimento Restaurante Maré Viva, Lda.;1454,07;;105653,28
+10/11/2026;BCO1;101;REC FT 0843;Recebimento Hotel Quinta das Sobreiras, Lda.;2433,00;;108086,28
+11/11/2026;BCO1;110;REC FT 0893;Recebimento Hostel Rota do Atlântico, Lda.;1166,19;;109252,47
+11/11/2026;BCO1;111;REC FT 0885;Recebimento Restaurante Brasa & Sal, Lda.;4218,90;;113471,37
+12/11/2026;BCO1;115;REC FT 0870;Recebimento Restaurante Brasa & Sal, Lda.;1705,20;;115176,57
+12/11/2026;BCO1;116;REC FT 0802;Recebimento Hotel Termal Ribeira Fria, S.A.;3292,29;;118468,86
+12/11/2026;BCO1;117;REC FT 0928;Recebimento Condomínio Torres do Liz;1936,71;;120405,57
+12/11/2026;BCO1;118;REC FT 0918;Recebimento Lavandaria Bolha Branca, Lda.;2398,60;;122804,17
+13/11/2026;BCO1;122;REC FT 0853;Recebimento Hotel Quinta das Sobreiras, Lda.;2324,45;;125128,62
+13/11/2026;BCO1;123;REC FT 0907;Recebimento Lavandaria Bolha Branca, Lda.;2267,91;;127396,53
+13/11/2026;BCO1;124;PAG FAC 2026/285;Pagamento Químicos Ferreira & Filhos, Lda.;;11551,83;115844,70
+13/11/2026;BCO1;125;PAG FT 2026A/364;Pagamento PapelNobre Descartáveis, S.A.;;7558,57;108286,13
+13/11/2026;BCO1;126;PAG FT A2026/429;Pagamento Águas da Fonte Serrana, S.A.;;7425,83;100860,30
+13/11/2026;BCO1;127;PAG FAC 2026/530;Pagamento Utensílios Pro Horeca, Lda.;;3339,17;97521,13
+13/11/2026;BCO1;128;PAG FAC 2026/530;Pagamento Utensílios Pro Horeca, Lda.;;3339,17;94181,96
+13/11/2026;BCO1;129;PAG FT 2026A/858;Pagamento Gabinete Contas Certas, Lda.;;799,50;93382,46
+13/11/2026;BCO1;130;PAG FAC 2026/945;Pagamento Criativa Comunicação Visual, Lda.;;467,40;92915,06
+13/11/2026;BCO1;131;FS cartão;Portes de correio registado (cartas de cobrança) - CTT, correio registado;;18,60;92896,46
+16/11/2026;BCO1;136;REC FT 0903;Recebimento Hotel Miradouro do Lis, Lda.;2292,96;;95189,42
+16/11/2026;BCO1;137;REC FT 0884;Recebimento Colégio Pinhal Manso, Lda.;1609,55;;96798,97
+16/11/2026;BCO1;138;REC FT 0926;Recebimento Nortelógica Escritórios, Lda.;1596,39;;98395,36
+16/11/2026;BCO1;139;REC FT 0904;Recebimento Ginásio ForçaViva, Lda.;1249,13;;99644,49
+16/11/2026;BCO1;140;REC FT 0900;Recebimento Hostel Rota do Atlântico, Lda.;1215,29;;100859,78
+16/11/2026;BCO1;141;REC FT 0894;Recebimento Restaurante Brasa & Sal, Lda.;1655,99;;102515,77
+16/11/2026;BCO1;142;REC FT 0905;Recebimento Restaurante Maré Viva, Lda.;1156,26;;103672,03
+16/11/2026;BCO1;143;PAG FAC 2026/679;Pagamento Telcomar Comunicações, S.A.;;478,47;103193,56
+17/11/2026;BCO1;151;REC FT 0966;Recebimento Cafetaria Ponte Nova, Unipessoal Lda.;269,87;;103463,43
+17/11/2026;BCO1;152;REC FT 0815;Recebimento Hotel Termal Ribeira Fria, S.A.;3813,00;;107276,43
+17/11/2026;BCO1;153;REC FT 0799;Recebimento Refeitório Industrial Metalis, Lda.;3430,25;;110706,68
+17/11/2026;BCO1;154;REC FT 0895;Recebimento Restaurante Maré Viva, Lda.;1288,74;;111995,42
+18/11/2026;BCO1;162;REC FT 0891;Recebimento Colégio Pinhal Manso, Lda.;1615,36;;113610,78
+18/11/2026;BCO1;163;TRF INT;Transferência interna Banco Ondina para Caixa Rocio;;10000,00;103610,78
+19/11/2026;BCO1;169;REC FT 0827;Recebimento Hotel Termal Ribeira Fria, S.A.;3254,82;;106865,60
+19/11/2026;BCO1;170;REC FT 0803;Recebimento Refeitório Industrial Metalis, Lda.;3717,64;;110583,24
+19/11/2026;BCO1;171;REC FT 0880;Recebimento Hotel Quinta das Sobreiras, Lda.;2370,69;;112953,93
+19/11/2026;BCO1;172;FS cartão;Jantar com administração do Grupo Hoteleiro Atalaia - Tasca do Largo (fatura simplificada);;186,40;112767,53
+20/11/2026;BCO1;180;REC FT 0898;Recebimento Colégio Pinhal Manso, Lda.;1567,33;;114334,86
+20/11/2026;BCO1;181;REC FT 0901;Recebimento Restaurante Brasa & Sal, Lda.;1810,60;;116145,46
+20/11/2026;BCO1;182;REC FT 0929;Recebimento Padaria Trigo Dourado, Lda.;975,45;;117120,91
+20/11/2026;BCO1;183;PAG FAC 2026/289;Pagamento Químicos Ferreira & Filhos, Lda.;;8803,47;108317,44
+20/11/2026;BCO1;184;PAG F 2026/375;Pagamento Dosiquímica Portugal, Lda.;;4614,26;103703,18
+20/11/2026;BCO1;185;PAG FT A2026/436;Pagamento Águas da Fonte Serrana, S.A.;;7636,35;96066,83
+20/11/2026;BCO1;186;PAG F 2026/494;Pagamento Torrefação Grão Nobre, Lda.;;4388,39;91678,44
+20/11/2026;BCO1;187;PAG FT A2026/629;Pagamento AquaRegião Abastecimento, S.A.;;135,04;91543,40
+23/11/2026;BCO1;190;REC FT 0919;Recebimento Colégio Pinhal Manso, Lda.;1584,30;;93127,70
+23/11/2026;BCO1;191;REC FT 0999, FT 1004;Recebimento Cafetaria Ponte Nova, Unipessoal Lda.;582,54;;93710,24
+23/11/2026;BCO1;192;REC FT 0938, FT 0945;Recebimento Pastelaria Doce Mondego, Lda.;2111,33;;95821,57
+23/11/2026;BCO1;193;REC FT 0952;Recebimento Padaria Trigo Dourado, Lda.;880,85;;96702,42
+23/11/2026;BCO1;194;REC FT 0866, FT 0881, FT 0889;Recebimento Hotel Quinta das Sobreiras, Lda.;6734,56;;103436,98
+24/11/2026;BCO1;204;REC FT 0841;Recebimento Hotel Termal Ribeira Fria, S.A.;3361,32;;106798,30
+24/11/2026;BCO1;205;REC FT 0908;Recebimento Alojamento Casa do Largo, Lda.;942,89;;107741,19
+24/11/2026;BCO1;206;FS cartão;Estacionamento reunião em Coimbra - Parque de estacionamento (fatura simplificada);;11,50;107729,69
+25/11/2026;BCO1;212;REC FT 0768, FT 0771, FT 0776, FT 0782, FT 0789;Recebimento Grupo Hoteleiro Atalaia, S.A.;23767,59;;131497,28
+25/11/2026;BCO1;213;REC FT 0936;Recebimento Hotel Miradouro do Lis, Lda.;2179,53;;133676,81
+25/11/2026;BCO1;214;DP IVA 2026/09;Pagamento IVA de setembro de 2026;;11898,07;121778,74
+26/11/2026;BCO1;225;REC FT 0922;Recebimento Restaurante Brasa & Sal, Lda.;1727,88;;123506,62
+26/11/2026;BCO1;226;REC FT 0856;Recebimento Hotel Termal Ribeira Fria, S.A.;3234,19;;126740,81
+26/11/2026;BCO1;227;REC FT 0986;Recebimento Snack-Bar O Petisco, Unipessoal Lda.;597,01;;127337,82
+26/11/2026;BCO1;228;PAG FT 2026A/1004;Pagamento Bit&Byte Informática, Lda.;;1414,50;125923,32
+26/11/2026;BCO1;229;TRF INT;Transferência interna Banco Ondina para Caixa Rocio;;20000,00;105923,32
+27/11/2026;BCO1;231;PAG FT 2026A/369;Pagamento PapelNobre Descartáveis, S.A.;;7725,25;98198,07
+27/11/2026;BCO1;232;PAG FAC 2026/374, FAC 2026/377;Pagamento Conservas Mar Salgado, Lda.;;13387,34;84810,73
+27/11/2026;BCO1;233;CHQ 0004587;Pagamento Torrefação Grão Nobre, Lda. - cheque n.º 0004587;;3873,64;80937,09
+27/11/2026;BCO1;234;PAG FT A2026/482;Pagamento Equipotec Máquinas Hotelaria, Lda.;;7078,24;73858,85
+27/11/2026;BCO1;235;PAG FT 2026A/526;Pagamento Técnicos Associados Frio e Calor, Lda.;;4149,93;69708,92
+27/11/2026;BCO1;236;PAG F 2026/579;Pagamento Energia Lumiar, S.A.;;1094,70;68614,22
+27/11/2026;BCO1;237;PAG FT A2026/881;Pagamento Oficina Auto Rodas do Lis, Lda.;;2287,80;66326,42
+27/11/2026;BCO1;238;PAG F 2026/1043;Pagamento Expresso Centro Transportes, Lda.;;569,49;65756,93
+30/11/2026;BCO1;254;REC FT 0953;Recebimento Pastelaria Doce Mondego, Lda.;978,89;;66735,82
+30/11/2026;BCO1;255;REC FT 0970;Recebimento Nortelógica Escritórios, Lda.;1560,29;;68296,11
+30/11/2026;BCO1;256;REC FT 0934;Recebimento Ginásio ForçaViva, Lda.;979,63;;69275,74
+30/11/2026;BCO1;257;REC FT 0832;Recebimento Refeitório Industrial Metalis, Lda.;3324,93;;72600,67
+30/11/2026;BCO1;258;REC FT 0941;Recebimento Padaria Trigo Dourado, Lda.;1013,52;;73614,19
+30/11/2026;BCO1;259;REC FT 0963;Recebimento Clínica Veterinária Quatro Patas, Lda.;1944,93;;75559,12
+30/11/2026;BCO1;260;REC FT 1011;Recebimento Centro de Estudos Saber Mais, Lda.;977,31;;76536,43
+30/11/2026;BCO1;261;REC FT 0971;Recebimento Lavandaria Bolha Branca, Lda.;2138,00;;78674,43
+30/11/2026;BCO1;262;REC FT 0867;Recebimento Cervejaria Âncora Dourada, Lda. (pagamento parcial);597,28;;79271,71
+30/11/2026;BCO1;263;TRF INT;Transferência interna Banco Ondina para Caixa Rocio;;15000,00;64271,71

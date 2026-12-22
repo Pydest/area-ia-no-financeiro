@@ -1,0 +1,18 @@
+﻿ALBARRA DISTRIBUICAO PROFISSIONAL LDA - RAZAO DA CONTA 1202 - CAIXA ROCIO
+Periodo: 11/2026 (antes do fecho)
+Empresa ficticia criada para fins de formacao
+
+Data;Diario;N lanc;Documento;Descricao;Debito;Credito;Saldo
+01/11/2026;;;;Saldo transitado de outubro;;;7915,42
+03/11/2026;BCO1;37;TRF INT;Transferência interna Banco Ondina para Caixa Rocio;5000,00;;12915,42
+05/11/2026;BCO2;56;PAG FT A2026/764;Pagamento Renting Alvor Frota, S.A.;;1414,50;11500,92
+05/11/2026;BCO2;57;PAG FAC 2026/759;Pagamento Seguradora Atlântida Proteção, S.A.;;3840,00;7660,92
+18/11/2026;BCO1;163;TRF INT;Transferência interna Banco Ondina para Caixa Rocio;10000,00;;17660,92
+19/11/2026;BCO2;173;DMR SS 10/2026;Pagamento contribuições Segurança Social outubro;;6628,23;11032,69
+19/11/2026;BCO2;174;DMR AT 10/2026;Pagamento retenções de IRS outubro;;2195,90;8836,79
+25/11/2026;BCO2;215;AV EMP 0098123;Prestação n.º 11 do empréstimo bancário (capital, juros e IS);;2955,00;5881,79
+26/11/2026;BCO1;229;TRF INT;Transferência interna Banco Ondina para Caixa Rocio;20000,00;;25881,79
+27/11/2026;BCO2;239;PAG VENC 11/2026;Pagamento de vencimentos de novembro (12 transferências);;15469,20;10412,59
+27/11/2026;BCO2;240;CR 11/2026;Carregamento cartões refeição novembro (12 x 21 dias);;2419,20;7993,39
+30/11/2026;BCO1;263;TRF INT;Transferência interna Banco Ondina para Caixa Rocio;15000,00;;22993,39
+30/11/2026;BCO2;264;AVISO COM 11/2026;Comissão pacote de negócios Caixa Rocio e IS;;13,00;22980,39
