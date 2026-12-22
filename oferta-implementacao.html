@@ -116,7 +116,14 @@ details p{margin:10px 0 0;font-size:15px}
 @media(min-width:700px){.carr figure{flex-basis:31%}}
 @media(max-width:520px){.duas,.vs{grid-template-columns:1fr}.pecas div{padding:12px 13px}.pecas b{font-size:15px}.pecas span{font-size:13.5px}}
 @media(prefers-reduced-motion:reduce){.cta.pulse{animation:none}.js.liberado .gate{animation:none}.carr{scroll-behavior:auto}}
-</style></head>
+</style><script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1544437900832897');fbq('track','PageView');fbq('trackCustom','Ver_Upsell');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+if(h.indexOf('pay.hotmart.com')>-1)fbq('trackCustom','Clique_Comprar_Upsell');else if(h.indexOf('oferta-arranque')>-1||h.indexOf('obrigado')>-1)fbq('trackCustom','Recusa_Upsell');},true);
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1544437900832897&ev=PageView&noscript=1"/></noscript>
+</head>
 <body>
 <div class="ok"><b>✓ Pedido registado.</b> O acesso ao curso chega ao seu e-mail assim que o pagamento é confirmado (no cartão, é imediato).</div>
 <div class="w">
@@ -327,6 +334,7 @@ s.onerror=function(){v.dispatchEvent(new Event('error'));};document.head.appendC
     if (liberado) return;
     liberado = true;
     raiz.classList.add('liberado');
+    try { if (window.fbq) fbq('trackCustom', 'Botao_Upsell_Apareceu'); } catch (e) {}
   }
   if (!v || typeof v.play !== 'function') { revelar(); return; }
 
