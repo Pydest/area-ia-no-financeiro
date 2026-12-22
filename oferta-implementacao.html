@@ -307,7 +307,7 @@ O seu navegador não reproduz vídeo. A oferta está descrita por escrito logo a
 <p class="rod">Produto independente de formação. Claude é uma marca da Anthropic; este produto não tem qualquer ligação à Anthropic.<br>A Albarrã Distribuição Profissional, Lda. é uma empresa fictícia. Tempos poupados são estimativas.</p>
 
 <script>
-(function(){var v=document.getElementById('vsl-video');if(!v)return;var u='vsl/hls/v2.m3u8';
+(function(){var v=document.getElementById('vsl-video');if(!v)return;var u='vsl/hls/v3.m3u8';
 if(v.canPlayType('application/vnd.apple.mpegurl')){v.src=u;return;}
 var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js';
 s.onload=function(){if(window.Hls&&Hls.isSupported()){var h=new Hls();h.loadSource(u);h.attachMedia(v);h.on(Hls.Events.ERROR,function(e,d){if(d.fatal){v.dispatchEvent(new Event('error'));}});}else{v.dispatchEvent(new Event('error'));}};
@@ -317,7 +317,7 @@ s.onerror=function(){v.dispatchEvent(new Event('error'));};document.head.appendC
 /* Mini VSL com atraso: os botões de compra e o card de preço só aparecem
    quando o vídeo chega ao momento do preço. O link de recusa nunca se esconde. */
 (function(){
-  var PRECO_EM_S = 88;      // segundo do vídeo em que se diz o preço (ajustar ao vídeo final)
+  var PRECO_EM_S = 76;      // segundo do vídeo em que se diz o preço (ajustar ao vídeo final)
   var ESPERA_MAX_S = 120;   // se o vídeo não for reproduzido neste tempo, mostra tudo
   var raiz = document.documentElement;
   var v = document.getElementById('vsl-video');
