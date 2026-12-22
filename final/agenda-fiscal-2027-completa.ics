@@ -1,0 +1,2416 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//IA no Financeiro//Agenda Fiscal 2027//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Agenda Fiscal 2027
+X-WR-TIMEZONE:Europe/Lisbon
+BEGIN:VEVENT
+UID:e000-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Comunicação dos elementos das faturas de dezembro de 2026
+DESCRIPTION:Exportar o SAF-T de faturação do mês anterior\, conferir e
+  comunicar no Portal das Finanças (ou confirmar que o programa comunicou
+  por webservice).\n\nPrazo geral: até ao dia 5 do mês seguinte ao da em
+ issão.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal d
+ o Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Comunicação dos elementos das faturas de dez
+ embro de 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e001-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:DMR de dezembro de 2026 (declaração mensal de remunerações à
+  AT)
+DESCRIPTION:Processamento salarial fechado e conferido com a DMR antes de
+  submeter.\n\nPrazo geral: até ao dia 10 do mês seguinte.\nPrazo desloc
+ ado: o dia 10 é domingo.\n\nPrazos gerais de referência. Confirme no Ca
+ lendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: DMR de dezembro de 2026 (declaração mensal d
+ e remunerações à AT)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e002-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Declaração de remunerações de dezembro de 2026 à Segurança 
+ Social
+DESCRIPTION:Conferir a base de incidência de cada trabalhador com o proc
+ essamento.\n\nPrazo geral: até ao dia 10 do mês seguinte.\nPrazo desloc
+ ado: o dia 10 é domingo.\n\nPrazos gerais de referência. Confirme no Ca
+ lendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração de remunerações de dezembro de 
+ 2026 à Segurança Social
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e003-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Declaração periódica do IVA de novembro de 2026 (regime mensal
+ )
+DESCRIPTION:Vendas e compras do período integradas\, e-Fatura cruzado\, 
+ mapa do quadro 06 conferido.\n\nRegime mensal: até ao dia 20 do 2.º mê
+ s seguinte ao período.\n\nPrazos gerais de referência. Confirme no Cale
+ ndário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração periódica do IVA de novembro de 
+ 2026 (regime mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e004-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Declaração recapitulativa de dezembro de 2026 (envio mensal)
+DESCRIPTION:Listar as vendas e serviços a sujeitos passivos de outros Es
+ tados-Membros\, por NIF.\n\nEnvio mensal: até ao dia 20 do mês seguinte
+ .\nSe a sua empresa envia trimestralmente\, conta só em janeiro\, abril\
+ , julho e outubro (trimestre anterior).\n\nPrazos gerais de referência. 
+ Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração recapitulativa de dezembro de 202
+ 6 (envio mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e005-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Retenções na fonte de IRS e IRC e Imposto do Selo de dezembro d
+ e 2026
+DESCRIPTION:Somar as retenções de salários\, independentes e rendas e 
+ o Imposto do Selo\; emitir a guia e pagar.\n\nPrazo geral: até ao dia 20
+  do mês seguinte.\n\nPrazos gerais de referência. Confirme no Calendár
+ io Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Retenções na fonte de IRS e IRC e Imposto do
+  Selo de dezembro de 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e006-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Pagamento das contribuições à Segurança Social de dezembro de
+  2026
+DESCRIPTION:Pagamento até ao dia 25. Confirmar o valor da guia com a dec
+ laração de remunerações.\n\nPrazo de pagamento das entidades empregad
+ oras: até ao dia 25 do mês seguinte (alargado do dia 20 para o dia 25 e
+ m 2026).\nConfirme o prazo na Segurança Social Direta.\n\nPrazos gerais 
+ de referência. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento das contribuições à Segurança So
+ cial de dezembro de 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e007-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Pagamento do IVA de novembro de 2026 (regime mensal)
+DESCRIPTION:Pagar com a referência gerada na submissão da declaração.
+ \n\nRegime mensal: pagamento até ao dia 25 do 2.º mês seguinte ao per
+ íodo.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do
+  Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento do IVA de novembro de 2026 (regime m
+ ensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e008-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Comunicação dos inventários a 31 de dezembro de 2026
+DESCRIPTION:Contagem física feita\, valorização fechada e ficheiro de 
+ inventário exportado do programa.\n\nPrazo geral: até 31 de janeiro\, p
+ ara quem está obrigado (sede ou estabelecimento estável em Portugal\, c
+ ontabilidade organizada e volume de negócios do ano anterior acima de 10
+ 0 000 €).\nPrazo deslocado: o dia 31 é domingo.\nConfirme se a sua emp
+ resa está obrigada (limite e exceções) e o formato do ficheiro em vigo
+ r.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do Por
+ tal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Comunicação dos inventários a 31 de dezembr
+ o de 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e009-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Modelo 30: rendimentos pagos a não residentes em novembro de 202
+ 6
+DESCRIPTION:Listar os pagamentos a não residentes (serviços\, royalties
+ \, juros) do 2.º mês anterior\, com a retenção ou a dispensa por conv
+ enção.\n\nPrazo geral: até ao fim do 2.º mês seguinte ao do pagament
+ o.\nPrazo deslocado: o dia 31 é domingo.\n\nPrazos gerais de referência
+ . Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Modelo 30: rendimentos pagos a não residentes
+  em novembro de 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e010-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Comunicação dos elementos das faturas de janeiro
+DESCRIPTION:Exportar o SAF-T de faturação do mês anterior\, conferir e
+  comunicar no Portal das Finanças (ou confirmar que o programa comunicou
+  por webservice).\n\nPrazo geral: até ao dia 5 do mês seguinte ao da em
+ issão.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal d
+ o Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Comunicação dos elementos das faturas de jan
+ eiro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e011-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:DMR de janeiro (declaração mensal de remunerações à AT)
+DESCRIPTION:Processamento salarial fechado e conferido com a DMR antes de
+  submeter.\n\nPrazo geral: até ao dia 10 do mês seguinte.\n\nPrazos ger
+ ais de referência. Confirme no Calendário Fiscal do Portal das Finança
+ s.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: DMR de janeiro (declaração mensal de remuner
+ ações à AT)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e012-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Declaração de remunerações de janeiro à Segurança Social
+DESCRIPTION:Conferir a base de incidência de cada trabalhador com o proc
+ essamento.\n\nPrazo geral: até ao dia 10 do mês seguinte.\n\nPrazos ger
+ ais de referência. Confirme no Calendário Fiscal do Portal das Finança
+ s.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração de remunerações de janeiro à S
+ egurança Social
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e013-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Modelo 10: rendimentos e retenções de 2026 de residentes (indep
+ endentes\, rendas e outros)
+DESCRIPTION:Lista anual por beneficiário com rendimentos pagos e retenç
+ ões\, conferida com as guias pagas durante o ano.\n\nCIRS\, art. 119.º:
+  até 10 de fevereiro do ano seguinte.\nNos últimos anos o prazo foi pro
+ rrogado por despacho até ao fim de fevereiro. Confirme no Portal das Fin
+ anças.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal d
+ o Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Modelo 10: rendimentos e retenções de 2026 d
+ e residentes (independentes\, rendas e outros)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e014-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Declaração periódica do IVA de dezembro de 2026 (regime mensal
+ )
+DESCRIPTION:Vendas e compras do período integradas\, e-Fatura cruzado\, 
+ mapa do quadro 06 conferido.\n\nRegime mensal: até ao dia 20 do 2.º mê
+ s seguinte ao período.\nPrazo deslocado: o dia 20 é sábado.\n\nPrazos 
+ gerais de referência. Confirme no Calendário Fiscal do Portal das Finan
+ ças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração periódica do IVA de dezembro de 
+ 2026 (regime mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e015-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Declaração periódica do IVA do 4.º trimestre de 2026 (regime 
+ trimestral)
+DESCRIPTION:Vendas e compras do trimestre integradas\, e-Fatura cruzado\,
+  mapa do quadro 06 conferido.\n\nRegime trimestral: até ao dia 20 do 2.
+ º mês seguinte ao trimestre.\nPrazo deslocado: o dia 20 é sábado.\n\n
+ Prazos gerais de referência. Confirme no Calendário Fiscal do Portal da
+ s Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração periódica do IVA do 4.º trimest
+ re de 2026 (regime trimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e016-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Declaração recapitulativa de janeiro (envio mensal)
+DESCRIPTION:Listar as vendas e serviços a sujeitos passivos de outros Es
+ tados-Membros\, por NIF.\n\nEnvio mensal: até ao dia 20 do mês seguinte
+ .\nPrazo deslocado: o dia 20 é sábado.\nSe a sua empresa envia trimestr
+ almente\, conta só em janeiro\, abril\, julho e outubro (trimestre anter
+ ior).\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do 
+ Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração recapitulativa de janeiro (envio 
+ mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e017-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Retenções na fonte de IRS e IRC e Imposto do Selo de janeiro
+DESCRIPTION:Somar as retenções de salários\, independentes e rendas e 
+ o Imposto do Selo\; emitir a guia e pagar.\n\nPrazo geral: até ao dia 20
+  do mês seguinte.\nPrazo deslocado: o dia 20 é sábado.\n\nPrazos gerai
+ s de referência. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Retenções na fonte de IRS e IRC e Imposto do
+  Selo de janeiro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e018-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Pagamento das contribuições à Segurança Social de janeiro
+DESCRIPTION:Pagamento até ao dia 25. Confirmar o valor da guia com a dec
+ laração de remunerações.\n\nPrazo de pagamento das entidades empregad
+ oras: até ao dia 25 do mês seguinte (alargado do dia 20 para o dia 25 e
+ m 2026).\nConfirme o prazo na Segurança Social Direta.\n\nPrazos gerais 
+ de referência. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento das contribuições à Segurança So
+ cial de janeiro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e019-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Pagamento do IVA de dezembro de 2026 (regime mensal)
+DESCRIPTION:Pagar com a referência gerada na submissão da declaração.
+ \n\nRegime mensal: pagamento até ao dia 25 do 2.º mês seguinte ao per
+ íodo.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do
+  Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento do IVA de dezembro de 2026 (regime m
+ ensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e020-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Pagamento do IVA do 4.º trimestre de 2026 (regime trimestral)
+DESCRIPTION:Pagar com a referência gerada na submissão.\n\nRegime trime
+ stral: pagamento até ao dia 25 do 2.º mês seguinte ao trimestre.\n\nPr
+ azos gerais de referência. Confirme no Calendário Fiscal do Portal das 
+ Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento do IVA do 4.º trimestre de 2026 (re
+ gime trimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e021-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Modelo 30: rendimentos pagos a não residentes em dezembro de 202
+ 6
+DESCRIPTION:Listar os pagamentos a não residentes (serviços\, royalties
+ \, juros) do 2.º mês anterior\, com a retenção ou a dispensa por conv
+ enção.\n\nPrazo geral: até ao fim do 2.º mês seguinte ao do pagament
+ o.\nPrazo deslocado: o dia 28 é domingo.\n\nPrazos gerais de referência
+ . Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Modelo 30: rendimentos pagos a não residentes
+  em dezembro de 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e022-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Comunicação dos elementos das faturas de fevereiro
+DESCRIPTION:Exportar o SAF-T de faturação do mês anterior\, conferir e
+  comunicar no Portal das Finanças (ou confirmar que o programa comunicou
+  por webservice).\n\nPrazo geral: até ao dia 5 do mês seguinte ao da em
+ issão.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal d
+ o Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Comunicação dos elementos das faturas de fev
+ ereiro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e023-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:DMR de fevereiro (declaração mensal de remunerações à AT)
+DESCRIPTION:Processamento salarial fechado e conferido com a DMR antes de
+  submeter.\n\nPrazo geral: até ao dia 10 do mês seguinte.\n\nPrazos ger
+ ais de referência. Confirme no Calendário Fiscal do Portal das Finança
+ s.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: DMR de fevereiro (declaração mensal de remun
+ erações à AT)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e024-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Declaração de remunerações de fevereiro à Segurança Social
+DESCRIPTION:Conferir a base de incidência de cada trabalhador com o proc
+ essamento.\n\nPrazo geral: até ao dia 10 do mês seguinte.\n\nPrazos ger
+ ais de referência. Confirme no Calendário Fiscal do Portal das Finança
+ s.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração de remunerações de fevereiro à
+  Segurança Social
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e025-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Declaração periódica do IVA de janeiro (regime mensal)
+DESCRIPTION:Vendas e compras do período integradas\, e-Fatura cruzado\, 
+ mapa do quadro 06 conferido.\n\nRegime mensal: até ao dia 20 do 2.º mê
+ s seguinte ao período.\nPrazo deslocado: o dia 20 é sábado.\n\nPrazos 
+ gerais de referência. Confirme no Calendário Fiscal do Portal das Finan
+ ças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração periódica do IVA de janeiro (reg
+ ime mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e026-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Declaração recapitulativa de fevereiro (envio mensal)
+DESCRIPTION:Listar as vendas e serviços a sujeitos passivos de outros Es
+ tados-Membros\, por NIF.\n\nEnvio mensal: até ao dia 20 do mês seguinte
+ .\nPrazo deslocado: o dia 20 é sábado.\nSe a sua empresa envia trimestr
+ almente\, conta só em janeiro\, abril\, julho e outubro (trimestre anter
+ ior).\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do 
+ Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração recapitulativa de fevereiro (envi
+ o mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e027-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Retenções na fonte de IRS e IRC e Imposto do Selo de fevereiro
+DESCRIPTION:Somar as retenções de salários\, independentes e rendas e 
+ o Imposto do Selo\; emitir a guia e pagar.\n\nPrazo geral: até ao dia 20
+  do mês seguinte.\nPrazo deslocado: o dia 20 é sábado.\n\nPrazos gerai
+ s de referência. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Retenções na fonte de IRS e IRC e Imposto do
+  Selo de fevereiro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e028-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Pagamento das contribuições à Segurança Social de fevereiro
+DESCRIPTION:Pagamento até ao dia 25. Confirmar o valor da guia com a dec
+ laração de remunerações.\n\nPrazo de pagamento das entidades empregad
+ oras: até ao dia 25 do mês seguinte (alargado do dia 20 para o dia 25 e
+ m 2026).\nConfirme o prazo na Segurança Social Direta.\n\nPrazos gerais 
+ de referência. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento das contribuições à Segurança So
+ cial de fevereiro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e029-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Pagamento do IVA de janeiro (regime mensal)
+DESCRIPTION:Pagar com a referência gerada na submissão da declaração.
+ \n\nRegime mensal: pagamento até ao dia 25 do 2.º mês seguinte ao per
+ íodo.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do
+  Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento do IVA de janeiro (regime mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e030-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Aprovação das contas de 2026 pela assembleia geral
+DESCRIPTION:Balanço\, demonstração de resultados\, anexo e relatório 
+ de gestão prontos\; convocatória feita com antecedência.\n\nCódigo da
+ s Sociedades Comerciais: nos 3 meses seguintes ao fim do exercício (5 me
+ ses em casos previstos na lei).\n\nPrazos gerais de referência. Confirme
+  no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Aprovação das contas de 2026 pela assembleia
+  geral
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e031-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Modelo 30: rendimentos pagos a não residentes em janeiro
+DESCRIPTION:Listar os pagamentos a não residentes (serviços\, royalties
+ \, juros) do 2.º mês anterior\, com a retenção ou a dispensa por conv
+ enção.\n\nPrazo geral: até ao fim do 2.º mês seguinte ao do pagament
+ o.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do Por
+ tal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Modelo 30: rendimentos pagos a não residentes
+  em janeiro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e032-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Comunicação dos elementos das faturas de março
+DESCRIPTION:Exportar o SAF-T de faturação do mês anterior\, conferir e
+  comunicar no Portal das Finanças (ou confirmar que o programa comunicou
+  por webservice).\n\nPrazo geral: até ao dia 5 do mês seguinte ao da em
+ issão.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal d
+ o Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Comunicação dos elementos das faturas de mar
+ ço
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e033-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:DMR de março (declaração mensal de remunerações à AT)
+DESCRIPTION:Processamento salarial fechado e conferido com a DMR antes de
+  submeter.\n\nPrazo geral: até ao dia 10 do mês seguinte.\nPrazo desloc
+ ado: o dia 10 é sábado.\n\nPrazos gerais de referência. Confirme no Ca
+ lendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: DMR de março (declaração mensal de remunera
+ ções à AT)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e034-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Declaração de remunerações de março à Segurança Social
+DESCRIPTION:Conferir a base de incidência de cada trabalhador com o proc
+ essamento.\n\nPrazo geral: até ao dia 10 do mês seguinte.\nPrazo desloc
+ ado: o dia 10 é sábado.\n\nPrazos gerais de referência. Confirme no Ca
+ lendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração de remunerações de março à Se
+ gurança Social
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e035-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Declaração periódica do IVA de fevereiro (regime mensal)
+DESCRIPTION:Vendas e compras do período integradas\, e-Fatura cruzado\, 
+ mapa do quadro 06 conferido.\n\nRegime mensal: até ao dia 20 do 2.º mê
+ s seguinte ao período.\n\nPrazos gerais de referência. Confirme no Cale
+ ndário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração periódica do IVA de fevereiro (r
+ egime mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e036-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Declaração recapitulativa de março (envio mensal)
+DESCRIPTION:Listar as vendas e serviços a sujeitos passivos de outros Es
+ tados-Membros\, por NIF.\n\nEnvio mensal: até ao dia 20 do mês seguinte
+ .\nSe a sua empresa envia trimestralmente\, conta só em janeiro\, abril\
+ , julho e outubro (trimestre anterior).\n\nPrazos gerais de referência. 
+ Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração recapitulativa de março (envio m
+ ensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e037-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Retenções na fonte de IRS e IRC e Imposto do Selo de março
+DESCRIPTION:Somar as retenções de salários\, independentes e rendas e 
+ o Imposto do Selo\; emitir a guia e pagar.\n\nPrazo geral: até ao dia 20
+  do mês seguinte.\n\nPrazos gerais de referência. Confirme no Calendár
+ io Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Retenções na fonte de IRS e IRC e Imposto do
+  Selo de março
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e038-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Pagamento das contribuições à Segurança Social de março
+DESCRIPTION:Pagamento até ao dia 25. Confirmar o valor da guia com a dec
+ laração de remunerações.\n\nPrazo de pagamento das entidades empregad
+ oras: até ao dia 25 do mês seguinte (alargado do dia 20 para o dia 25 e
+ m 2026).\nPrazo deslocado: o dia 25 é feriado (Dia da Liberdade).\nConfi
+ rme o prazo na Segurança Social Direta.\n\nPrazos gerais de referência.
+  Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento das contribuições à Segurança So
+ cial de março
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e039-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Pagamento do IVA de fevereiro (regime mensal)
+DESCRIPTION:Pagar com a referência gerada na submissão da declaração.
+ \n\nRegime mensal: pagamento até ao dia 25 do 2.º mês seguinte ao per
+ íodo.\nPrazo deslocado: o dia 25 é feriado (Dia da Liberdade).\n\nPrazo
+ s gerais de referência. Confirme no Calendário Fiscal do Portal das Fin
+ anças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento do IVA de fevereiro (regime mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e040-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Modelo 30: rendimentos pagos a não residentes em fevereiro
+DESCRIPTION:Listar os pagamentos a não residentes (serviços\, royalties
+ \, juros) do 2.º mês anterior\, com a retenção ou a dispensa por conv
+ enção.\n\nPrazo geral: até ao fim do 2.º mês seguinte ao do pagament
+ o.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do Por
+ tal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Modelo 30: rendimentos pagos a não residentes
+  em fevereiro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e041-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Comunicação dos elementos das faturas de abril
+DESCRIPTION:Exportar o SAF-T de faturação do mês anterior\, conferir e
+  comunicar no Portal das Finanças (ou confirmar que o programa comunicou
+  por webservice).\n\nPrazo geral: até ao dia 5 do mês seguinte ao da em
+ issão.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal d
+ o Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Comunicação dos elementos das faturas de abr
+ il
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e042-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:DMR de abril (declaração mensal de remunerações à AT)
+DESCRIPTION:Processamento salarial fechado e conferido com a DMR antes de
+  submeter.\n\nPrazo geral: até ao dia 10 do mês seguinte.\n\nPrazos ger
+ ais de referência. Confirme no Calendário Fiscal do Portal das Finança
+ s.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: DMR de abril (declaração mensal de remunera
+ ções à AT)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e043-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Declaração de remunerações de abril à Segurança Social
+DESCRIPTION:Conferir a base de incidência de cada trabalhador com o proc
+ essamento.\n\nPrazo geral: até ao dia 10 do mês seguinte.\n\nPrazos ger
+ ais de referência. Confirme no Calendário Fiscal do Portal das Finança
+ s.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração de remunerações de abril à Seg
+ urança Social
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e044-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Declaração periódica do IVA de março (regime mensal)
+DESCRIPTION:Vendas e compras do período integradas\, e-Fatura cruzado\, 
+ mapa do quadro 06 conferido.\n\nRegime mensal: até ao dia 20 do 2.º mê
+ s seguinte ao período.\n\nPrazos gerais de referência. Confirme no Cale
+ ndário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração periódica do IVA de março (regi
+ me mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e045-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Declaração periódica do IVA do 1.º trimestre (regime trimestr
+ al)
+DESCRIPTION:Vendas e compras do trimestre integradas\, e-Fatura cruzado\,
+  mapa do quadro 06 conferido.\n\nRegime trimestral: até ao dia 20 do 2.
+ º mês seguinte ao trimestre.\n\nPrazos gerais de referência. Confirme 
+ no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração periódica do IVA do 1.º trimest
+ re (regime trimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e046-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Declaração recapitulativa de abril (envio mensal)
+DESCRIPTION:Listar as vendas e serviços a sujeitos passivos de outros Es
+ tados-Membros\, por NIF.\n\nEnvio mensal: até ao dia 20 do mês seguinte
+ .\nSe a sua empresa envia trimestralmente\, conta só em janeiro\, abril\
+ , julho e outubro (trimestre anterior).\n\nPrazos gerais de referência. 
+ Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração recapitulativa de abril (envio me
+ nsal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e047-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Retenções na fonte de IRS e IRC e Imposto do Selo de abril
+DESCRIPTION:Somar as retenções de salários\, independentes e rendas e 
+ o Imposto do Selo\; emitir a guia e pagar.\n\nPrazo geral: até ao dia 20
+  do mês seguinte.\n\nPrazos gerais de referência. Confirme no Calendár
+ io Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Retenções na fonte de IRS e IRC e Imposto do
+  Selo de abril
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e048-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Pagamento das contribuições à Segurança Social de abril
+DESCRIPTION:Pagamento até ao dia 25. Confirmar o valor da guia com a dec
+ laração de remunerações.\n\nPrazo de pagamento das entidades empregad
+ oras: até ao dia 25 do mês seguinte (alargado do dia 20 para o dia 25 e
+ m 2026).\nConfirme o prazo na Segurança Social Direta.\n\nPrazos gerais 
+ de referência. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento das contribuições à Segurança So
+ cial de abril
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e049-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Pagamento do IVA de março (regime mensal)
+DESCRIPTION:Pagar com a referência gerada na submissão da declaração.
+ \n\nRegime mensal: pagamento até ao dia 25 do 2.º mês seguinte ao per
+ íodo.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do
+  Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento do IVA de março (regime mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e050-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Pagamento do IVA do 1.º trimestre (regime trimestral)
+DESCRIPTION:Pagar com a referência gerada na submissão.\n\nRegime trime
+ stral: pagamento até ao dia 25 do 2.º mês seguinte ao trimestre.\n\nPr
+ azos gerais de referência. Confirme no Calendário Fiscal do Portal das 
+ Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento do IVA do 1.º trimestre (regime tri
+ mestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e051-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Declaração Modelo 22 (IRC de 2026) e pagamento
+DESCRIPTION:Resultado contabilístico fechado\, quadro 07 (acréscimos e 
+ deduções) preparado e tributações autónomas calculadas com o contabi
+ lista certificado.\n\nPeríodo coincidente com o ano civil: até ao últi
+ mo dia do mês de maio.\nEm alguns anos o prazo é prorrogado por despach
+ o. Confirme no Portal das Finanças.\n\nPrazos gerais de referência. Con
+ firme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração Modelo 22 (IRC de 2026) e pagamen
+ to
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e052-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:IMI de 2026: prestação única (até 100 €) ou 1.ª prestaçã
+ o
+DESCRIPTION:Confirmar a nota de cobrança no Portal das Finanças e inclu
+ ir na previsão de tesouraria.\n\nCIMI: maio\; maio e novembro\; ou maio\
+ , agosto e novembro\, conforme o valor.\n\nPrazos gerais de referência. 
+ Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: IMI de 2026: prestação única (até 100 €)
+  ou 1.ª prestação
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e053-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Modelo 30: rendimentos pagos a não residentes em março
+DESCRIPTION:Listar os pagamentos a não residentes (serviços\, royalties
+ \, juros) do 2.º mês anterior\, com a retenção ou a dispensa por conv
+ enção.\n\nPrazo geral: até ao fim do 2.º mês seguinte ao do pagament
+ o.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do Por
+ tal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Modelo 30: rendimentos pagos a não residentes
+  em março
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e054-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Comunicação dos elementos das faturas de maio
+DESCRIPTION:Exportar o SAF-T de faturação do mês anterior\, conferir e
+  comunicar no Portal das Finanças (ou confirmar que o programa comunicou
+  por webservice).\n\nPrazo geral: até ao dia 5 do mês seguinte ao da em
+ issão.\nPrazo deslocado: o dia 5 é sábado.\n\nPrazos gerais de referê
+ ncia. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Comunicação dos elementos das faturas de mai
+ o
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e055-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:DMR de maio (declaração mensal de remunerações à AT)
+DESCRIPTION:Processamento salarial fechado e conferido com a DMR antes de
+  submeter.\n\nPrazo geral: até ao dia 10 do mês seguinte.\nPrazo desloc
+ ado: o dia 10 é feriado (Dia de Portugal).\n\nPrazos gerais de referênc
+ ia. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: DMR de maio (declaração mensal de remuneraç
+ ões à AT)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e056-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Declaração de remunerações de maio à Segurança Social
+DESCRIPTION:Conferir a base de incidência de cada trabalhador com o proc
+ essamento.\n\nPrazo geral: até ao dia 10 do mês seguinte.\nPrazo desloc
+ ado: o dia 10 é feriado (Dia de Portugal).\n\nPrazos gerais de referênc
+ ia. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração de remunerações de maio à Segu
+ rança Social
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e057-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Declaração periódica do IVA de abril (regime mensal)
+DESCRIPTION:Vendas e compras do período integradas\, e-Fatura cruzado\, 
+ mapa do quadro 06 conferido.\n\nRegime mensal: até ao dia 20 do 2.º mê
+ s seguinte ao período.\nPrazo deslocado: o dia 20 é domingo.\n\nPrazos 
+ gerais de referência. Confirme no Calendário Fiscal do Portal das Finan
+ ças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração periódica do IVA de abril (regim
+ e mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e058-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Declaração recapitulativa de maio (envio mensal)
+DESCRIPTION:Listar as vendas e serviços a sujeitos passivos de outros Es
+ tados-Membros\, por NIF.\n\nEnvio mensal: até ao dia 20 do mês seguinte
+ .\nPrazo deslocado: o dia 20 é domingo.\nSe a sua empresa envia trimestr
+ almente\, conta só em janeiro\, abril\, julho e outubro (trimestre anter
+ ior).\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do 
+ Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração recapitulativa de maio (envio men
+ sal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e059-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Retenções na fonte de IRS e IRC e Imposto do Selo de maio
+DESCRIPTION:Somar as retenções de salários\, independentes e rendas e 
+ o Imposto do Selo\; emitir a guia e pagar.\n\nPrazo geral: até ao dia 20
+  do mês seguinte.\nPrazo deslocado: o dia 20 é domingo.\n\nPrazos gerai
+ s de referência. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Retenções na fonte de IRS e IRC e Imposto do
+  Selo de maio
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e060-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Pagamento das contribuições à Segurança Social de maio
+DESCRIPTION:Pagamento até ao dia 25. Confirmar o valor da guia com a dec
+ laração de remunerações.\n\nPrazo de pagamento das entidades empregad
+ oras: até ao dia 25 do mês seguinte (alargado do dia 20 para o dia 25 e
+ m 2026).\nConfirme o prazo na Segurança Social Direta.\n\nPrazos gerais 
+ de referência. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento das contribuições à Segurança So
+ cial de maio
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e061-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Pagamento do IVA de abril (regime mensal)
+DESCRIPTION:Pagar com a referência gerada na submissão da declaração.
+ \n\nRegime mensal: pagamento até ao dia 25 do 2.º mês seguinte ao per
+ íodo.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do
+  Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento do IVA de abril (regime mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e062-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Modelo 30: rendimentos pagos a não residentes em abril
+DESCRIPTION:Listar os pagamentos a não residentes (serviços\, royalties
+ \, juros) do 2.º mês anterior\, com a retenção ou a dispensa por conv
+ enção.\n\nPrazo geral: até ao fim do 2.º mês seguinte ao do pagament
+ o.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do Por
+ tal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Modelo 30: rendimentos pagos a não residentes
+  em abril
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e063-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Novo modelo da declaração periódica do IVA (períodos a partir
+  de julho)
+DESCRIPTION:Atualizar o mapa de conferência do IVA: no quadro 06\, o cam
+ po 24 (outros bens e serviços) é substituído pelos campos 27\, 28 e 29
+ \, um por taxa. Rever o resto do modelo com o contabilista certificado.\n
+ \nPortaria n.º 298/2026/1\, de 16 de julho (art. 4.º\, n.º 2): aplica-
+ se às declarações dos períodos de imposto que se iniciem a partir de 
+ 1 de julho de 2027.\n\nPrazos gerais de referência. Confirme no Calendá
+ rio Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Novo modelo da declaração periódica do IVA 
+ (períodos a partir de julho)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e064-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Comunicação dos elementos das faturas de junho
+DESCRIPTION:Exportar o SAF-T de faturação do mês anterior\, conferir e
+  comunicar no Portal das Finanças (ou confirmar que o programa comunicou
+  por webservice).\n\nPrazo geral: até ao dia 5 do mês seguinte ao da em
+ issão.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal d
+ o Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Comunicação dos elementos das faturas de jun
+ ho
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e065-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:DMR de junho (declaração mensal de remunerações à AT)
+DESCRIPTION:Processamento salarial fechado e conferido com a DMR antes de
+  submeter.\n\nPrazo geral: até ao dia 10 do mês seguinte.\nPrazo desloc
+ ado: o dia 10 é sábado.\n\nPrazos gerais de referência. Confirme no Ca
+ lendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: DMR de junho (declaração mensal de remunera
+ ções à AT)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e066-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Declaração de remunerações de junho à Segurança Social
+DESCRIPTION:Conferir a base de incidência de cada trabalhador com o proc
+ essamento.\n\nPrazo geral: até ao dia 10 do mês seguinte.\nPrazo desloc
+ ado: o dia 10 é sábado.\n\nPrazos gerais de referência. Confirme no Ca
+ lendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração de remunerações de junho à Seg
+ urança Social
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e067-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:IES/DA de 2026 e dossier fiscal constituído
+DESCRIPTION:Contas aprovadas e Modelo 22 entregue\; anexos da IES prepara
+ dos\; processo de documentação fiscal organizado.\n\nPrazo geral: até 
+ 15 de julho do ano seguinte.\n\nPrazos gerais de referência. Confirme no
+  Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: IES/DA de 2026 e dossier fiscal constituído
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e068-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Declaração periódica do IVA de maio (regime mensal)
+DESCRIPTION:Vendas e compras do período integradas\, e-Fatura cruzado\, 
+ mapa do quadro 06 conferido.\n\nRegime mensal: até ao dia 20 do 2.º mê
+ s seguinte ao período.\n\nPrazos gerais de referência. Confirme no Cale
+ ndário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração periódica do IVA de maio (regime
+  mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e069-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Declaração recapitulativa de junho (envio mensal)
+DESCRIPTION:Listar as vendas e serviços a sujeitos passivos de outros Es
+ tados-Membros\, por NIF.\n\nEnvio mensal: até ao dia 20 do mês seguinte
+ .\nSe a sua empresa envia trimestralmente\, conta só em janeiro\, abril\
+ , julho e outubro (trimestre anterior).\n\nPrazos gerais de referência. 
+ Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração recapitulativa de junho (envio me
+ nsal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e070-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Retenções na fonte de IRS e IRC e Imposto do Selo de junho
+DESCRIPTION:Somar as retenções de salários\, independentes e rendas e 
+ o Imposto do Selo\; emitir a guia e pagar.\n\nPrazo geral: até ao dia 20
+  do mês seguinte.\n\nPrazos gerais de referência. Confirme no Calendár
+ io Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Retenções na fonte de IRS e IRC e Imposto do
+  Selo de junho
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e071-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Pagamento das contribuições à Segurança Social de junho
+DESCRIPTION:Pagamento até ao dia 25. Confirmar o valor da guia com a dec
+ laração de remunerações.\n\nPrazo de pagamento das entidades empregad
+ oras: até ao dia 25 do mês seguinte (alargado do dia 20 para o dia 25 e
+ m 2026).\nPrazo deslocado: o dia 25 é domingo.\nConfirme o prazo na Segu
+ rança Social Direta.\n\nPrazos gerais de referência. Confirme no Calend
+ ário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento das contribuições à Segurança So
+ cial de junho
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e072-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Pagamento do IVA de maio (regime mensal)
+DESCRIPTION:Pagar com a referência gerada na submissão da declaração.
+ \n\nRegime mensal: pagamento até ao dia 25 do 2.º mês seguinte ao per
+ íodo.\nPrazo deslocado: o dia 25 é domingo.\n\nPrazos gerais de referê
+ ncia. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento do IVA de maio (regime mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e073-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:1.º pagamento por conta do IRC de 2027 (e adicional por conta\, 
+ se aplicável)
+DESCRIPTION:Valor calculado a partir do IRC liquidado de 2026. Confirmar 
+ se compensa limitar ou dispensar o 3.º pagamento\, com o contabilista ce
+ rtificado.\n\nCIRC: em julho\, setembro e até 15 de dezembro.\nPrazo des
+ locado: o dia 31 é sábado.\n\nPrazos gerais de referência. Confirme no
+  Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: 1.º pagamento por conta do IRC de 2027 (e adi
+ cional por conta\, se aplicável)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e074-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Modelo 30: rendimentos pagos a não residentes em maio
+DESCRIPTION:Listar os pagamentos a não residentes (serviços\, royalties
+ \, juros) do 2.º mês anterior\, com a retenção ou a dispensa por conv
+ enção.\n\nPrazo geral: até ao fim do 2.º mês seguinte ao do pagament
+ o.\nPrazo deslocado: o dia 31 é sábado.\n\nPrazos gerais de referência
+ . Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Modelo 30: rendimentos pagos a não residentes
+  em maio
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e075-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Comunicação dos elementos das faturas de julho
+DESCRIPTION:Exportar o SAF-T de faturação do mês anterior\, conferir e
+  comunicar no Portal das Finanças (ou confirmar que o programa comunicou
+  por webservice).\n\nPrazo geral: até ao dia 5 do mês seguinte ao da em
+ issão.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal d
+ o Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Comunicação dos elementos das faturas de jul
+ ho
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e076-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:DMR de julho (declaração mensal de remunerações à AT)
+DESCRIPTION:Processamento salarial fechado e conferido com a DMR antes de
+  submeter.\n\nPrazo geral: até ao dia 10 do mês seguinte.\n\nPrazos ger
+ ais de referência. Confirme no Calendário Fiscal do Portal das Finança
+ s.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: DMR de julho (declaração mensal de remunera
+ ções à AT)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e077-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Declaração de remunerações de julho à Segurança Social
+DESCRIPTION:Conferir a base de incidência de cada trabalhador com o proc
+ essamento.\n\nPrazo geral: até ao dia 10 do mês seguinte.\n\nPrazos ger
+ ais de referência. Confirme no Calendário Fiscal do Portal das Finança
+ s.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração de remunerações de julho à Seg
+ urança Social
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e078-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Declaração periódica do IVA de junho (regime mensal)
+DESCRIPTION:Vendas e compras do período integradas\, e-Fatura cruzado\, 
+ mapa do quadro 06 conferido.\n\nRegime mensal: até ao dia 20 do 2.º mê
+ s seguinte ao período.\n\nPrazos gerais de referência. Confirme no Cale
+ ndário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração periódica do IVA de junho (regim
+ e mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e079-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Declaração periódica do IVA do 2.º trimestre (regime trimestr
+ al)
+DESCRIPTION:Vendas e compras do trimestre integradas\, e-Fatura cruzado\,
+  mapa do quadro 06 conferido.\n\nRegime trimestral: até ao dia 20 do 2.
+ º mês seguinte ao trimestre.\n\nPrazos gerais de referência. Confirme 
+ no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração periódica do IVA do 2.º trimest
+ re (regime trimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e080-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Declaração recapitulativa de julho (envio mensal)
+DESCRIPTION:Listar as vendas e serviços a sujeitos passivos de outros Es
+ tados-Membros\, por NIF.\n\nEnvio mensal: até ao dia 20 do mês seguinte
+ .\nSe a sua empresa envia trimestralmente\, conta só em janeiro\, abril\
+ , julho e outubro (trimestre anterior).\n\nPrazos gerais de referência. 
+ Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração recapitulativa de julho (envio me
+ nsal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e081-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Retenções na fonte de IRS e IRC e Imposto do Selo de julho
+DESCRIPTION:Somar as retenções de salários\, independentes e rendas e 
+ o Imposto do Selo\; emitir a guia e pagar.\n\nPrazo geral: até ao dia 20
+  do mês seguinte.\n\nPrazos gerais de referência. Confirme no Calendár
+ io Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Retenções na fonte de IRS e IRC e Imposto do
+  Selo de julho
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e082-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Pagamento das contribuições à Segurança Social de julho
+DESCRIPTION:Pagamento até ao dia 25. Confirmar o valor da guia com a dec
+ laração de remunerações.\n\nPrazo de pagamento das entidades empregad
+ oras: até ao dia 25 do mês seguinte (alargado do dia 20 para o dia 25 e
+ m 2026).\nConfirme o prazo na Segurança Social Direta.\n\nPrazos gerais 
+ de referência. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento das contribuições à Segurança So
+ cial de julho
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e083-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Pagamento do IVA de junho (regime mensal)
+DESCRIPTION:Pagar com a referência gerada na submissão da declaração.
+ \n\nRegime mensal: pagamento até ao dia 25 do 2.º mês seguinte ao per
+ íodo.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do
+  Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento do IVA de junho (regime mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e084-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Pagamento do IVA do 2.º trimestre (regime trimestral)
+DESCRIPTION:Pagar com a referência gerada na submissão.\n\nRegime trime
+ stral: pagamento até ao dia 25 do 2.º mês seguinte ao trimestre.\n\nPr
+ azos gerais de referência. Confirme no Calendário Fiscal do Portal das 
+ Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento do IVA do 2.º trimestre (regime tri
+ mestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e085-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:IMI de 2026: 2.ª prestação (valores acima de 500 €)
+DESCRIPTION:Confirmar a nota de cobrança no Portal das Finanças e inclu
+ ir na previsão de tesouraria.\n\nCIMI: maio\; maio e novembro\; ou maio\
+ , agosto e novembro\, conforme o valor.\n\nPrazos gerais de referência. 
+ Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: IMI de 2026: 2.ª prestação (valores acima d
+ e 500 €)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e086-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Modelo 30: rendimentos pagos a não residentes em junho
+DESCRIPTION:Listar os pagamentos a não residentes (serviços\, royalties
+ \, juros) do 2.º mês anterior\, com a retenção ou a dispensa por conv
+ enção.\n\nPrazo geral: até ao fim do 2.º mês seguinte ao do pagament
+ o.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do Por
+ tal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Modelo 30: rendimentos pagos a não residentes
+  em junho
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e087-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Comunicação dos elementos das faturas de agosto
+DESCRIPTION:Exportar o SAF-T de faturação do mês anterior\, conferir e
+  comunicar no Portal das Finanças (ou confirmar que o programa comunicou
+  por webservice).\n\nPrazo geral: até ao dia 5 do mês seguinte ao da em
+ issão.\nPrazo deslocado: o dia 5 é domingo.\n\nPrazos gerais de referê
+ ncia. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Comunicação dos elementos das faturas de ago
+ sto
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e088-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:DMR de agosto (declaração mensal de remunerações à AT)
+DESCRIPTION:Processamento salarial fechado e conferido com a DMR antes de
+  submeter.\n\nPrazo geral: até ao dia 10 do mês seguinte.\n\nPrazos ger
+ ais de referência. Confirme no Calendário Fiscal do Portal das Finança
+ s.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: DMR de agosto (declaração mensal de remunera
+ ções à AT)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e089-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:Declaração de remunerações de agosto à Segurança Social
+DESCRIPTION:Conferir a base de incidência de cada trabalhador com o proc
+ essamento.\n\nPrazo geral: até ao dia 10 do mês seguinte.\n\nPrazos ger
+ ais de referência. Confirme no Calendário Fiscal do Portal das Finança
+ s.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração de remunerações de agosto à Se
+ gurança Social
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e090-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Declaração periódica do IVA de julho (regime mensal)
+DESCRIPTION:Vendas e compras do período integradas\, e-Fatura cruzado\, 
+ mapa do quadro 06 conferido.\n\nRegime mensal: até ao dia 20 do 2.º mê
+ s seguinte ao período.\n\nPrazos gerais de referência. Confirme no Cale
+ ndário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração periódica do IVA de julho (regim
+ e mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e091-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Declaração recapitulativa de agosto (envio mensal)
+DESCRIPTION:Listar as vendas e serviços a sujeitos passivos de outros Es
+ tados-Membros\, por NIF.\n\nEnvio mensal: até ao dia 20 do mês seguinte
+ .\nSe a sua empresa envia trimestralmente\, conta só em janeiro\, abril\
+ , julho e outubro (trimestre anterior).\n\nPrazos gerais de referência. 
+ Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração recapitulativa de agosto (envio m
+ ensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e092-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Retenções na fonte de IRS e IRC e Imposto do Selo de agosto
+DESCRIPTION:Somar as retenções de salários\, independentes e rendas e 
+ o Imposto do Selo\; emitir a guia e pagar.\n\nPrazo geral: até ao dia 20
+  do mês seguinte.\n\nPrazos gerais de referência. Confirme no Calendár
+ io Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Retenções na fonte de IRS e IRC e Imposto do
+  Selo de agosto
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e093-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Pagamento das contribuições à Segurança Social de agosto
+DESCRIPTION:Pagamento até ao dia 25. Confirmar o valor da guia com a dec
+ laração de remunerações.\n\nPrazo de pagamento das entidades empregad
+ oras: até ao dia 25 do mês seguinte (alargado do dia 20 para o dia 25 e
+ m 2026).\nPrazo deslocado: o dia 25 é sábado.\nConfirme o prazo na Segu
+ rança Social Direta.\n\nPrazos gerais de referência. Confirme no Calend
+ ário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento das contribuições à Segurança So
+ cial de agosto
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e094-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Pagamento do IVA de julho (regime mensal)
+DESCRIPTION:Pagar com a referência gerada na submissão da declaração.
+ \n\nRegime mensal: pagamento até ao dia 25 do 2.º mês seguinte ao per
+ íodo.\nPrazo deslocado: o dia 25 é sábado.\n\nPrazos gerais de referê
+ ncia. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento do IVA de julho (regime mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e095-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:2.º pagamento por conta do IRC de 2027 (e adicional por conta\, 
+ se aplicável)
+DESCRIPTION:Valor calculado a partir do IRC liquidado de 2026. Confirmar 
+ se compensa limitar ou dispensar o 3.º pagamento\, com o contabilista ce
+ rtificado.\n\nCIRC: em julho\, setembro e até 15 de dezembro.\n\nPrazos 
+ gerais de referência. Confirme no Calendário Fiscal do Portal das Finan
+ ças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: 2.º pagamento por conta do IRC de 2027 (e adi
+ cional por conta\, se aplicável)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e096-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Modelo 30: rendimentos pagos a não residentes em julho
+DESCRIPTION:Listar os pagamentos a não residentes (serviços\, royalties
+ \, juros) do 2.º mês anterior\, com a retenção ou a dispensa por conv
+ enção.\n\nPrazo geral: até ao fim do 2.º mês seguinte ao do pagament
+ o.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do Por
+ tal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Modelo 30: rendimentos pagos a não residentes
+  em julho
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e097-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Comunicação dos elementos das faturas de setembro
+DESCRIPTION:Exportar o SAF-T de faturação do mês anterior\, conferir e
+  comunicar no Portal das Finanças (ou confirmar que o programa comunicou
+  por webservice).\n\nPrazo geral: até ao dia 5 do mês seguinte ao da em
+ issão.\nPrazo deslocado: o dia 5 é feriado (Implantação da República
+ ).\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do Por
+ tal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Comunicação dos elementos das faturas de set
+ embro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e098-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:DMR de setembro (declaração mensal de remunerações à AT)
+DESCRIPTION:Processamento salarial fechado e conferido com a DMR antes de
+  submeter.\n\nPrazo geral: até ao dia 10 do mês seguinte.\nPrazo desloc
+ ado: o dia 10 é domingo.\n\nPrazos gerais de referência. Confirme no Ca
+ lendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: DMR de setembro (declaração mensal de remune
+ rações à AT)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e099-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Declaração de remunerações de setembro à Segurança Social
+DESCRIPTION:Conferir a base de incidência de cada trabalhador com o proc
+ essamento.\n\nPrazo geral: até ao dia 10 do mês seguinte.\nPrazo desloc
+ ado: o dia 10 é domingo.\n\nPrazos gerais de referência. Confirme no Ca
+ lendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração de remunerações de setembro à 
+ Segurança Social
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e100-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Declaração periódica do IVA de agosto (regime mensal)
+DESCRIPTION:Vendas e compras do período integradas\, e-Fatura cruzado\, 
+ mapa do quadro 06 conferido.\n\nRegime mensal: até ao dia 20 do 2.º mê
+ s seguinte ao período.\n\nPrazos gerais de referência. Confirme no Cale
+ ndário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração periódica do IVA de agosto (regi
+ me mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e101-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Declaração recapitulativa de setembro (envio mensal)
+DESCRIPTION:Listar as vendas e serviços a sujeitos passivos de outros Es
+ tados-Membros\, por NIF.\n\nEnvio mensal: até ao dia 20 do mês seguinte
+ .\nSe a sua empresa envia trimestralmente\, conta só em janeiro\, abril\
+ , julho e outubro (trimestre anterior).\n\nPrazos gerais de referência. 
+ Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração recapitulativa de setembro (envio
+  mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e102-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Retenções na fonte de IRS e IRC e Imposto do Selo de setembro
+DESCRIPTION:Somar as retenções de salários\, independentes e rendas e 
+ o Imposto do Selo\; emitir a guia e pagar.\n\nPrazo geral: até ao dia 20
+  do mês seguinte.\n\nPrazos gerais de referência. Confirme no Calendár
+ io Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Retenções na fonte de IRS e IRC e Imposto do
+  Selo de setembro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e103-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:Pagamento das contribuições à Segurança Social de setembro
+DESCRIPTION:Pagamento até ao dia 25. Confirmar o valor da guia com a dec
+ laração de remunerações.\n\nPrazo de pagamento das entidades empregad
+ oras: até ao dia 25 do mês seguinte (alargado do dia 20 para o dia 25 e
+ m 2026).\nConfirme o prazo na Segurança Social Direta.\n\nPrazos gerais 
+ de referência. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento das contribuições à Segurança So
+ cial de setembro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e104-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:Pagamento do IVA de agosto (regime mensal)
+DESCRIPTION:Pagar com a referência gerada na submissão da declaração.
+ \n\nRegime mensal: pagamento até ao dia 25 do 2.º mês seguinte ao per
+ íodo.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do
+  Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento do IVA de agosto (regime mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e105-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Modelo 30: rendimentos pagos a não residentes em agosto
+DESCRIPTION:Listar os pagamentos a não residentes (serviços\, royalties
+ \, juros) do 2.º mês anterior\, com a retenção ou a dispensa por conv
+ enção.\n\nPrazo geral: até ao fim do 2.º mês seguinte ao do pagament
+ o.\nPrazo deslocado: o dia 31 é domingo.\n\nPrazos gerais de referência
+ . Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Modelo 30: rendimentos pagos a não residentes
+  em agosto
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e106-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Comunicação dos elementos das faturas de outubro
+DESCRIPTION:Exportar o SAF-T de faturação do mês anterior\, conferir e
+  comunicar no Portal das Finanças (ou confirmar que o programa comunicou
+  por webservice).\n\nPrazo geral: até ao dia 5 do mês seguinte ao da em
+ issão.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal d
+ o Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Comunicação dos elementos das faturas de out
+ ubro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e107-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:DMR de outubro (declaração mensal de remunerações à AT)
+DESCRIPTION:Processamento salarial fechado e conferido com a DMR antes de
+  submeter.\n\nPrazo geral: até ao dia 10 do mês seguinte.\n\nPrazos ger
+ ais de referência. Confirme no Calendário Fiscal do Portal das Finança
+ s.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: DMR de outubro (declaração mensal de remuner
+ ações à AT)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e108-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Declaração de remunerações de outubro à Segurança Social
+DESCRIPTION:Conferir a base de incidência de cada trabalhador com o proc
+ essamento.\n\nPrazo geral: até ao dia 10 do mês seguinte.\n\nPrazos ger
+ ais de referência. Confirme no Calendário Fiscal do Portal das Finança
+ s.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração de remunerações de outubro à S
+ egurança Social
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e109-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Declaração periódica do IVA de setembro (regime mensal)
+DESCRIPTION:Vendas e compras do período integradas\, e-Fatura cruzado\, 
+ mapa do quadro 06 conferido.\n\nRegime mensal: até ao dia 20 do 2.º mê
+ s seguinte ao período.\nPrazo deslocado: o dia 20 é sábado.\n\nPrazos 
+ gerais de referência. Confirme no Calendário Fiscal do Portal das Finan
+ ças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração periódica do IVA de setembro (re
+ gime mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e110-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Declaração periódica do IVA do 3.º trimestre (regime trimestr
+ al)
+DESCRIPTION:Vendas e compras do trimestre integradas\, e-Fatura cruzado\,
+  mapa do quadro 06 conferido.\n\nRegime trimestral: até ao dia 20 do 2.
+ º mês seguinte ao trimestre.\nPrazo deslocado: o dia 20 é sábado.\n\n
+ Prazos gerais de referência. Confirme no Calendário Fiscal do Portal da
+ s Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração periódica do IVA do 3.º trimest
+ re (regime trimestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e111-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Declaração recapitulativa de outubro (envio mensal)
+DESCRIPTION:Listar as vendas e serviços a sujeitos passivos de outros Es
+ tados-Membros\, por NIF.\n\nEnvio mensal: até ao dia 20 do mês seguinte
+ .\nPrazo deslocado: o dia 20 é sábado.\nSe a sua empresa envia trimestr
+ almente\, conta só em janeiro\, abril\, julho e outubro (trimestre anter
+ ior).\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do 
+ Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração recapitulativa de outubro (envio 
+ mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e112-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Retenções na fonte de IRS e IRC e Imposto do Selo de outubro
+DESCRIPTION:Somar as retenções de salários\, independentes e rendas e 
+ o Imposto do Selo\; emitir a guia e pagar.\n\nPrazo geral: até ao dia 20
+  do mês seguinte.\nPrazo deslocado: o dia 20 é sábado.\n\nPrazos gerai
+ s de referência. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Retenções na fonte de IRS e IRC e Imposto do
+  Selo de outubro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e113-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Pagamento das contribuições à Segurança Social de outubro
+DESCRIPTION:Pagamento até ao dia 25. Confirmar o valor da guia com a dec
+ laração de remunerações.\n\nPrazo de pagamento das entidades empregad
+ oras: até ao dia 25 do mês seguinte (alargado do dia 20 para o dia 25 e
+ m 2026).\nConfirme o prazo na Segurança Social Direta.\n\nPrazos gerais 
+ de referência. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento das contribuições à Segurança So
+ cial de outubro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e114-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Pagamento do IVA de setembro (regime mensal)
+DESCRIPTION:Pagar com a referência gerada na submissão da declaração.
+ \n\nRegime mensal: pagamento até ao dia 25 do 2.º mês seguinte ao per
+ íodo.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do
+  Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento do IVA de setembro (regime mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e115-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Pagamento do IVA do 3.º trimestre (regime trimestral)
+DESCRIPTION:Pagar com a referência gerada na submissão.\n\nRegime trime
+ stral: pagamento até ao dia 25 do 2.º mês seguinte ao trimestre.\n\nPr
+ azos gerais de referência. Confirme no Calendário Fiscal do Portal das 
+ Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento do IVA do 3.º trimestre (regime tri
+ mestral)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e116-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:IMI de 2026: última prestação (valores acima de 100 €)
+DESCRIPTION:Confirmar a nota de cobrança no Portal das Finanças e inclu
+ ir na previsão de tesouraria.\n\nCIMI: maio\; maio e novembro\; ou maio\
+ , agosto e novembro\, conforme o valor.\n\nPrazos gerais de referência. 
+ Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: IMI de 2026: última prestação (valores acim
+ a de 100 €)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e117-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Modelo 30: rendimentos pagos a não residentes em setembro
+DESCRIPTION:Listar os pagamentos a não residentes (serviços\, royalties
+ \, juros) do 2.º mês anterior\, com a retenção ou a dispensa por conv
+ enção.\n\nPrazo geral: até ao fim do 2.º mês seguinte ao do pagament
+ o.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do Por
+ tal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Modelo 30: rendimentos pagos a não residentes
+  em setembro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e118-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:Comunicação dos elementos das faturas de novembro
+DESCRIPTION:Exportar o SAF-T de faturação do mês anterior\, conferir e
+  comunicar no Portal das Finanças (ou confirmar que o programa comunicou
+  por webservice).\n\nPrazo geral: até ao dia 5 do mês seguinte ao da em
+ issão.\nPrazo deslocado: o dia 5 é domingo.\n\nPrazos gerais de referê
+ ncia. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Comunicação dos elementos das faturas de nov
+ embro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e119-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:DMR de novembro (declaração mensal de remunerações à AT)
+DESCRIPTION:Processamento salarial fechado e conferido com a DMR antes de
+  submeter.\n\nPrazo geral: até ao dia 10 do mês seguinte.\n\nPrazos ger
+ ais de referência. Confirme no Calendário Fiscal do Portal das Finança
+ s.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: DMR de novembro (declaração mensal de remune
+ rações à AT)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e120-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Declaração de remunerações de novembro à Segurança Social
+DESCRIPTION:Conferir a base de incidência de cada trabalhador com o proc
+ essamento.\n\nPrazo geral: até ao dia 10 do mês seguinte.\n\nPrazos ger
+ ais de referência. Confirme no Calendário Fiscal do Portal das Finança
+ s.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração de remunerações de novembro à 
+ Segurança Social
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e121-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:3.º pagamento por conta do IRC de 2027 (e adicional por conta\, 
+ se aplicável)
+DESCRIPTION:Valor calculado a partir do IRC liquidado de 2026. Confirmar 
+ se compensa limitar ou dispensar o 3.º pagamento\, com o contabilista ce
+ rtificado.\n\nCIRC: em julho\, setembro e até 15 de dezembro.\n\nPrazos 
+ gerais de referência. Confirme no Calendário Fiscal do Portal das Finan
+ ças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: 3.º pagamento por conta do IRC de 2027 (e adi
+ cional por conta\, se aplicável)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e122-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Pagamento do subsídio de Natal aos trabalhadores
+DESCRIPTION:Processamento do subsídio feito e tesouraria reservada (pesa
+  na tesouraria de dezembro).\n\nCódigo do Trabalho: até 15 de dezembro.
+ \n\nPrazos gerais de referência. Confirme no Calendário Fiscal do Porta
+ l das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento do subsídio de Natal aos trabalhado
+ res
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e123-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Declaração periódica do IVA de outubro (regime mensal)
+DESCRIPTION:Vendas e compras do período integradas\, e-Fatura cruzado\, 
+ mapa do quadro 06 conferido.\n\nRegime mensal: até ao dia 20 do 2.º mê
+ s seguinte ao período.\n\nPrazos gerais de referência. Confirme no Cale
+ ndário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração periódica do IVA de outubro (reg
+ ime mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e124-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Declaração recapitulativa de novembro (envio mensal)
+DESCRIPTION:Listar as vendas e serviços a sujeitos passivos de outros Es
+ tados-Membros\, por NIF.\n\nEnvio mensal: até ao dia 20 do mês seguinte
+ .\nSe a sua empresa envia trimestralmente\, conta só em janeiro\, abril\
+ , julho e outubro (trimestre anterior).\n\nPrazos gerais de referência. 
+ Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Declaração recapitulativa de novembro (envio
+  mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e125-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Retenções na fonte de IRS e IRC e Imposto do Selo de novembro
+DESCRIPTION:Somar as retenções de salários\, independentes e rendas e 
+ o Imposto do Selo\; emitir a guia e pagar.\n\nPrazo geral: até ao dia 20
+  do mês seguinte.\n\nPrazos gerais de referência. Confirme no Calendár
+ io Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Retenções na fonte de IRS e IRC e Imposto do
+  Selo de novembro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e126-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Pagamento das contribuições à Segurança Social de novembro
+DESCRIPTION:Pagamento até ao dia 25. Confirmar o valor da guia com a dec
+ laração de remunerações.\n\nPrazo de pagamento das entidades empregad
+ oras: até ao dia 25 do mês seguinte (alargado do dia 20 para o dia 25 e
+ m 2026).\nPrazo deslocado: o dia 25 é feriado (Natal).\nConfirme o prazo
+  na Segurança Social Direta.\n\nPrazos gerais de referência. Confirme n
+ o Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento das contribuições à Segurança So
+ cial de novembro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e127-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Pagamento do IVA de outubro (regime mensal)
+DESCRIPTION:Pagar com a referência gerada na submissão da declaração.
+ \n\nRegime mensal: pagamento até ao dia 25 do 2.º mês seguinte ao per
+ íodo.\nPrazo deslocado: o dia 25 é feriado (Natal).\n\nPrazos gerais de
+  referência. Confirme no Calendário Fiscal do Portal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Pagamento do IVA de outubro (regime mensal)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e128-2027@agenda-fiscal-ia-no-financeiro
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Modelo 30: rendimentos pagos a não residentes em outubro
+DESCRIPTION:Listar os pagamentos a não residentes (serviços\, royalties
+ \, juros) do 2.º mês anterior\, com a retenção ou a dispensa por conv
+ enção.\n\nPrazo geral: até ao fim do 2.º mês seguinte ao do pagament
+ o.\n\nPrazos gerais de referência. Confirme no Calendário Fiscal do Por
+ tal das Finanças.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias: Modelo 30: rendimentos pagos a não residentes
+  em outubro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
