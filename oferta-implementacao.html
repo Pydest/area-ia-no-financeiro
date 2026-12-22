@@ -344,7 +344,7 @@ s.onerror=function(){v.dispatchEvent(new Event('error'));};document.head.appendC
   v.addEventListener('loadedmetadata', metadados);
   if (v.readyState >= 1) metadados();
   // vídeo sem fonte ou que já falhou antes de o script correr
-  if (v.error || v.networkState === 3) revelar();
+  if (v.error) revelar();
   setTimeout(function(){ if (!tocou) revelar(); }, ESPERA_MAX_S * 1000);
 })();
 </script>
